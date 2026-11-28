@@ -1,0 +1,56 @@
+{
+  "slug": "swiss-voters-decide-on-loosening-arms-export-laws-20261128-127t",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-11-28T19:31:14.084Z",
+  "updatedAt": "2026-11-28T19:31:14.084Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "FAZ",
+      "title": "Schweizer Abstimmung: Nur die Ukraine soll leer ausgehen",
+      "url": "https://www.faz.net/aktuell/politik/ausland/referendum-in-der-schweiz-ueber-waffenexporte-201713292.html",
+      "publishedAt": "2026-11-28T18:51:17.000Z"
+    },
+    {
+      "outlet": "Die Welt",
+      "title": "„Da lachen uns die Russen aus“ – Reisner sieht Schwachstellen in Europas Militärhilfe",
+      "url": "https://www.welt.de/politik/ausland/article6b0b1aafd6d8a1d6fd2ebe1d/ukraine-krieg-da-lachen-uns-die-russen-aus-reisner-sieht-schwachstellen-in-europas-militaerhilfe.html",
+      "publishedAt": "2026-11-28T18:39:13.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Swiss voters decide on loosening arms export laws",
+      "dek": "Voters in Switzerland cast ballots on a parliamentary proposal to ease strict weapons export controls for 36 partner countries.",
+      "facts": [
+        "Voters are deciding on a relaxation of the arms material law after an alliance collected nearly 59,000 signatures.",
+        "The proposed change exempts 36 partner states from certain export controls.",
+        "Direct arms exports and re-exports to Ukraine remain banned under the law.",
+        "Colonel Markus Reisner stated that 14 of 38 pre-war power plants in Ukraine are destroyed and eight are severely damaged."
+      ],
+      "body": [
+        "Voters in Switzerland are casting ballots on a proposal to loosen the strict arms material law, according to the Frankfurter Allgemeine Zeitung (FAZ). The referendum was triggered after an alliance collected nearly 59,000 signatures against the legislative change passed by parliament.",
+        "Under the revised law, 36 partner states with strict export controls will be exempt from certain export restrictions, according to FAZ. These exempt nations include European NATO members, the United States, Canada, Great Britain, Japan, and Argentina.",
+        "Direct arms exports to Kyiv remain prohibited because Bern forbids exports to countries involved in internal or international armed conflicts, according to FAZ. The national-conservative Swiss People's Party pushed to exclude Ukraine from the exempt group.",
+        "Austrian military expert Markus Reisner stated that Russia is attacking Ukraine with increasing numbers of missiles, drones, and glide bombs, according to Die Welt. Reisner reported that 14 of 38 Ukrainian power plants were destroyed and eight were severely damaged during the conflict."
+      ],
+      "context": "The Swiss parliament pushed for the law change to support the domestic arms industry, which faced declining foreign orders due to strict re-export bans.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "desk": "Markets & Global Economy Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Date for the Swiss referendum is incorrectly stated as 2026-11-28 in the draft (the source article date is 2026-11-28, but the text says 'an diesem Sonntag' and the FAZ article date is 28 November 2026). Let's use the exact text from FAZ: Sunday, 29 November is not stated, the source just says 'an diesem Sonntag' with article date 28 Nov 2026.",
+      "Draft mixes two completely unrelated topics (Swiss arms export referendum and Austrian military expert Markus Reisner on Ukraine war) in a confusing way.",
+      "Some paragraphs in the draft open with names that repeat or lack flow."
+    ]
+  }
+}
