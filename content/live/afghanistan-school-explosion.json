@@ -8,24 +8,13 @@
     ],
     "createdBy": "bots/live.mjs",
     "statsModel": "nvidia/nemotron-3.5-bolt-e4b",
-    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "afghanistan-school-explosion",
   "stats": {
-    "label": "Casualties in Afghanistan school explosion",
-    "note": "Reported figures on students killed and injured in the explosion.",
-    "unit": "",
     "max": null,
     "asOf": "2024-05-22T00:00:00.000Z",
-    "updatedAt": "2026-11-28T11:28:29.010Z",
-    "source": {
-      "outlet": "BBC",
-      "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T11:18:37.000Z",
-      "trusted": true
-    },
-    "sourceCount": 1,
+    "note": "Reported figures on students killed and injured in the explosion.",
     "rows": [
       {
         "key": "students-killed",
@@ -36,26 +25,26 @@
           "de": {
             "label": "Getötete Schüler"
           },
-          "fr": {
-            "label": "Élèves tués"
-          },
           "es": {
             "label": "Estudiantes muertos"
           },
+          "fr": {
+            "label": "Élèves tués"
+          },
           "it": {
             "label": "Studenti uccisi"
-          },
-          "pt": {
-            "label": "Estudantes mortos"
-          },
-          "zh": {
-            "label": "遇难学生"
           },
           "ja": {
             "label": "死亡した学生"
           },
           "ko": {
             "label": "사망한 학생들"
+          },
+          "pt": {
+            "label": "Estudantes mortos"
+          },
+          "zh": {
+            "label": "遇难学生"
           }
         }
       },
@@ -68,26 +57,26 @@
           "de": {
             "label": "Verletzte Schüler (obere Schätzung)"
           },
-          "fr": {
-            "label": "Élèves blessés (estimation haute)"
-          },
           "es": {
             "label": "Estudiantes heridos (estimación superior)"
           },
+          "fr": {
+            "label": "Élèves blessés (estimation haute)"
+          },
           "it": {
             "label": "Studenti feriti (stima superiore)"
-          },
-          "pt": {
-            "label": "Estudantes feridos (estimativa superior)"
-          },
-          "zh": {
-            "label": "受伤学生（上限估计）"
           },
           "ja": {
             "label": "負傷した学生（上限推定）"
           },
           "ko": {
             "label": "부상 학생 수(상한 추정)"
+          },
+          "pt": {
+            "label": "Estudantes feridos (estimativa superior)"
+          },
+          "zh": {
+            "label": "受伤学生（上限估计）"
           }
         }
       },
@@ -100,112 +89,175 @@
           "de": {
             "label": "Verletzte Schüler (untere Schätzung)"
           },
-          "fr": {
-            "label": "Élèves blessés (estimation basse)"
-          },
           "es": {
             "label": "Estudiantes heridos (estimación inferior)"
           },
+          "fr": {
+            "label": "Élèves blessés (estimation basse)"
+          },
           "it": {
             "label": "Studenti feriti (stima inferiore)"
-          },
-          "pt": {
-            "label": "Estudantes feridos (estimativa inferior)"
-          },
-          "zh": {
-            "label": "受伤学生（下限估计）"
           },
           "ja": {
             "label": "負傷した学生（下限推定）"
           },
           "ko": {
             "label": "부상 학생 수(하한 추정)"
+          },
+          "pt": {
+            "label": "Estudantes feridos (estimativa inferior)"
+          },
+          "zh": {
+            "label": "受伤学生（下限估计）"
           }
         }
       }
     ],
+    "unit": "",
+    "label": "Casualties in Afghanistan school explosion",
+    "source": {
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
+      "outlet": "BBC",
+      "trusted": true,
+      "publishedAt": "2026-11-28T11:18:37.000Z"
+    },
     "locales": {
       "de": {
-        "label": "Tote und Verletzte bei Explosion an afghanischer Schule",
-        "note": "Berichtigte Zahlen zu getöteten und verletzten Schülern."
-      },
-      "fr": {
-        "label": "Casualties dans l'explosion d'une école en Afghanistan",
-        "note": "Signalements sur le nombre d'élèves tués et blessés dans l'explosion."
+        "note": "Berichtigte Zahlen zu getöteten und verletzten Schülern.",
+        "label": "Tote und Verletzte bei Explosion an afghanischer Schule"
       },
       "es": {
-        "label": "Casualties en explosión de escuela en Afganistán",
-        "note": "Figuras reportadas de estudiantes muertos y heridos en la explosión."
+        "note": "Figuras reportadas de estudiantes muertos y heridos en la explosión.",
+        "label": "Casualties en explosión de escuela en Afganistán"
+      },
+      "fr": {
+        "note": "Signalements sur le nombre d'élèves tués et blessés dans l'explosion.",
+        "label": "Casualties dans l'explosion d'une école en Afghanistan"
       },
       "it": {
-        "label": "Vittime nell'esplosione in una scuola afghana",
-        "note": "Cifre riportate su studenti uccisi e feriti nell'esplosione."
-      },
-      "pt": {
-        "label": "Vítimas em explosão de escola no Afeganistão",
-        "note": "Relatórios sobre o número de estudantes mortos e feridos na explosão."
-      },
-      "zh": {
-        "label": "阿富汗学校爆炸造成伤亡",
-        "note": "关于爆炸中遇难和受伤学生的报告数字。"
+        "note": "Cifre riportate su studenti uccisi e feriti nell'esplosione.",
+        "label": "Vittime nell'esplosione in una scuola afghana"
       },
       "ja": {
-        "label": "アフガニスタンの学校爆発で犠牲者",
-        "note": "学生の死亡者数と負傷者数の報告された数字。"
+        "note": "学生の死亡者数と負傷者数の報告された数字。",
+        "label": "アフガニスタンの学校爆発で犠牲者"
       },
       "ko": {
-        "label": "아프가니스탄 학교 폭발로 인한 인명 피해",
-        "note": "학생 사망 및 부상자 수에 대한 보고된 수치."
+        "note": "학생 사망 및 부상자 수에 대한 보고된 수치.",
+        "label": "아프가니스탄 학교 폭발로 인한 인명 피해"
+      },
+      "pt": {
+        "note": "Relatórios sobre o número de estudantes mortos e feridos na explosão.",
+        "label": "Vítimas em explosão de escola no Afeganistão"
+      },
+      "zh": {
+        "note": "关于爆炸中遇难和受伤学生的报告数字。",
+        "label": "阿富汗学校爆炸造成伤亡"
       }
-    }
+    },
+    "updatedAt": "2026-11-28T11:28:29.010Z",
+    "sourceCount": 1
   },
   "topic": "Afghanistan school explosion",
   "status": "live",
   "article": {
     "slug": "afghanistan-school-explosion",
-    "reason": "2 new update(s)",
+    "updatedAt": "2026-11-28T21:59:36.492Z",
+    "reason": "1 new update(s)",
     "locales": {
-      "de": {
-        "dek": "Sieben Schüler starben und fast 100 Menschen wurden bei einer Explosion in einem Lager für Bergbausprengstoffe im Osten Afghanistans verletzt.",
-        "body": [
-          "Sieben Schüler starben und fast 100 Menschen wurden bei einer Explosion in der Provinz Kunar im Osten Afghanistans verletzt. Behörden erklärten, dass die Detonation von einem Sprengstofflager einer Bergbaufirma ausging, wie Die Welt und Der Spiegel berichteten.",
-          "Beamte berichteten, dass der Vorfall durch Fahrlässigkeit verursacht wurde, wie Die Welt und Der Spiegel meldeten. Die Explosion ereignete sich in der Nähe einer Bildungseinrichtung, was zu den Opfern unter der Schülerschaft führte.",
-          "Die von Nachrichtenorganisationen gemeldeten Opferzahlen variierten; die Angaben reichten von 97 bis 99 verletzten Personen neben den sieben bestätigten Todesfällen unter den Schülern. Medizinische Einrichtungen in der Umgebung nahmen die verletzten Schüler und andere Betroffene nach dem Vorfall auf.",
-          "Rettungsmaßnahmen begannen unmittelbar nach der Detonation, als lokale Behörden den Transport der Verletzten zur medizinischen Versorgung koordinierten. Beamte sammelten vor Ort Details, um die durch das Bergbaumaterial verursachten Schäden zu bewerten.",
-          "Der Sprecher des Innenministeriums lieferte die erste Erklärung bezüglich des Lagerstandorts in der Nähe der Schule. Die Untersuchungen zu den genauen Umständen der Explosion dauerten an, während Beamte die Sicherheitsprotokolle des Standorts überprüften.",
-          "Berichte von The Hindu und The Times of India bestätigten die Opferzahl von sieben Schülern. Auch die Jerusalem Post und die BBC zitierten offizielle Quellen, die den Ort und die Art der Detonation bestätigten."
-        ],
-        "facts": [
-          "Sieben Schüler starben bei der Explosion",
-          "Fast 100 Menschen wurden verletzt",
-          "Die Detonation ereignete sich in der Provinz Kunar",
-          "Behörden führten die Explosion auf Fahrlässigkeit im Lager einer Bergbaufirma zurück"
-        ],
-        "title": "Sieben Schüler bei Explosion nahe afghanischer Schule getötet",
-        "context": "Explosionen mit gelagerten Industrie- oder Bergbaumaterialien haben sich bereits in verschiedenen Teilen Afghanistans ereignet, wo die behördliche Kontrolle über Gefahrstoffe begrenzt sein kann."
-      },
       "en": {
-        "dek": "Seven students died and nearly 100 people sustained injuries in an explosion at a mining explosives storage site in eastern Afghanistan.",
-        "body": [
-          "Seven students died and nearly 100 people sustained injuries in an explosion in the Kunar province of eastern Afghanistan. Authorities stated that the blast originated at a mining company's explosives storage site, according to Die Welt and Der Spiegel.",
-          "Officials reported that the incident was caused by negligence, as reported by Die Welt and Der Spiegel. The explosion occurred near an educational facility, which resulted in the casualties among the student population.",
-          "Casualty figures reported by news organizations varied, with counts ranging from 97 to 99 injured individuals alongside the seven confirmed student deaths. Medical facilities in the area received the wounded students and other affected persons following the incident.",
-          "Emergency response efforts began immediately after the detonation as local authorities coordinated the transport of the wounded to medical care. Officials gathered details at the site to assess the damage caused by the mining materials.",
-          "The interior ministry spokesperson provided the initial explanation regarding the storage site located near the school. Investigations into the exact circumstances of the explosion continued as officials reviewed the site's safety protocols.",
-          "Reports from The Hindu and The Times of India confirmed the death toll of seven students. The Jerusalem Post and the BBC also cited official sources confirming the location and the nature of the blast."
-        ],
-        "facts": [
-          "Seven students died in the explosion",
-          "Nearly 100 people sustained injuries",
-          "The blast occurred in Kunar province",
-          "Authorities attributed the explosion to negligence at a mining company's storage site"
-        ],
         "title": "Seven students killed in explosion near Afghan school",
-        "context": "Explosions involving stored industrial or mining materials have previously occurred in various parts of Afghanistan, where regulatory controls on hazardous substances can be limited.",
+        "dek": "Seven students died and nearly 100 people sustained injuries in an explosion in eastern Afghanistan.",
+        "facts": [
+          "Seven students died in the explosion in Kunar province",
+          "Nearly 100 people sustained injuries according to ministry and international outlets",
+          "The blast originated at a mining explosives storage site",
+          "The Taliban Interior Ministry confirmed 99 injured and seven student deaths"
+        ],
+        "body": [
+          "Seven students died and nearly 100 people sustained injuries in an explosion in eastern Afghanistan. A spokesperson for the interior ministry and officials cited by the Jerusalem Post stated the blast originated at a nearby mining explosives depot.",
+          "Die Welt and Der Spiegel reported that nearly 100 people were injured in the blast. The explosion took place in the province of Kunar, according to both outlets.",
+          "Authorities in Afghanistan stated that the explosion occurred at a mining company's explosives storage site. Officials reported that the incident was caused by negligence, according to Die Welt and Der Spiegel.",
+          "The Taliban Interior Ministry spokesperson stated that up to 99 people were injured in the explosion. The ministry also confirmed that seven students were killed in the incident.",
+          "An explosion near a Kunar school killed 10 and wounded 110, most of them children, after a blast apparently erupts from a neighbouring explosives depot. Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies, Kunar Culture and Information Director said.",
+          "Reports from The Hindu and The Times of India confirmed the death toll of seven students. The Jerusalem Post and the BBC also cited official sources confirming the location and the nature of the blast.",
+          "CNA reported that an explosion at a school in eastern Afghanistan killed 10 and wounded 110. The Hindu reported at least 10 killed and over 100 injured in the explosion at a school in eastern Afghanistan.",
+          "The death toll and injury counts vary between sources, with some reporting seven students killed and nearly 100 injured, while others report 10 killed and over 110 injured.",
+          "Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies."
+        ],
+        "context": "Explosions involving stored industrial or mining materials have previously occurred in various parts of Afghanistan, where regulatory controls on hazardous substances can be limited. The blast occurred near an educational facility in Kunar province, resulting in casualties among the student population. Authorities have attributed the cause to negligence at a mining explosives storage site.",
         "imageCaption": ""
+      },
+      "de": {
+        "title": "Sieben Schüler bei Explosion nahe afghanischer Schule getötet",
+        "dek": "Sieben Schüler kamen bei einer Explosion im östlichen Afghanistan ums Leben, fast 100 Menschen wurden verletzt.",
+        "facts": [
+          "Sieben Schüler kamen bei der Explosion in der Provinz Kunar ums Leben",
+          "Fast 100 Menschen wurden nach Angaben des Ministeriums und internationaler Medien verletzt",
+          "Der Anschlag ging von einer Lagerstätte für Minenexplosivstoffe aus",
+          "Das Taliban-Innenministerium bestätigte 99 Verletzte und sieben Schüler-Tote"
+        ],
+        "body": [
+          "Sieben Schüler kamen bei einer Explosion im östlichen Afghanistan ums Leben. Ein Sprecher des Innenministeriums und nach der Jerusalem Post zitierte Beamte gaben an, der Anschlag habe in der Nähe einer Lagerstätte für Minenexplosivstoffe stattgefunden.",
+          "Die Welt und Der Spiegel berichteten, dass fast 100 Menschen bei dem Anschlag verletzt wurden. Die Explosion fand laut beiden Medien in der Provinz Kunar statt.",
+          "Afghanische Behörden gaben an, die Explosion habe in einer Explosivstoff-Lagerstätte eines Bergbauunternehmens stattgefunden. Beamte bezifferten den Vorfall nach Die Welt und Der Spiegel als Fahrlässigkeit.",
+          "Ein Sprecher des Taliban-Innenministeriums erklärte, bis zu 99 Personen seien bei der Explosion verletzt worden. Das Ministerium bestätigte zudem den Tod von sieben Schülern bei dem Vorfall.",
+          "Eine Explosion in der Nähe einer Schule in Kunar forderte nach Kultur- und Informationsdirektor der Provinz 10 Tote und 110 Verletzte, die meisten seien Kinder. Nach ersten Angaben sei der Anschlag durch Fahrlässigkeit in einem Depot ausgebrochen, in dem Explosivstoffe von Bergbauunternehmen gelagert würden.",
+          "Berichten von The Hindu und The Times of India zufolge bestätigten sich die sieben getöteten Schüler. Die Jerusalem Post und die BBC zitierten ebenfalls offizielle Quellen zur Art und zum Ort des Anschlags.",
+          "CNA berichtete, dass bei einer Explosion an einer Schule im östlichen Afghanistan 10 Menschen getötet und 110 verletzt wurden. The Hindu berichtete von mindestens 10 Toten und über 100 Verletzten bei der Explosion an einer Schule im östlichen Afghanistan.",
+          "Die Zahl der Todesopfer und Verletzten variiert zwischen den Quellen, einige berichten von sieben getöteten Schülern und fast 100 Verletzten, andere von 10 Toten und über 110 Verletzten.",
+          "Erste Angaben zufolge sei der Anschlag durch Fahrlässigkeit in einem Depot ausgebrochen, in dem Explosivstoffe von Bergbauunternehmen gelagert würden."
+        ],
+        "context": "Explosionen mit gelagerten Industrie- oder Minenmaterialien haben zuvor in verschiedenen Teilen Afghanistans stattgefunden, wo regulatorische Kontrollen über gefährliche Stoffe eingeschränkt sein können. Der Anschlag ereignete sich in der Nähe einer Bildungseinrichtung in der Provinz Kunar und forderte Opfer unter der Schülerpopulation. Die Behörden führten die Ursache auf Fahrlässigkeit in einer Lagerstätte für Minenexplosivstoffe zurück."
       }
     },
     "versions": [
+      {
+        "at": "2026-11-28T11:08:25.589Z",
+        "reason": "2 new update(s)",
+        "locales": {
+          "en": {
+            "dek": "Seven students died and nearly 100 people sustained injuries in an explosion at a mining explosives storage site in eastern Afghanistan.",
+            "body": [
+              "Seven students died and nearly 100 people sustained injuries in an explosion in the Kunar province of eastern Afghanistan. Authorities stated that the blast originated at a mining company's explosives storage site, according to Die Welt and Der Spiegel.",
+              "Officials reported that the incident was caused by negligence, as reported by Die Welt and Der Spiegel. The explosion occurred near an educational facility, which resulted in the casualties among the student population.",
+              "Casualty figures reported by news organizations varied, with counts ranging from 97 to 99 injured individuals alongside the seven confirmed student deaths. Medical facilities in the area received the wounded students and other affected persons following the incident.",
+              "Emergency response efforts began immediately after the detonation as local authorities coordinated the transport of the wounded to medical care. Officials gathered details at the site to assess the damage caused by the mining materials.",
+              "The interior ministry spokesperson provided the initial explanation regarding the storage site located near the school. Investigations into the exact circumstances of the explosion continued as officials reviewed the site's safety protocols.",
+              "Reports from The Hindu and The Times of India confirmed the death toll of seven students. The Jerusalem Post and the BBC also cited official sources confirming the location and the nature of the blast."
+            ],
+            "facts": [
+              "Seven students died in the explosion",
+              "Nearly 100 people sustained injuries",
+              "The blast occurred in Kunar province",
+              "Authorities attributed the explosion to negligence at a mining company's storage site"
+            ],
+            "title": "Seven students killed in explosion near Afghan school",
+            "context": "Explosions involving stored industrial or mining materials have previously occurred in various parts of Afghanistan, where regulatory controls on hazardous substances can be limited.",
+            "imageCaption": ""
+          },
+          "de": {
+            "dek": "Sieben Schüler starben und fast 100 Menschen wurden bei einer Explosion in einem Lager für Bergbausprengstoffe im Osten Afghanistans verletzt.",
+            "body": [
+              "Sieben Schüler starben und fast 100 Menschen wurden bei einer Explosion in der Provinz Kunar im Osten Afghanistans verletzt. Behörden erklärten, dass die Detonation von einem Sprengstofflager einer Bergbaufirma ausging, wie Die Welt und Der Spiegel berichteten.",
+              "Beamte berichteten, dass der Vorfall durch Fahrlässigkeit verursacht wurde, wie Die Welt und Der Spiegel meldeten. Die Explosion ereignete sich in der Nähe einer Bildungseinrichtung, was zu den Opfern unter der Schülerschaft führte.",
+              "Die von Nachrichtenorganisationen gemeldeten Opferzahlen variierten; die Angaben reichten von 97 bis 99 verletzten Personen neben den sieben bestätigten Todesfällen unter den Schülern. Medizinische Einrichtungen in der Umgebung nahmen die verletzten Schüler und andere Betroffene nach dem Vorfall auf.",
+              "Rettungsmaßnahmen begannen unmittelbar nach der Detonation, als lokale Behörden den Transport der Verletzten zur medizinischen Versorgung koordinierten. Beamte sammelten vor Ort Details, um die durch das Bergbaumaterial verursachten Schäden zu bewerten.",
+              "Der Sprecher des Innenministeriums lieferte die erste Erklärung bezüglich des Lagerstandorts in der Nähe der Schule. Die Untersuchungen zu den genauen Umständen der Explosion dauerten an, während Beamte die Sicherheitsprotokolle des Standorts überprüften.",
+              "Berichte von The Hindu und The Times of India bestätigten die Opferzahl von sieben Schülern. Auch die Jerusalem Post und die BBC zitierten offizielle Quellen, die den Ort und die Art der Detonation bestätigten."
+            ],
+            "facts": [
+              "Sieben Schüler starben bei der Explosion",
+              "Fast 100 Menschen wurden verletzt",
+              "Die Detonation ereignete sich in der Provinz Kunar",
+              "Behörden führten die Explosion auf Fahrlässigkeit im Lager einer Bergbaufirma zurück"
+            ],
+            "title": "Sieben Schüler bei Explosion nahe afghanischer Schule getötet",
+            "context": "Explosionen mit gelagerten Industrie- oder Bergbaumaterialien haben sich bereits in verschiedenen Teilen Afghanistans ereignet, wo die behördliche Kontrolle über Gefahrstoffe begrenzt sein kann."
+          }
+        }
+      },
       {
         "at": "2026-11-28T10:29:58.344Z",
         "reason": "1 new update(s)",
@@ -251,8 +303,7 @@
           }
         }
       }
-    ],
-    "updatedAt": "2026-11-28T11:08:25.589Z"
+    ]
   },
   "endedAt": null,
   "locales": {
@@ -294,6 +345,64 @@
     }
   },
   "updates": [
+    {
+      "id": "u-1795894294000-sbmw",
+      "at": "2026-11-28T19:31:34.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "At least 10 killed in Afghanistan school explosion",
+          "body": "An explosion near a Kunar school kills 10 and wounds 110, most of them children, after a blast apparently erupts from a neighbouring explosives depot. Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies, Kunar Culture and Information Director said. According to Taliban Interior Ministry, 99 injured in Kunar school explosion."
+        },
+        "fr": {
+          "headline": "Au moins 10 morts dans l'explosion d'une école en Afghanistan",
+          "body": "Une explosion près d'une école de Kunar fait 10 morts et 110 blessés, la plupart des enfants, suite à une détonation apparemment partie d'un dépôt voisin d'explosifs. Les informations initiales indiquaient que la détonation était due à une négligence dans le dépôt stockant des explosifs appartenant à des entreprises minières, a déclaré le directeur de la culture et de l'information de Kunar. Selon le ministère de l'Intérieur des Talibans, 99 personnes ont été blessées dans l'explosion de l'école de Kunar."
+        },
+        "de": {
+          "headline": "Mindestens 10 Tote bei Schulexplosion in Afghanistan",
+          "body": "Bei einer Explosion nahe einer Schule in Kunar sterben 10 Menschen und 110 werden verletzt, die meisten davon Kinder, nachdem eine Detonation offenbar aus einem benachbarten Explosivdepot ausbricht. Ersten Informationen zufolge löste die Detonation Fahrlässigkeit in einem Depot aus, das Sprengstoff von Bergbauunternehmen lagert. Nach Angaben des Taliban-Innenministeriums wurden bei der Schulexplosion in Kunar 99 Personen verletzt."
+        },
+        "es": {
+          "headline": "Al menos 10 muertos en una explosión en una escuela de Afganistán",
+          "body": "Una explosión cerca de una escuela en Kunar deja 10 muertos y 110 heridos, la mayoría niños, tras un estallido que aparentemente se originó en un depósito de explosivos vecino. La información inicial indicó que la explosión se debió a negligencia en el depósito donde se almacenaban explosivos de empresas mineras, según el director de Cultura e Información de Kunar. Según el Ministerio del Interior talibán, 99 heridos en la explosión de la escuela en Kunar."
+        },
+        "zh": {
+          "headline": "阿富汗学校爆炸致至少10人死亡",
+          "body": "库纳尔省一所学校附近发生爆炸，造成10人死亡、110人受伤，其中多数为儿童。爆炸似乎源自邻近的一处炸药库。库纳尔省文化与信息局局长表示，初步信息显示，爆炸系存放矿业公司炸药的仓库因疏忽所致。据塔利班内政部称，库纳尔省学校爆炸造成99人受伤。"
+        },
+        "ja": {
+          "headline": "アフガニスタンの学校爆発で少なくとも10人死亡",
+          "body": "クナール州の学校近くで起きた爆発により、10人が死亡し110人が負傷した。大多数は子どもである。爆発は隣接する火薬庫から発生したとみられる。クナール州文化情報局長は、当初の情報として、鉱山会社が所有する火薬を保管していた倉庫での怠慢が原因だと述べた。タリバン内務省によると、クナール州の学校爆発での負傷者は99人。"
+        },
+        "pt": {
+          "headline": "Pelo menos 10 mortos em explosão numa escola do Afeganistão",
+          "body": "Uma explosão junto a uma escola em Kunar matou 10 pessoas e feriu 110, na sua maioria crianças, depois de uma detonação que aparentemente teve origem num depósito de explosivos vizinho. As informações iniciais indicavam que a explosão se deveu a negligência no depósito que armazenava explosivos pertencentes a empresas de mineração, disse o diretor de Cultura e Informação de Kunar. Segundo o Ministério do Interior dos talibãs, 99 pessoas ficaram feridas na explosão numa escola em Kunar."
+        },
+        "it": {
+          "headline": "Almeno 10 morti nell'esplosione di una scuola in Afghanistan",
+          "body": "Un'esplosione nei pressi di una scuola nel Kunar ha ucciso 10 persone e ne ha feriti 110, per lo più bambini, dopo che lo scoppio sembra provenire da un deposito di esplosivi vicino. Le informazioni iniziali indicavano che l'esplosione è avvenuta per negligenza nel deposito che conservava esplosivi appartenenti a società minerarie, ha detto il direttore della Cultura e dell'Informazione del Kunar. Secondo il ministero dell'Interno talebano, 99 feriti nell'esplosione della scuola nel Kunar."
+        },
+        "ko": {
+          "headline": "아프가니스탄 학교 폭발로 최소 10명 사망",
+          "body": "쿠나르의 한 학교 인근에서 발생한 폭발로 10명이 숨지고 110명이 다쳤으며, 이들 대부분은 어린이들이다. 이 폭발은 인근 폭발물 저장고에서 발생한 폭발 이후에 일어난 것으로 보인다. 쿠나르 문화정보국장은 초기 정보에 따르면 이번 폭발은 광산 회사들 소유의 폭발물을 보관하던 저장고에서의 부주의로 인해 발생했다고 밝혔다. 탈레반 내무부에 따르면 쿠나르 학교 폭발로 인한 부상자는 99명이다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "CNA",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256",
+          "publishedAt": "2026-11-28T18:37:00.000Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+          "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+          "publishedAt": "2026-11-28T19:31:34.000Z"
+        }
+      ]
+    },
     {
       "at": "2026-11-28T11:07:35.000Z",
       "id": "u-1795864055000-uslx",
@@ -563,14 +672,24 @@
     "https://www.welt.de/politik/ausland/article6b0aaf12e6dce45621984d6a/afghanistan-sprengstofflager-explodiert-neben-schule-mindestens-sieben-schueler-tot.html",
     "https://www.spiegel.de/panorama/afghanistan-mehrere-tote-bei-explosion-nahe-schule-a-7f2d2901-cf4d-4ba0-83bd-bd580b72ce48#ref=rss",
     "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
-    "https://news.sky.com/story/seven-students-killed-and-up-to-99-injured-in-explosion-near-afghan-school-13617431"
+    "https://news.sky.com/story/seven-students-killed-and-up-to-99-injured-in-explosion-near-afghan-school-13617431",
+    "https://www.jpost.com/middle-east/article-916397",
+    "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+    "https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet",
+    "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+    "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+    "https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256",
+    "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+    "https://www.kyivpost.com/post/91504",
+    "https://timesofindia.indiatimes.com/world/south-asia/pieces-of-wood-human-flesh-were-flying-witnesses-recount-horror-after-afghanistan-school-blast-kills-10-injures-110/articleshow/136251468.cms",
+    "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion"
   ],
   "startedAt": "2026-11-28T10:26:31.988Z",
-  "updatedAt": "2026-11-28T11:19:31.336Z",
+  "updatedAt": "2026-11-28T21:59:31.942Z",
   "importance": 5,
   "wantsStats": true,
   "articleSlug": "afghanistan-school-explosion",
-  "sourceCount": 8,
+  "sourceCount": 9,
   "statsHistory": [
     {
       "at": "2024-05-22T00:00:00.000Z",
@@ -624,5 +743,7 @@
       ]
     }
   ],
-  "seenHeadlines": []
+  "seenHeadlines": [
+    "Mining explosives stored at depot caused Afghanistan school blast"
+  ]
 }
