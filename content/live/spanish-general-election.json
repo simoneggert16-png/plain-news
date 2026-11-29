@@ -7,27 +7,17 @@
       "The Straits Times"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "stepfun-ai/step-5-preview"
+    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
   },
   "slug": "spanish-general-election",
   "topic": "Spanish General Election",
   "status": "live",
   "article": {
     "slug": "spanish-general-election",
-    "updatedAt": "2026-11-29T06:51:21.705Z",
     "reason": "1 new update(s)",
     "locales": {
       "en": {
-        "title": "Spain holds snap election as Sanchez seeks fourth term",
         "dek": "Le Monde and El País reported an intense campaign as Spaniards voted in a snap election called after housing relief failed.",
-        "facts": [
-          "Spanish citizens went to the polls on Sunday for a snap general election.",
-          "Prime Minister Pedro Sanchez sought a fourth term in office.",
-          "Sanchez called the election after housing relief failed in parliament, eight months early.",
-          "Polls suggested the conservative PP and far-right Vox could reach a majority.",
-          "Housing policy and Vox's potential kingmaker role were decisive campaign factors.",
-          "Le Monde described the campaign as particularly tense."
-        ],
         "body": [
           "Le Monde described Spain's election campaign as particularly tense, and El País reported unusually intense interest and a bitter ideological clash between the country's two political blocs. Spanish citizens went to the polls on Sunday for the snap general election.",
           "Prime Minister Pedro Sanchez sought a fourth term in the snap election. According to DW and The Guardian, the outcome could result in a shift toward right-wing governance.",
@@ -37,6 +27,15 @@
           "On Friday, Sanchez stated that he was confident of securing a left-wing majority in the election, according to The Straits Times and The Guardian. He urged voters to turn out in large numbers to avoid the country going backwards, according to DW.",
           "El País reported that the prime minister wrapped up his sixth campaign with the biggest rally of his career, stating \"A progressive majority is within sight. Yes, we can!\" Opinion polls had indicated that voters could end eight years of leftist rule in the country."
         ],
+        "facts": [
+          "Spanish citizens went to the polls on Sunday for a snap general election.",
+          "Prime Minister Pedro Sanchez sought a fourth term in office.",
+          "Sanchez called the election after housing relief failed in parliament, eight months early.",
+          "Polls suggested the conservative PP and far-right Vox could reach a majority.",
+          "Housing policy and Vox's potential kingmaker role were decisive campaign factors.",
+          "Le Monde described the campaign as particularly tense."
+        ],
+        "title": "Spain holds snap election as Sanchez seeks fourth term",
         "context": "Spain held a snap general election on Sunday after Prime Minister Pedro Sanchez called the vote when housing relief failed in parliament, according to ABC Australia. The outlet reported the election was one of the most contested and polarized in recent memory.",
         "imageCaption": ""
       }
@@ -235,7 +234,8 @@
           }
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-11-29T06:51:21.705Z"
   },
   "endedAt": null,
   "locales": {
@@ -278,62 +278,126 @@
   },
   "updates": [
     {
-      "id": "u-1795926900000-1sd0",
-      "at": "2026-11-29T04:35:00.000Z",
-      "kind": "context",
+      "id": "u-1795941489000-mfsu",
+      "at": "2026-11-29T08:38:09.000Z",
+      "kind": "breaking",
       "importance": 3,
       "locales": {
         "en": {
-          "headline": "Le Monde, El País report intense Spain election campaign",
-          "body": "Le Monde described the campaign as particularly tense. El País reported unusually intense interest and a bitter ideological clash between the country’s two political blocs."
-        },
-        "es": {
-          "headline": "Le Monde y El País informan de una intensa campaña electoral en España",
-          "body": "Le Monde describió la campaña como particularmente tensa. El País reportó un interés inusualmente intenso y un amargo choque ideológico entre los dos bloques políticos del país."
+          "headline": "Spanish voters head to polls in snap general election",
+          "body": "Spanish voters are casting ballots on Sunday in a snap election that could end Prime Minister Pedro Sánchez's eight years in power, according to CNBC and DW. The election follows recent housing protests and rail disasters in the country, as reported by DW and Al Jazeera."
         },
         "de": {
-          "headline": "Le Monde und El País berichten über intensive Wahlkampagne in Spanien",
-          "body": "Le Monde beschrieb die Kampagne als besonders angespannt. El País berichtete von ungewöhnlich intensivem Interesse und einem bitteren ideologischen Konflikt zwischen den beiden politischen Blöcken des Landes."
+          "headline": "Spanische Wähler gehen bei vorgezogenen Parlamentswahlen an die Urnen",
+          "body": "Spanische Wähler geben am Sonntag ihre Stimme bei einer vorgezogenen Parlamentswahl ab, die laut CNBC und DW die achtjährige Amtszeit von Ministerpräsident Pedro Sánchez beenden könnte. Die Wahl folgt auf jüngste Wohnungsbauproteste und Zugunglücke im Land, wie DW und Al Jazeera berichten."
         },
         "fr": {
-          "headline": "Le Monde et El País rapportent une campagne électorale espagnole intense",
-          "body": "Le Monde a décrit la campagne comme particulièrement tendue. El País a rapporté un intérêt inhabituellement intense et un clivage idéologique amer entre les deux blocs politiques du pays."
+          "headline": "Les électeurs espagnols aux urnes pour des élections législatives anticipées",
+          "body": "Les électeurs espagnols se rendent aux urnes ce dimanche lors d'un scrutin anticipé qui pourrait mettre fin aux huit années au pouvoir du Premier ministre Pedro Sánchez, selon CNBC et DW. Cette élection fait suite à de récentes manifestations sur le logement et à des catastrophes ferroviaires dans le pays, comme l'ont rapporté DW et Al Jazeera."
+        },
+        "es": {
+          "headline": "Los votantes españoles acuden a las urnas en unas elecciones generales anticipadas",
+          "body": "Los votantes españoles depositan sus papeletas este domingo en unas elecciones anticipadas que podrían poner fin a los ocho años de mandato del presidente del Gobierno, Pedro Sánchez, según CNBC y DW. Los comicios se producen tras las recientes protestas por la vivienda y los desastres ferroviarios en el país, tal y como han informado DW y Al Jazeera."
         },
         "it": {
-          "headline": "Le Monde, El País riportano intensa campagna elettorale spagnola",
-          "body": "Le Monde ha descritto la campagna come particolarmente tesa. El País ha riportato un interesse insolitamente intenso e un acceso scontro ideologico tra i due blocchi politici del Paese."
+          "headline": "Gli elettori spagnoli alle urne per le elezioni politiche anticipate",
+          "body": "Domenica gli elettori spagnoli si recano alle urne per elezioni anticipate che potrebbero porre fine agli otto anni di governo del Primo Ministro Pedro Sánchez, secondo quanto riportato da CNBC e DW. Il voto segue le recenti proteste per l'emergenza abitativa e i disastri ferroviari nel Paese, come riferito da DW e Al Jazeera."
         },
         "pt": {
-          "headline": "Le Monde e El País reportam campanha eleitoral intensa em Espanha",
-          "body": "O Le Monde descreveu a campanha como particularmente tensa. O El País reportou um interesse incomum e um confronto ideológico amargo entre os dois blocos políticos do país."
-        },
-        "ko": {
-          "headline": "레몽드와 엘 파이스, 스페인 선거 운동 격화 보도",
-          "body": "레몽드는 선거 운동이 특히 격화됐다고 묘사했다. 엘 파이스는 국가의 두 정치 진영 사이의 이념적 갈등이 특히 뜨거웠다고 보도했다."
+          "headline": "Eleitores espanhóis vão às urnas em eleições legislativas antecipadas",
+          "body": "Os eleitores espanhóis votam este domingo numa eleição antecipada que poderá pôr fim aos oito anos de poder do primeiro-ministro Pedro Sánchez, segundo a CNBC e a DW. O escrutínio surge na sequência de recentes protestos sobre habitação e desastres ferroviários no país, conforme noticiado pela DW e pela Al Jazeera."
         },
         "zh": {
-          "headline": "《世界报》和《艾尔报》报道西班牙选举竞选激烈",
-          "body": "《世界报》形容竞选尤为紧张。《艾尔报》报道两国两大政治阵营之间存在异常强烈的关注和激烈的意识形态冲突。"
+          "headline": "西班牙选民参加提前大选投票",
+          "body": "据美国消费者新闻与商业频道（CNBC）和德国之声（DW）报道，西班牙选民于周日参加提前大选投票，此次选举可能终结首相佩德罗·桑切斯（Pedro Sánchez）八年的执政。据德国之声和半岛电视台报道，此次选举是在该国近期发生住房抗议和铁路灾难的背景下举行的。"
         },
         "ja": {
-          "headline": "レ・モンドとエル・パイス、スペイン選挙運動の激化を報じる",
-          "body": "レ・モンドは選挙運動を特に緊張感のあるものと評した。エル・パイスは異例の関心の高さと、国の二大政治ブロック間の激しいイデオロギー対立を報じた。"
+          "headline": "スペインで総選挙、前倒しで投票実施",
+          "body": "CNBCおよびDWによると、スペインでは日曜日、ペドロ・サンチェス首相の8年にわたる政権が終焉を迎える可能性のある総選挙が前倒しで実施され、投票が行われている。DWおよびアルジャジーラによると、今回の選挙は同国内で相次いだ住宅問題への抗議デモや鉄道事故を受けて行われるものである。"
+        },
+        "ko": {
+          "headline": "스페인 유권자, 조기 총선 투표 시작",
+          "body": "CNBC와 DW에 따르면, 페드로 산체스 총리의 8년 집권을 끝낼 수도 있는 조기 총선을 맞아 스페인 유권자들이 일요일 투표에 나섰다. DW와 알자지라의 보도에 따르면 이번 선거는 최근 발생한 주택난 시위와 철도 참사 이후 치러지는 것이다."
         }
       },
       "sources": [
         {
-          "outlet": "El PaÃ­s",
-          "title": "Spain goes to the polls in its most consequential election in decades",
+          "outlet": "CNBC",
+          "title": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "publishedAt": "2026-11-29T08:38:09.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Spain votes in snap election dominated by housing and immigration issues",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+          "publishedAt": "2026-11-29T08:01:46.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Spain goes to the polls as right-wing bloc eyes victory",
+          "url": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-11-29T07:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T04:35:00.000Z",
+      "id": "u-1795926900000-1sd0",
+      "kind": "context",
+      "locales": {
+        "de": {
+          "body": "Le Monde beschrieb die Kampagne als besonders angespannt. El País berichtete von ungewöhnlich intensivem Interesse und einem bitteren ideologischen Konflikt zwischen den beiden politischen Blöcken des Landes.",
+          "headline": "Le Monde und El País berichten über intensive Wahlkampagne in Spanien"
+        },
+        "en": {
+          "body": "Le Monde described the campaign as particularly tense. El País reported unusually intense interest and a bitter ideological clash between the country’s two political blocs.",
+          "headline": "Le Monde, El País report intense Spain election campaign"
+        },
+        "es": {
+          "body": "Le Monde describió la campaña como particularmente tensa. El País reportó un interés inusualmente intenso y un amargo choque ideológico entre los dos bloques políticos del país.",
+          "headline": "Le Monde y El País informan de una intensa campaña electoral en España"
+        },
+        "fr": {
+          "body": "Le Monde a décrit la campagne comme particulièrement tendue. El País a rapporté un intérêt inhabituellement intense et un clivage idéologique amer entre les deux blocs politiques du pays.",
+          "headline": "Le Monde et El País rapportent une campagne électorale espagnole intense"
+        },
+        "it": {
+          "body": "Le Monde ha descritto la campagna come particolarmente tesa. El País ha riportato un interesse insolitamente intenso e un acceso scontro ideologico tra i due blocchi politici del Paese.",
+          "headline": "Le Monde, El País riportano intensa campagna elettorale spagnola"
+        },
+        "ja": {
+          "body": "レ・モンドは選挙運動を特に緊張感のあるものと評した。エル・パイスは異例の関心の高さと、国の二大政治ブロック間の激しいイデオロギー対立を報じた。",
+          "headline": "レ・モンドとエル・パイス、スペイン選挙運動の激化を報じる"
+        },
+        "ko": {
+          "body": "레몽드는 선거 운동이 특히 격화됐다고 묘사했다. 엘 파이스는 국가의 두 정치 진영 사이의 이념적 갈등이 특히 뜨거웠다고 보도했다.",
+          "headline": "레몽드와 엘 파이스, 스페인 선거 운동 격화 보도"
+        },
+        "pt": {
+          "body": "O Le Monde descreveu a campanha como particularmente tensa. O El País reportou um interesse incomum e um confronto ideológico amargo entre os dois blocos políticos do país.",
+          "headline": "Le Monde e El País reportam campanha eleitoral intensa em Espanha"
+        },
+        "zh": {
+          "body": "《世界报》形容竞选尤为紧张。《艾尔报》报道两国两大政治阵营之间存在异常强烈的关注和激烈的意识形态冲突。",
+          "headline": "《世界报》和《艾尔报》报道西班牙选举竞选激烈"
+        }
+      },
+      "sources": [
+        {
           "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
+          "title": "Spain goes to the polls in its most consequential election in decades",
+          "outlet": "El PaÃ­s",
           "publishedAt": "2026-11-29T04:35:00.000Z"
         },
         {
-          "outlet": "Le Monde",
-          "title": "Spain's parliamentary elections carry risk of far right entering government",
           "url": "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html",
+          "title": "Spain's parliamentary elections carry risk of far right entering government",
+          "outlet": "Le Monde",
           "publishedAt": "2026-11-29T03:00:10.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-11-28T22:31:17.000Z",
@@ -862,14 +926,20 @@
     "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
     "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/",
     "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html",
-    "https://www.thehindu.com/news/international/spain-heads-to-polls-with-far-right-in-sight-of-power/article71756792.ece"
+    "https://www.thehindu.com/news/international/spain-heads-to-polls-with-far-right-in-sight-of-power/article71756792.ece",
+    "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    "https://www.kyivpost.com/post/91517",
+    "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+    "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTUVmV25yY3ozMldtd1dSZXlrRmEtbmo4d0FyMy0xSi1kSkQxSmliTkZNb1psRWlUUzdSZ0VUeFJteS1GeWpjWi1MUlpLek9LaUtnNWNpYWw1TzBpWTJzWVA1aG9yTkRtdWJWWUFOZW01Y2Nwam1FOHBBYkJ0Y2tiUmJVcTQyM1p1dmdLOGs3VndKQkUzR0ZIR3FQWUd4a0gwa1J1QVBsQ3ZxUGdzOXNvWW52QVpEMnBjemtNRHRRSG91S0JoUW1EbGZ0YU1Xb0w3djRn?oc=5",
+    "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb"
   ],
   "startedAt": "2026-11-27T11:59:39.105Z",
-  "updatedAt": "2026-11-29T06:49:35.529Z",
+  "updatedAt": "2026-11-29T08:48:53.881Z",
   "importance": 5,
   "wantsStats": true,
   "articleSlug": "spanish-general-election",
-  "sourceCount": 12,
+  "sourceCount": 13,
   "seenHeadlines": [
     "Polls open for Spain general election",
     "Conservative and far-right projected majority"
