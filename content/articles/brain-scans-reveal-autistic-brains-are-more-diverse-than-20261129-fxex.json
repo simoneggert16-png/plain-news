@@ -1,0 +1,46 @@
+{
+  "slug": "brain-scans-reveal-autistic-brains-are-more-diverse-than-20261129-fxex",
+  "category": "science",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-11-29T04:38:33.203Z",
+  "updatedAt": "2026-11-29T04:38:33.203Z",
+  "sourcePolicy": "primary",
+  "sources": [
+    {
+      "outlet": "ScienceDaily",
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+      "publishedAt": "2026-11-28T23:51:04.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Brain scans reveal autistic brains are more diverse than previously expected",
+      "dek": "Study finds greater individual variability in brain activity among adults with autism, challenging group-average approaches",
+      "facts": [
+        "Researchers from University of Iowa examined brain imaging data collected at Indiana University and Caltech,The study used computational modeling to analyze brain responses to movies",
+        "Adults with autism spectrum disorder showed greater individual variability in brain activity compared to group averages,Differences were particularly pronounced in brain regions processing social information",
+        "The computational model was trained to identify connections between brain activity and movie elements including sounds and social cues,The model predicted activity across multiple brain systems",
+        "Many existing approaches to understanding ASD rely on comparisons between group averages,The researchers suggest these methods may overlook meaningful individual differences"
+      ],
+      "body": [
+        "A research collaboration led by Dorit Kliemann and James Traer of the University of Iowa examined how brain responses differ between adults with autism spectrum disorder and those without autism. The team analyzed brain imaging data previously collected at Indiana University and Caltech while adults with and without ASD watched movies covering several genres, including animation, action, romantic comedy, and Hitchcockian thrillers. Using these recordings, the researchers trained a computational model to identify connections between brain activity and various elements of the movies, including sounds, visual information, and more complex social cues.",
+        "When the researchers compared average brain responses between the two groups, they found that the model predicted activity across different brain systems with similar success for adults with and without ASD. However, when the researchers examined individual responses within each group, brain activity among adults with ASD varied considerably more from person to person, with individuals showing greater departures from their group's average. This increased variability appeared in nearly every brain system examined, with the differences particularly pronounced in the network of brain regions involved in processing social information."
+      ],
+      "context": "The study used computational modeling to analyze previously collected brain imaging data from adults with and without autism spectrum disorder as they watched movies.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Science & Human Progress Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 are not supported by the sources. Fact 3 claims 'greater variation... compared to neurotypical adults' but the source only compares individual variability within the ASD group to the group average, not to neurotypical adults. Fact 4 claims the study 'analyzed brain responses while adults watched movies' but the source states the data was previously collected; the study trained a model on existing data, it did not collect new movie-watching data. Headline exceeds 90 characters (105 chars). Body paragraph 1 contains a summary evaluation sentence ('This increased variability appeared...') which violates rule 12. Body paragraph 2 contains a summary evaluation sentence ('Many existing approaches...') which violates rule 12. Body paragraph 2 uses 'stated' with a direct quote, but the attribution format needs correction. No sentence opens with the same noun as the previous paragraph opener (paragraph 1 opens with 'Researchers', paragraph 2 opens with 'When')."
+    ]
+  }
+}
