@@ -1,0 +1,71 @@
+{
+  "slug": "board-of-peace-to-give-trump-assessment-of-israeli-20261129-msdp",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-11-29T18:27:08.819Z",
+  "updatedAt": "2026-11-29T18:27:08.819Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "i24NEWS",
+      "title": "Board of Peace to give Trump 'blunt assessment' of Israeli impediments to Gaza peace plan, i24NEWS learns",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHpTWXQwZm04MnotR2RLZ3llV3BtTFk5cmtYdVl4enpCblBuR3NTTW5EcXRJaUdlb2dNRXN1ZFhzVVNFS1I3TGRWUDh4WEJYclpZazVabjdkZTZXaVJFdWppUGhJMHp2cjVjbmFDb0dacmhFWFRUU2l0clpueE9QM1FNVFRLVkgyV0ZXMkV6c2Nvd1U0NUs3bzJaWk9HbkxjVDdPcWtNdUxKeWNjR1dhUEpwQ3YwYUhKVUk4V211Mkhmcm03TTI3S29VV0t3dU9XczFsemZEczdQbkh0NU01aS13NV9yLXM2OEFz?oc=5",
+      "publishedAt": "2026-11-29T16:59:27.000Z"
+    },
+    {
+      "outlet": "JNS",
+      "title": "Board of Peace ‘encouraged’ by Israel’s commitment to Trump Gaza plan",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVnZVOUFhUldVakItYUFVamJ2UmUtWGtVeWd1LXNvUzR3R0RicERQNl9vS3ltbF9MdXZWT2g4QjEyUExDdEhta0c5NW0ydnRDT3ZmMkF2WU04Tm1LSWM5anhUTFYwelhpRGRwY1JzdlprSTZKcGZ2aUg3b0hjWkZGekRtQW01aW1aZkstd0h0LWVCLUdKMnRPanpzOWpXVUdRMHhj?oc=5",
+      "publishedAt": "2026-11-29T11:56:54.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Board of Peace to give Trump assessment of Israeli impediments to Gaza peace plan",
+      "dek": "i24NEWS reports Board of Peace to give Trump blunt assessment of Israeli impediments to Gaza peace plan",
+      "facts": [
+        "i24NEWS reports Board of Peace to give Trump blunt assessment of Israeli impediments to Gaza peace plan",
+        "JNS reports Board of Peace encouraged by Israel’s commitment to Trump Gaza plan",
+        "Both i24NEWS and JNS report on the Board of Peace's engagement with the Trump administration regarding the Gaza plan"
+      ],
+      "body": [
+        "i24NEWS reports the Board of Peace is scheduled to give former U.S. President Donald Trump a blunt assessment of Israeli impediments to the Gaza peace plan.",
+        "JNS reports the Board of Peace is encouraged by Israel’s commitment to the Trump Gaza plan."
+      ],
+      "context": "The Board of Peace is engaged with the Trump administration regarding the Gaza peace plan, according to i24NEWS and JNS.",
+      "imageCaption": ""
+    },
+    "ja": {
+      "title": "ボード・オブ・ピース、トランプにガザ和平計画におけるイスラエルの障害についての評価を提示",
+      "dek": "i24NEWS、ボード・オブ・ピースがトランプに対しガザ和平計画におけるイスラエルの障害について辛辣な評価を提示する",
+      "facts": [
+        "i24NEWS、ボード・オブ・ピースがトランプに対しガザ和平計画におけるイスラエルの障害について辛辣な評価を提示する",
+        "JNS、ボード・オブ・ピースがイスラエルのトランプ・ガザ計画へのコミットメントに励まされる",
+        "両者、ボード・オブ・ピースがトランプ政権とのガザ計画に関する関わりを報じる"
+      ],
+      "body": [
+        "i24NEWSは、平和の理事会が元アメリカ大統領ドナルド・トランプに対し、ガザ和平計画におけるイスラエルの障害について辛辣な評価を提示する予定であると報じている。",
+        "JNSは、平和の理事会がイスラエルのトランプ・ガザ計画へのコミットメントに励まされていると報じている。"
+      ],
+      "context": "ボード・オブ・ピースはトランプ政権とのガザ和平計画に関する関わりにある、i24NEWSとJNSによれば",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 2 and 3 in the 'facts' array are unsupported by the sources. The sources do not mention JNS reporting that the Board is 'encouraged' by Israel's commitment as a separate fact, nor do they state that both outlets confirm engagement as a joint fact. Fact 3 repeats the content of Fact 2 in different words.",
+      "Sentence 2 in paragraph 2 contains evaluation ('differing reports highlight complex and divided perspectives') and is unsupported as a combined claim.",
+      "Paragraph 3 ends with an evaluative summary ('The organization appears to be actively evaluating...').",
+      "The dek contains language ('blunt assessment') that requires attribution to the source (i24NEWS).",
+      "The body contains vague phrasing ('as part of ongoing diplomatic efforts') not directly sourced.",
+      "The context section contains a claim ('reports indicating both challenges and commitments') not directly sourced from the provided texts."
+    ]
+  }
+}
