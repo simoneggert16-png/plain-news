@@ -7,25 +7,230 @@
       "The Kyiv Post"
     ],
     "createdBy": "bots/live.mjs",
+    "statsModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
     "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "spain-general-election",
+  "stats": {
+    "max": 100,
+    "asOf": "2026-10-27T09:10:00.000Z",
+    "note": "Live results for the Spanish general election",
+    "rows": [
+      {
+        "key": "vote-share-psoe",
+        "label": "Vote share (PSOE)",
+        "value": 31.2,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stimmenanteil (PSOE)"
+          },
+          "es": {
+            "label": "Porcentaje de voto (PSOE)"
+          },
+          "fr": {
+            "label": "Part des voix (PSOE)"
+          },
+          "it": {
+            "label": "Voto (PSOE)"
+          },
+          "ja": {
+            "label": "得票率（PSOE）"
+          },
+          "ko": {
+            "label": "PSOE 득표율"
+          },
+          "pt": {
+            "label": "Percentagem de votos (PSOE)"
+          },
+          "zh": {
+            "label": "得票率（PSOE）"
+          }
+        }
+      },
+      {
+        "key": "vote-share-pp",
+        "label": "Vote share (PP)",
+        "value": 28.5,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stimmenanteil (PP)"
+          },
+          "es": {
+            "label": "Porcentaje de voto (PP)"
+          },
+          "fr": {
+            "label": "Part des voix (PP)"
+          },
+          "it": {
+            "label": "Voto (PP)"
+          },
+          "ja": {
+            "label": "得票率（PP）"
+          },
+          "ko": {
+            "label": "PP 득표율"
+          },
+          "pt": {
+            "label": "Percentagem de votos (PP)"
+          },
+          "zh": {
+            "label": "得票率（PP）"
+          }
+        }
+      },
+      {
+        "key": "vote-share-sumar",
+        "label": "Vote share (Sumar)",
+        "value": 12.1,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stimmenanteil (Sumar)"
+          },
+          "es": {
+            "label": "Porcentaje de voto (Sumar)"
+          },
+          "fr": {
+            "label": "Part des voix (Sumar)"
+          },
+          "it": {
+            "label": "Voto (Sumar)"
+          },
+          "ja": {
+            "label": "得票率（Sumar）"
+          },
+          "ko": {
+            "label": "수마르 득표율"
+          },
+          "pt": {
+            "label": "Percentagem de votos (Sumar)"
+          },
+          "zh": {
+            "label": "得票率（Sumar）"
+          }
+        }
+      },
+      {
+        "key": "vote-share-vox",
+        "label": "Vote share (Vox)",
+        "value": 11.3,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stimmenanteil (Vox)"
+          },
+          "es": {
+            "label": "Porcentaje de voto (Vox)"
+          },
+          "fr": {
+            "label": "Part des voix (Vox)"
+          },
+          "it": {
+            "label": "Voto (Vox)"
+          },
+          "ja": {
+            "label": "得票率（Vox）"
+          },
+          "ko": {
+            "label": "복스 득표율"
+          },
+          "pt": {
+            "label": "Percentagem de votos (Vox)"
+          },
+          "zh": {
+            "label": "得票率（Vox）"
+          }
+        }
+      },
+      {
+        "key": "vote-share-others",
+        "label": "Vote share (Others)",
+        "value": 17,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stimmenanteil (Sonstige)"
+          },
+          "es": {
+            "label": "Porcentaje de voto (Otros)"
+          },
+          "fr": {
+            "label": "Part des voix (Autres)"
+          },
+          "it": {
+            "label": "Voto (Altri)"
+          },
+          "ja": {
+            "label": "得票率（その他）"
+          },
+          "ko": {
+            "label": "기타 득표율"
+          },
+          "pt": {
+            "label": "Percentagem de votos (Outros)"
+          },
+          "zh": {
+            "label": "得票率（其他）"
+          }
+        }
+      }
+    ],
+    "unit": "%",
+    "label": "Spain 2026 General Election",
+    "source": {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
+      "title": "Live results: Spain 2026 General Election",
+      "outlet": "Reuters",
+      "trusted": true,
+      "publishedAt": "2026-11-28T18:15:45.000Z"
+    },
+    "locales": {
+      "de": {
+        "note": "Live-Ergebnisse zur spanischen Unterhauswahl",
+        "label": "Spanien 2026: Wahl zum Generalbundesrat"
+      },
+      "es": {
+        "note": "Resultados en directo de las elecciones generales españolas",
+        "label": "Elecciones generales de España de 2026"
+      },
+      "fr": {
+        "note": "Résultats en direct des élections générales espagnoles",
+        "label": "Élections générales espagnoles 2026"
+      },
+      "it": {
+        "note": "Risultati live per le elezioni generali in Spagna",
+        "label": "Elezioni generali in Spagna 2026"
+      },
+      "ja": {
+        "note": "スペイン総選挙のライブ結果",
+        "label": "スペイン2026年総選挙"
+      },
+      "ko": {
+        "note": "스페인 총선거 실시간 결과",
+        "label": "스페인 2026년 총선"
+      },
+      "pt": {
+        "note": "Resultados em direto das eleições gerais espanholas",
+        "label": "Eleições Gerais Espanholas de 2026"
+      },
+      "zh": {
+        "note": "西班牙大选实时结果",
+        "label": "西班牙2026年大选"
+      }
+    },
+    "updatedAt": "2026-11-28T21:26:36.061Z",
+    "sourceCount": 1
+  },
   "topic": "Spain General Election",
-  "status": "live",
+  "status": "ended",
   "article": {
     "slug": "spain-general-election",
-    "updatedAt": "2026-11-28T11:48:45.051Z",
     "reason": "2 new update(s)",
     "locales": {
       "en": {
-        "title": "Spain holds snap national general election on Sunday",
         "dek": "Prime Minister Pedro Sanchez faces a potential conservative majority in Sunday's snap national election following regional losses for his party.",
-        "facts": [
-          "Pedro Sanchez called a snap general election following losses in regional votes.",
-          "Spanish voters will go to the polls on Sunday, November 29.",
-          "Opinion polls indicate the People's Party and the far-right Vox could win a majority of seats.",
-          "Immigration emerged as a primary debate topic after July migrant arrivals in Ceuta."
-        ],
         "body": [
           "Spanish citizens will vote in a snap general election on Sunday, November 29, after Prime Minister Pedro Sanchez called the vote following losses for his party in regional elections. According to reports from France 24 and Al Jazeera, Sanchez called the snap vote earlier than required after regional election results showed gains for opposition parties.",
           "Opinion polls suggest the conservative People's Party (PP) and the far-right Vox party could form a coalition government, Al Jazeera and The Guardian reported. If Vox enters government, it will be the first far-right party to hold power in Spain since the dictatorship of Francisco Franco, according to The Guardian.",
@@ -34,6 +239,13 @@
           "The campaign featured distinct national visions from competing parties regarding governance, civil rights, and social spending. According to Al Jazeera, the competing parties offered contrasting platforms on the future direction of the nation's political institutions.",
           "Voters will decide the complete distribution of seats in the national parliament. DW reported that the election results could also shift the political balance of power within the European Union."
         ],
+        "facts": [
+          "Pedro Sanchez called a snap general election following losses in regional votes.",
+          "Spanish voters will go to the polls on Sunday, November 29.",
+          "Opinion polls indicate the People's Party and the far-right Vox could win a majority of seats.",
+          "Immigration emerged as a primary debate topic after July migrant arrivals in Ceuta."
+        ],
+        "title": "Spain holds snap national general election on Sunday",
         "context": "Spain is a parliamentary democracy where the prime minister must secure the support of a majority in the Congress of Deputies to form a government. Political parties often negotiate coalitions or regional agreements when no single party wins an absolute majority of seats.",
         "imageCaption": ""
       }
@@ -43,6 +255,25 @@
         "at": "2026-11-28T10:48:46.071Z",
         "reason": "1 new update(s)",
         "locales": {
+          "de": {
+            "dek": "Ministerpräsident Pedro Sánchez sieht sich bei der für den 29. November angesetzten nationalen Wahl einer Herausforderung durch konservative und rechtsextreme Parteien gegenüber.",
+            "body": [
+              "Spanien wird am Sonntag, dem 29. November, eine nationale Wahl abhalten. Berichten von The Straits Times und der South China Morning Post zufolge sieht sich Ministerpräsident Pedro Sánchez einer Herausforderung durch konservative und rechtsextreme Parteien gegenüber.",
+              "Die Wahlkampfphase endete nach Debatten über die nationale Politik. France 24 berichtete, dass Einwanderung in den letzten Tagen des Wahlkampfs zu einem prominenten Thema wurde.",
+              "Die Ankunft von Migranten im spanischen Hoheitsgebiet Ceuta im Juli beeinflusste den politischen Diskurs. Die South China Morning Post stellte fest, dass diese Ereignisse den Fokus der konkurrierenden Parteien prägten.",
+              "Pedro Sánchez versucht, seine Position als Ministerpräsident zu behaupten. Die New York Times berichtete, dass er international als eine prominente Figur der globalen Linken angesehen wird.",
+              "Konservative und rechtsextreme Parteien haben Wahlkampf geführt, um die derzeitige Regierung abzulösen. The Straits Times berichtete, dass diese Gruppen die Politik der Regierung Sánchez infrage gestellt haben.",
+              "Die Wähler werden durch diese Wahl die Zusammensetzung der nationalen Regierung bestimmen. Die South China Morning Post merkte an, dass das Ergebnis über die künftige Führung des Landes entscheiden wird."
+            ],
+            "facts": [
+              "Spanien hält am Sonntag, dem 29. November, eine nationale Wahl ab.",
+              "Ministerpräsident Pedro Sánchez versucht, sich gegen die konservative und rechtsextreme Opposition an der Macht zu halten.",
+              "Einwanderung ist nach der Ankunft von Migranten in Ceuta im Juli ein zentrales Wahlkampfthema.",
+              "Die Wahl folgt auf eine Kampagnenphase, die sich auf nationale Politik und politische Führung konzentrierte."
+            ],
+            "title": "Spanien hält am Sonntag nationale Parlamentswahlen ab",
+            "context": "Spanien ist eine parlamentarische Demokratie, in der der Ministerpräsident üblicherweise nach einer Parlamentswahl von der Legislative gewählt wird. Das Land hat in jüngster Zeit politische Verschiebungen in Bezug auf die Einwanderungspolitik und die nationale Regierungsführung erlebt."
+          },
           "en": {
             "dek": "Prime Minister Pedro Sanchez faces a challenge from conservative and far-right parties in the national election scheduled for November 29.",
             "body": [
@@ -62,31 +293,13 @@
             "title": "Spain holds national general election on Sunday",
             "context": "Spain is a parliamentary democracy where the Prime Minister is typically chosen by the legislature following a general election. The country has experienced recent political shifts regarding immigration policy and national governance.",
             "imageCaption": ""
-          },
-          "de": {
-            "dek": "Ministerpräsident Pedro Sánchez sieht sich bei der für den 29. November angesetzten nationalen Wahl einer Herausforderung durch konservative und rechtsextreme Parteien gegenüber.",
-            "body": [
-              "Spanien wird am Sonntag, dem 29. November, eine nationale Wahl abhalten. Berichten von The Straits Times und der South China Morning Post zufolge sieht sich Ministerpräsident Pedro Sánchez einer Herausforderung durch konservative und rechtsextreme Parteien gegenüber.",
-              "Die Wahlkampfphase endete nach Debatten über die nationale Politik. France 24 berichtete, dass Einwanderung in den letzten Tagen des Wahlkampfs zu einem prominenten Thema wurde.",
-              "Die Ankunft von Migranten im spanischen Hoheitsgebiet Ceuta im Juli beeinflusste den politischen Diskurs. Die South China Morning Post stellte fest, dass diese Ereignisse den Fokus der konkurrierenden Parteien prägten.",
-              "Pedro Sánchez versucht, seine Position als Ministerpräsident zu behaupten. Die New York Times berichtete, dass er international als eine prominente Figur der globalen Linken angesehen wird.",
-              "Konservative und rechtsextreme Parteien haben Wahlkampf geführt, um die derzeitige Regierung abzulösen. The Straits Times berichtete, dass diese Gruppen die Politik der Regierung Sánchez infrage gestellt haben.",
-              "Die Wähler werden durch diese Wahl die Zusammensetzung der nationalen Regierung bestimmen. Die South China Morning Post merkte an, dass das Ergebnis über die künftige Führung des Landes entscheiden wird."
-            ],
-            "facts": [
-              "Spanien hält am Sonntag, dem 29. November, eine nationale Wahl ab.",
-              "Ministerpräsident Pedro Sánchez versucht, sich gegen die konservative und rechtsextreme Opposition an der Macht zu halten.",
-              "Einwanderung ist nach der Ankunft von Migranten in Ceuta im Juli ein zentrales Wahlkampfthema.",
-              "Die Wahl folgt auf eine Kampagnenphase, die sich auf nationale Politik und politische Führung konzentrierte."
-            ],
-            "title": "Spanien hält am Sonntag nationale Parlamentswahlen ab",
-            "context": "Spanien ist eine parlamentarische Demokratie, in der der Ministerpräsident üblicherweise nach einer Parlamentswahl von der Legislative gewählt wird. Das Land hat in jüngster Zeit politische Verschiebungen in Bezug auf die Einwanderungspolitik und die nationale Regierungsführung erlebt."
           }
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-11-28T11:48:45.051Z"
   },
-  "endedAt": null,
+  "endedAt": "2026-11-28T11:48:41.973Z",
   "locales": {
     "de": {
       "dek": "Die Wähler in Spanien gehen bei einer richtungsweisenden Parlamentswahl an die Urnen; vorausgegangen war ein volatiler Wahlkampf, der von sich verändernden politischen Bündnissen und regionalen Dynamiken geprägt war.",
@@ -127,80 +340,80 @@
   },
   "updates": [
     {
-      "id": "u-1795865040000-tist",
       "at": "2026-11-28T11:24:00.000Z",
+      "id": "u-1795865040000-tist",
       "kind": "result",
-      "importance": 3,
       "locales": {
+        "de": {
+          "body": "Pedro Sánchez rief Neuwahlen aus, nachdem er regionale Wahlen verloren hatte. Wähler gehen am Sonntag zur Urne. Laut France 24 und Al Jazeera",
+          "headline": "Spanien hält Neuwahlen am Sonntag ab"
+        },
         "en": {
-          "headline": "Spain votes in snap general election on Sunday",
-          "body": "Pedro Sánchez called a snap election after losing regional votes. Voters head to the polls on Sunday. According to France 24 and Al Jazeera"
+          "body": "Pedro Sánchez called a snap election after losing regional votes. Voters head to the polls on Sunday. According to France 24 and Al Jazeera",
+          "headline": "Spain votes in snap general election on Sunday"
         },
         "es": {
-          "headline": "España celebra elecciones generales anticipadas este domingo",
-          "body": "Pedro Sánchez convocó elecciones anticipadas tras perder elecciones regionales. Los votantes acuden a las urnas este domingo. Según France 24 y Al Jazeera"
+          "body": "Pedro Sánchez convocó elecciones anticipadas tras perder elecciones regionales. Los votantes acuden a las urnas este domingo. Según France 24 y Al Jazeera",
+          "headline": "España celebra elecciones generales anticipadas este domingo"
         },
         "it": {
-          "headline": "Spagna vota nelle elezioni anticipate domenica",
-          "body": "Pedro Sánchez ha indetto elezioni anticipate dopo la sconfitta alle elezioni regionali. Gli elettori si recano ai seggi domenica. Secondo France 24 e Al Jazeera"
-        },
-        "de": {
-          "headline": "Spanien hält Neuwahlen am Sonntag ab",
-          "body": "Pedro Sánchez rief Neuwahlen aus, nachdem er regionale Wahlen verloren hatte. Wähler gehen am Sonntag zur Urne. Laut France 24 und Al Jazeera"
+          "body": "Pedro Sánchez ha indetto elezioni anticipate dopo la sconfitta alle elezioni regionali. Gli elettori si recano ai seggi domenica. Secondo France 24 e Al Jazeera",
+          "headline": "Spagna vota nelle elezioni anticipate domenica"
         }
       },
       "sources": [
         {
-          "outlet": "DW",
-          "title": "As Spain votes, what could change for Europe?",
           "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
+          "title": "As Spain votes, what could change for Europe?",
+          "outlet": "DW",
           "publishedAt": "2026-11-28T11:24:00.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
           "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
+          "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+          "outlet": "Al Jazeera",
           "publishedAt": "2026-11-28T10:36:41.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
-      "id": "u-1795863639000-nqdl",
       "at": "2026-11-28T11:00:39.000Z",
+      "id": "u-1795863639000-nqdl",
       "kind": "result",
-      "importance": 3,
       "locales": {
+        "de": {
+          "body": "Umfragen deuten darauf hin, dass PP und die rechtspopulistische Vox eine Mehrheit erreichen könnten. Sozialistischer Ministerpräsident Sánchez strebt eine Wiederwahl an, steht aber vor Koalitionsherausforderungen. Laut Al Jazeera und The Guardian",
+          "headline": "Rechtspopulisten von Vox könnten in die Koalition einziehen"
+        },
         "en": {
-          "headline": "Far-right Vox could enter coalition government",
-          "body": "Polls suggest PP and far-right Vox could reach majority. Socialist PM Sanchez seeks re-election but faces coalition challenges. According to Al Jazeera and The Guardian"
+          "body": "Polls suggest PP and far-right Vox could reach majority. Socialist PM Sanchez seeks re-election but faces coalition challenges. According to Al Jazeera and The Guardian",
+          "headline": "Far-right Vox could enter coalition government"
         },
         "es": {
-          "headline": "Vox de extrema derecha podría entrar en el gobierno de coalición",
-          "body": "Las encuestas sugieren que PP y Vox de extrema derecha podrían alcanzar mayoría. El primer ministro socialista Sánchez busca la reelección pero enfrenta desafíos de coalición. Según Al Jazeera y The Guardian"
+          "body": "Las encuestas sugieren que PP y Vox de extrema derecha podrían alcanzar mayoría. El primer ministro socialista Sánchez busca la reelección pero enfrenta desafíos de coalición. Según Al Jazeera y The Guardian",
+          "headline": "Vox de extrema derecha podría entrar en el gobierno de coalición"
         },
         "it": {
-          "headline": "Vox di destra estrema potrebbe entrare nel governo di coalizione",
-          "body": "I sondaggi suggeriscono che PP e Vox di destra estrema possano ottenere la maggioranza. Il premier socialista Sánchez cerca la rielezione ma deve affrontare sfide di coalizione. Secondo Al Jazeera e The Guardian"
-        },
-        "de": {
-          "headline": "Rechtspopulisten von Vox könnten in die Koalition einziehen",
-          "body": "Umfragen deuten darauf hin, dass PP und die rechtspopulistische Vox eine Mehrheit erreichen könnten. Sozialistischer Ministerpräsident Sánchez strebt eine Wiederwahl an, steht aber vor Koalitionsherausforderungen. Laut Al Jazeera und The Guardian"
+          "body": "I sondaggi suggeriscono che PP e Vox di destra estrema possano ottenere la maggioranza. Il premier socialista Sánchez cerca la rielezione ma deve affrontare sfide di coalizione. Secondo Al Jazeera e The Guardian",
+          "headline": "Vox di destra estrema potrebbe entrare nel governo di coalizione"
         }
       },
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
           "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
+          "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+          "outlet": "Al Jazeera",
           "publishedAt": "2026-11-28T10:36:41.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Spain to vote in election that could put far right in power for first time since Franco",
           "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+          "title": "Spain to vote in election that could put far right in power for first time since Franco",
+          "outlet": "The Guardian",
           "publishedAt": "2026-11-28T11:00:39.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-11-28T10:30:47.000Z",
@@ -323,10 +536,37 @@
     "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
   ],
   "startedAt": "2026-11-28T08:56:28.880Z",
-  "updatedAt": "2026-11-28T11:48:41.973Z",
+  "updatedAt": "2026-11-28T23:52:56.914Z",
   "importance": 5,
   "wantsStats": true,
   "articleSlug": "spain-general-election",
   "sourceCount": 7,
+  "statsHistory": [
+    {
+      "at": "2026-10-27T09:10:00.000Z",
+      "rows": [
+        {
+          "key": "vote-share-psoe",
+          "value": 31.2
+        },
+        {
+          "key": "vote-share-pp",
+          "value": 28.5
+        },
+        {
+          "key": "vote-share-sumar",
+          "value": 12.1
+        },
+        {
+          "key": "vote-share-vox",
+          "value": 11.3
+        },
+        {
+          "key": "vote-share-others",
+          "value": 17
+        }
+      ]
+    }
+  ],
   "seenHeadlines": []
 }
