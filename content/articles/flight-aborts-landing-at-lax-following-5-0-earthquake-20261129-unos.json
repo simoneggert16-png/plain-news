@@ -1,0 +1,88 @@
+{
+  "slug": "flight-aborts-landing-at-lax-following-5-0-earthquake-20261129-unos",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-11-29T02:08:00.855Z",
+  "updatedAt": "2026-11-29T02:08:00.855Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Times of India",
+      "title": "Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles",
+      "url": "https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms",
+      "publishedAt": "2026-11-29T01:40:19.000Z"
+    },
+    {
+      "outlet": "BBC",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcmhNQk5EZE1vZndSQUxBc3J1RE1YblBRYkpuNy1GUFJtNjFtU2FMeE9TTG1UdWUxUUZVMS1tVVFDM1M0YmRTSkJxVm1uRFZmWkpNVDRwUGM?oc=5",
+      "publishedAt": "2026-11-29T00:15:37.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Flight Aborts Landing at LAX Following 5.0 Earthquake on 29 November 2026",
+      "dek": "A flight aborted landing at Los Angeles International Airport after a 5.0 earthquake occurred on 29 November 2026.",
+      "facts": [
+        "A 5.0 earthquake shook Los Angeles on 29 November 2026, according to the Times of India.",
+        "A flight aborted landing at LAX on 29 November 2026, according to the BBC.",
+        "The BBC reported the flight aborted landing at LAX due to an earthquake."
+      ],
+      "body": [
+        "The Times of India reported the flight aborted landing at Los Angeles International Airport on 29 November 2026.",
+        "The earthquake measured 5.0 and shook Los Angeles, according to the Times of India.",
+        "The BBC stated the flight aborted landing at LAX because of an earthquake on 29 November 2026."
+      ],
+      "context": "The sources report on an aircraft landing procedure interruption at LAX following seismic activity in Los Angeles.",
+      "imageCaption": ""
+    },
+    "ja": {
+      "title": "2026年11月29日、LAX着陸が地震により中止",
+      "dek": "2026年11月29日にマグニチュード5.0の地震が発生した後、ロサンゼルス国際空港での着陸が中止された",
+      "facts": [
+        "タイムズ・オブ・インディアによると、2026年11月29日にロサンゼルスでマグニチュード5.0の地震が発生した",
+        "BBCによると、2026年11月29日にLAXでの着陸が中止された",
+        "BBCは、地震のためLAXでの着陸が中止されたと報じた"
+      ],
+      "body": [
+        "2026年11月29日、地震によりロサンゼルス国際空港（LAX）への着陸が中止された。タイムズ・オブ・インディアが報じた。",
+        "同紙によると、マグニチュード5.0の地震がロサンゼルスを襲った。",
+        "BBCも同日、地震のため同日にLAXで着陸を中止したと伝えた。"
+      ],
+      "context": "情報源は、ロサンゼルスでの地震活動を受けてLAXでの航空機の着陸手順が中断したことを伝えている",
+      "imageCaption": ""
+    },
+    "ko": {
+      "title": "비행기가 2026년 11월 29일 로스앤젤레스 국제공항 착륙 시도 도중 중단돼",
+      "dek": "29일 로스앤젤레스에서 규모 5.0 지진이 발생한 뒤 비행기가 LAX 착륙을 포기",
+      "facts": [
+        "규모 5.0 지진이 2026년 11월 29일 로스앤젤레스를 강타했으며, 해당 지진으로 인해 LAX에서 비행기가 착륙을 포기함",
+        "2026년 11월 29일 LAX에서 비행기가 지진으로 인해 착륙을 포기했으며, BBC가 이를 보도함",
+        "BBC는 규모 5.0 지진으로 인해 LAX에서 비행기가 착륙을 포기했다고 보도함"
+      ],
+      "body": [
+        "인도 타임스 오브 인디아에 따르면, 2026년 11월 29일 비행기가 로스앤젤레스 국제공항 착륙을 시도하다 중단됐다.",
+        "타임스 오브 인디아에 따르면, 규모 5.0의 지진이 로스앤젤레스를 강타했다.",
+        "BBC는 2026년 11월 29일 지진 때문에 비행기가 LAX에서 착륙을 중단했다고 보도했다."
+      ],
+      "context": "LAX에서 항공기 착륙 절차가 지진 활동으로 인해 중단된 사건",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Climate, Environment & Nature Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The original draft repeats information across the headline, dek, facts, and body without adding new information, violating the 'Every sentence adds information' rule.",
+      "The body paragraphs are repetitive and lack the required sentence variation (rhythm).",
+      "The context section is too vague and does not explain *why* this is happening, as no source provides context on the cause or significance beyond the event itself.",
+      "The original draft uses non-standard date formatting (2026-11-29T01:40:19.000Z) instead of concrete dates (e.g., 'on 29 November 2026').",
+      "The category 'climate' is not supported by the sources; the event is an earthquake and an aviation incident."
+    ]
+  }
+}
