@@ -1,0 +1,84 @@
+{
+  "slug": "preliminary-5-0-earthquake-strikes-off-the-coast-near-20261129-nnce",
+  "category": "science",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1333x1333+0+0/resize/100/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F65%2F71%2F3283b46041b991bfa6875c9aab0a%2Fmiguel-macias.jpg",
+  "imageCredit": "NPR",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-11-29T00:02:54.751Z",
+  "updatedAt": "2026-11-29T00:02:54.751Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "NPR",
+      "title": "Why Spain's upcoming election matters to the world",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "publishedAt": "2026-11-28T22:31:17.000Z"
+    },
+    {
+      "outlet": "CNN",
+      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+      "publishedAt": "2026-11-28T17:47:44.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+      "dek": "Numerous aftershocks were felt after a preliminary 5.0 earthquake struck off the coast near Los Angeles, according to CNN.",
+      "facts": [
+        "A preliminary 5.0 earthquake struck off the coast near Los Angeles.",
+        "Numerous aftershocks were felt after the earthquake.",
+        "CNN reported the event on 28 November 2026."
+      ],
+      "body": [
+        "CNN reported on 28 November 2026 that a preliminary 5.0 earthquake struck off the coast near Los Angeles. Numerous aftershocks were felt after the quake.",
+        "The network published the report on 28 November 2026. The source did not include details about damage, injuries, or the cause of the earthquake, and no other information was provided."
+      ],
+      "context": "CNN reported the earthquake on 28 November 2026. The source did not provide background on the cause of the earthquake or its impact.",
+      "imageCaption": "Headshot of Miguel Macias"
+    },
+    "de": {
+      "title": "Vorläufige Erdbeben der Stärke 5,0 vor der Küste vor Los Angeles",
+      "dek": "Nach einem vorläufigen Erdbeben der Stärke 5,0 vor der Küste vor Los Angeles wurden zahlreiche Nachbeben gespürt, wie CNN berichtete.",
+      "facts": [
+        "Vorläufiges Erdbeben der Stärke 5,0 vor der Küste vor Los Angeles",
+        "Zahlreiche Nachbeben nach dem Erdbeben",
+        "CNN berichtete am 28. November 2026"
+      ],
+      "body": [
+        "CNN berichtete am 28. November 2026, dass ein vorläufiges Erdbeben der Stärke 5,0 vor der Küste in der Nähe von Los Angeles registriert wurde. Zahlreiche Nachbeben wurden nach dem Beben spürbar.",
+        "Das Netzwerk veröffentlichte den Bericht am 28. November 2026. Die Quelle enthielt keine Details zu Sachschäden, Verletzungen oder der Ursache des Erdbebens und lieferte keine weiteren Informationen."
+      ],
+      "context": "CNN berichtete am 28. November 2026. Die Quelle lieferte keine Hintergrundinformationen zur Ursache des Erdbebens oder zu dessen Auswirkungen.",
+      "imageCaption": "Aufnahme von Miguel Macias"
+    },
+    "es": {
+      "title": "Terremoto preliminar de magnitud 5.0 frente a la costa cerca de Los Ángeles",
+      "dek": "Numerosos réplicas se sintieron tras un terremoto preliminar de magnitud 5.0 frente a la costa cerca de Los Ángeles, según CNN.",
+      "facts": [
+        "Un terremoto preliminar de magnitud 5.0 golpeó frente a la costa cerca de Los Ángeles",
+        "Numerosos réplicas se sintieron tras el terremoto",
+        "CNN informó del suceso el 28 de noviembre de 2026"
+      ],
+      "body": [
+        "CNN informó el 28 de noviembre de 2026 que un terremoto preliminar de magnitud 5.0 sacudió frente a la costa cerca de Los Ángeles. Numerosos réplicas se sintieron después del sismo.",
+        "La cadena publicó el informe el 28 de noviembre de 2026. La fuente no incluyó detalles sobre daños, heridos ni la causa del terremoto, y no se proporcionó otra información."
+      ],
+      "context": "CNN informó del terremoto el 28 de noviembre de 2026. La fuente no proporcionó información sobre la causa del terremoto ni su impacto.",
+      "imageCaption": "Retrato de Miguel Macias"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "stepfun-ai/step-5-preview",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Body included irrelevant sentences about Spain's election and NPR's funding policy that are unrelated to the earthquake report.",
+      "Second body sentence restated the location without adding new information.",
+      "Context contained meta-commentary about the sources instead of neutral background.",
+      "After removing unsupported and irrelevant content, the single relevant source is too thin to fill three or more paragraphs without invention."
+    ]
+  }
+}
