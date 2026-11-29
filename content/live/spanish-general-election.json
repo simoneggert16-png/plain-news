@@ -7,7 +7,7 @@
       "The Straits Times"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "spanish-general-election",
   "topic": "Spanish General Election",
@@ -358,6 +358,64 @@
     }
   },
   "updates": [
+    {
+      "id": "u-1795983502000-8zx8",
+      "at": "2026-11-29T20:18:22.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Vote counting underway after polls close across Spain",
+          "body": "A voter survey projected Socialist Prime Minister Pedro Sanchez's party would finish second according to Al Jazeera. The Hill reports exit polls project a right-wing majority in Spain."
+        },
+        "fr": {
+          "headline": "Le dépouillement des votes se poursuit après la fermeture des bureaux de vote en Espagne",
+          "body": "Un sondage électoral projetait que le parti du Premier ministre socialiste Pedro Sánchez terminerait deuxième selon Al Jazeera. The Hill rapporte que les sondages sortants projettent une majorité de droite en Espagne."
+        },
+        "es": {
+          "headline": "Recuento de votos tras el cierre de los colegios electorales en toda España",
+          "body": "Una encuesta a votantes proyectaba que el partido del primer ministro socialista Pedro Sánchez quedaría segundo, según Al Jazeera. The Hill informa que las encuestas a la salida de los colegios proyectan una mayoría de derecha en España."
+        },
+        "it": {
+          "headline": "Spagna, spoglio in corso dopo la chiusura dei seggi",
+          "body": "Un sondaggio tra gli elettori ha proiettato che il partito del primo ministro socialista Pedro Sanchez si classificherebbe al secondo posto secondo Al Jazeera. The Hill riporta che i sondaggi di uscita prevedono una maggioranza di destra in Spagna."
+        },
+        "pt": {
+          "headline": "Contagem de votos em curso após fecho dos comícios em Espanha",
+          "body": "Uma sondagem eleitoral projetou que o partido do primeiro-ministro socialista Pedro Sánchez terminaria em segundo lugar, segundo a Al Jazeera. O The Hill projeta uma maioria de direita com base nas sondagens de saída."
+        },
+        "de": {
+          "headline": "Stimmzettelzählung läuft nach Schließung der Wahllokale in Spanien",
+          "body": "Eine Wählerumfrage projizierte nach Al Jazeera, dass Sozialist Premierminister Pedro Sánchez' Partei nach Platz zwei abschneiden würde. The Hill berichtet von Exit-Polls, die eine Mehrheit der Rechten in Spanien projizieren."
+        },
+        "ja": {
+          "headline": "スペイン全土で投票終了、開票作業進む",
+          "body": "アルジャジーラによると、有権者調査では社会党のペドロ・サンチェス首相の党が2位となる見通しだった。ザ・ヒルは、出口調査がスペインでの右派過半数を予測していると報じた。"
+        },
+        "ko": {
+          "headline": "스페인 전역 투표소 폐쇄 후 개표 진행",
+          "body": "알자지라에 따르면 한 유권자 조사에서 페드로 산체스 사회주의 총리의 당이 2위에 그칠 것으로 전망됐다. 더 힐은 출구조사 결과 스페인에서 우파 다수가 차지할 것으로 전망된다고 보도했다."
+        },
+        "zh": {
+          "headline": "西班牙各地投票站关闭后开始计票",
+          "body": "据半岛电视台报道，一项选民调查预测，社会党首相佩德罗·桑切斯的政党将位居第二。《国会山报》报道，出口民调显示西班牙将出现右翼多数。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Van Hollen says voters are hungry for change, haven’t fully ‘hired’ Democrats",
+          "url": "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
+          "publishedAt": "2026-11-29T20:18:22.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Vote counting underway after polls close across Spain",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+          "publishedAt": "2026-11-29T19:20:37.000Z"
+        }
+      ]
+    },
     {
       "id": "u-1795982642000-lnqx",
       "at": "2026-11-29T20:04:02.000Z",
@@ -1223,14 +1281,17 @@
     "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
     "https://www.lemonde.fr/en/international/article/2026/11/29/voter-turnout-exceeds-45-in-spanish-legislative-elections_6791381_4.html",
     "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-    "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability"
+    "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+    "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+    "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
+    "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
   ],
   "startedAt": "2026-11-27T11:59:39.105Z",
-  "updatedAt": "2026-11-29T20:14:57.551Z",
+  "updatedAt": "2026-11-29T21:23:51.762Z",
   "importance": 5,
   "wantsStats": true,
   "articleSlug": "spanish-general-election",
-  "sourceCount": 15,
+  "sourceCount": 16,
   "seenHeadlines": [
     "Polls open for Spain general election",
     "Conservative and far-right projected majority"
