@@ -1,0 +1,65 @@
+{
+  "slug": "beziehung-und-krankheit-partnerin-dachte-an-trennung-paar-kampft-20261129-ncdv",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": {
+    "type": "video",
+    "url": "https://welt.cdn.content-discovery.video/videos/xnok8k3gyee8/rendition/b1979815-a717-41f1-ba87-60c6d2984c2b/file-v720p.mp4"
+  },
+  "importance": 3,
+  "publishedAt": "2026-11-29T08:27:26.284Z",
+  "updatedAt": "2026-11-29T08:27:26.284Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Beziehung und Krankheit: »Ich habe echt gedacht, meine Frau sucht den Absprung«",
+      "url": "https://www.zeit.de/zeit-magazin/leben/2026-11/beziehung-krankheit-trennung-paartherapie",
+      "publishedAt": "2026-11-29T07:57:46.000Z"
+    },
+    {
+      "outlet": "Die Welt",
+      "title": "„Das Verbot ist nicht die Lösung“ – so denken Bürger über den Umgang mit der AfD",
+      "url": "https://www.welt.de/politik/deutschland/video6b0bc10e741a4ef94784c08d/debatte-ueber-ein-moegliches-verbot-das-verbot-ist-nicht-die-loesung-so-denken-buerger-ueber-den-umgang-mit-der-afd.html",
+      "publishedAt": "2026-11-29T07:16:20.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Beziehung und Krankheit: Partnerin dachte an Trennung, Paar kämpft um Zusammenhalt",
+      "dek": "Eine Krankheit stellt eine Partnerschaft auf die Probe – die gesunde Partnerin dachte zunächst an eine Trennung, das Paar entscheidet sich jedoch für Therapie und Zusammenhalt.",
+      "facts": [
+        "S1: Eine schwere Krankheit verändert die Beziehung eines Paares; die gesunde Partnerin dachte zunächst an eine Trennung.",
+        "S1: Das Paar entscheidet sich trotz der Belastung, gemeinsam die Beziehung zu retten.",
+        "S2: Ein mögliches Verbot der AfD wird in der Öffentlichkeit kontrovers diskutiert.",
+        "S2: Bürger äußern sich in einem Videobericht zu der Frage, ob ein Verbot die Unzufriedenheit vergrößern würde."
+      ],
+      "body": [
+        "S1: Als einer der Partner schwer krank wird, verändert sich die Beziehung. Die gesunde Partnerin gab an, zunächst gedacht zu haben, ihr kranke Ehefrau oder Ehemann suche den Absprung.",
+        "Dennoch entschied sich das Paar, gemeinsam um die Partnerschaft zu kämpfen und suchte dabei professionelle Hilfe.",
+        "S2: In einem Videobericht der \"Welt\" wird ein mögliches Verbot der AfD kontrovers diskutiert.",
+        "Die Berichterstattung fragt dabei, ob ein Verbot die richtige Lösung wäre oder ob es die Unzufriedenheit in der Bevölkerung eher vergrößern würde."
+      ],
+      "context": "Medien berichten zeitgleich über zwei unterschiedliche Themen: die Belastung einer Partnerschaft durch schwere Krankheit und die öffentliche Debatte um ein mögliches AfD-Verbot.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 in the 'facts' array cite dates and citizen opinions not explicitly found in the provided source texts (S1, S2). The sources do not contain direct quotes from citizens about AfD ban opinions, nor do they state the article was published on 2026-11-29 as a definitive fact — the URLs contain timestamps but the texts themselves do not confirm the date as a reported fact. Fact 5 is a meta-commentary on publication date, not a factual report from the sources.",
+      "The 'body' contains invented citizen quotes and evaluations not in the sources (e.g., \"Citizens featured in the report share their views... offering perspectives on how such a move might affect the political landscape\"). The sources do not contain citizen interviews or analysis of political landscape effects.",
+      "The dek is evaluative (\". . . examine health challenges\" = \"examine\" is a judgement; the source is a personal story about illness and relationship strain.)",
+      "The 'context' sentence is evaluative and vague (\". . . German media outlets . . . separately covered\" — this is a summary judgement, not a report of what happened per the sources. The sources describe specific events, not a general \"separate coverage\" situation.",
+      "The body paragraph 2 uses \"It describes the process of couples therapy\" — the source S1 mentions couples therapy but does not describe a process; it states the couple decided to fight for their partnership.",
+      "The body paragraph 4 repeats the idea of citizens offering perspectives not present in S2.",
+      "The opening paragraph of the body repeats the same claim about the healthy partner's initial thought in slightly different words (sentences 1 and 2 of the first body paragraph are redundant).",
+      "The draft ends with an evaluative summary sentence (\". . . offering perspectives on how such a move might affect the political landscape and public sentiment\") which is banned by rule 12.",
+      "The headline is 112 characters (exceeds 90-char limit) and uses \"reports on\" which is acceptable but the overall framing is too broad."
+    ]
+  }
+}
