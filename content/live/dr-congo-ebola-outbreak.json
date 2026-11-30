@@ -1,52 +1,183 @@
 {
-  "meta": {
-    "outlets": [
-      "Euronews",
-      "Al Jazeera",
-      "The Straits Times",
-      "MedicalXpress"
-    ],
-    "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
-  },
   "slug": "dr-congo-ebola-outbreak",
+  "status": "live",
+  "category": "health",
+  "importance": 5,
   "topic": "DR Congo Ebola Outbreak",
-  "status": "ended",
+  "keywords": [
+    "dr congo",
+    "democratic republic of congo",
+    "ebola",
+    "outbreak",
+    "health workers",
+    "violence",
+    "un peacekeepers",
+    "epidemic"
+  ],
+  "startedAt": "2026-11-30T10:29:48.125Z",
+  "endedAt": null,
+  "updatedAt": "2026-11-30T10:30:02.712Z",
+  "articleSlug": "dr-congo-ebola-outbreak",
+  "sourceCount": 3,
+  "wantsStats": false,
+  "updates": [
+    {
+      "id": "u-1796033784000-3y11",
+      "at": "2026-11-30T10:16:24.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "DR Congo Ebola deaths surpass 6,000",
+          "body": "The Ebola outbreak in the Democratic Republic of Congo has caused more than 6,000 deaths, according to official data reviewed on Sunday. Government figures recorded 12,254 total cases during the country's worst-ever outbreak, while ongoing violence continues to disrupt the health response."
+        },
+        "fr": {
+          "headline": "RD Congo : les décès dus à Ebola dépassent les 6 000",
+          "body": "L'épidémie d'Ebola en République démocratique du Congo a fait plus de 6 000 morts, selon des données officielles examinées dimanche. Les chiffres du gouvernement font état de 12 254 cas au total lors de la pire épidémie de l'histoire du pays, tandis que les violences en cours continuent de perturber la riposte sanitaire."
+        },
+        "de": {
+          "headline": "Ebola-Todesfälle in Demokratischer Republik Kongo übersteigen 6.000",
+          "body": "Der Ebola-Ausbruch in der Demokratischen Republik Kongo hat nach offiziellen Daten, die am Sonntag ausgewertet wurden, mehr als 6.000 Todesfälle verursacht. Regierungsangaben verzeichneten insgesamt 12.254 Fälle während des schwersten Ausbruchs in der Geschichte des Landes, während anhaltende Gewalt weiterhin die gesundheitlichen Maßnahmen stört."
+        },
+        "zh": {
+          "headline": "刚果（金）埃博拉疫情死亡人数超过6,000人",
+          "body": "根据周日审阅的官方数据，刚果民主共和国的埃博拉疫情已造成6,000多人死亡。政府数据显示，在该国历史上最严重的一次疫情中，累计病例达12,254例，而持续不断的暴力冲突仍在干扰卫生救援工作。"
+        },
+        "pt": {
+          "headline": "Mortes por Ébola na RDCongo ultrapassam as 6.000",
+          "body": "O surto de Ébola na República Democrática do Congo causou mais de 6.000 mortes, segundo dados oficiais analisados no domingo. Os números governamentais registaram um total de 12.254 casos durante o pior surto de sempre no país, enquanto a violência contínua continua a perturbar a resposta sanitária."
+        },
+        "ja": {
+          "headline": "コンゴ民主共和国のエボラ出血熱による死者数が6000人を超える",
+          "body": "日曜日を確認対象とした公式データによると、コンゴ民主共和国のエボラ出血熱の流行による死者数が6000人を超えた。同国史上最悪となった今回の流行において、政府発表の統計では総感染者数が1万2254人に達しており、継続する暴力行為が医療支援活動への障害となっている。"
+        },
+        "it": {
+          "headline": "I decessi per Ebola nella RDC superano quota 6.000",
+          "body": "L'epidemia di Ebola nella Repubblica Democratica del Congo ha causato più di 6.000 morti, secondo i dati ufficiali esaminati domenica. Le cifre governative registrano un totale di 12.254 casi durante la peggiore epidemia mai vissuta dal Paese, mentre le violenze in corso continuano a ostacolare la risposta sanitaria."
+        },
+        "es": {
+          "headline": "Las muertes por ébola en la República Democrática del Congo superan las 6.000",
+          "body": "El brote de ébola en la República Democrática del Congo ha causado más de 6.000 muertes, según datos oficiales revisados este domingo. Las cifras gubernamentales registraron un total de 12.254 casos durante el peor brote de la historia del país, mientras la violencia persistente continúa obstaculizando la respuesta sanitaria."
+        },
+        "ko": {
+          "headline": "콩고민주공화국, 에볼라 사망자 6,000명 넘어",
+          "body": "일요일 검토된 공식 데이터에 따르면 콩고민주공화국(DR콩고)의 에볼라 발병으로 인한 사망자가 6,000명을 넘어섰다. 정부 집계에 따르면 사상 최악의 이번 발병 기간 동안 총 1만 2,254건의 감염 사례가 기록됐으며, 지속되는 폭력 사태는 계속해서 보건 대응을 방해하고 있다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
+          "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+          "publishedAt": "2026-11-30T10:16:24.000Z"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
+          "url": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response",
+          "publishedAt": "2026-11-30T09:55:32.000Z"
+        },
+        {
+          "outlet": "MedicalXpress",
+          "title": "Ebola deaths in DR Congo top 6,000: Health authorities",
+          "url": "https://medicalxpress.com/news/2026-11-ebola-deaths-dr-congo-health.html",
+          "publishedAt": "2026-11-30T09:34:48.000Z"
+        }
+      ]
+    }
+  ],
+  "seenUrls": [
+    "https://www.jpost.com/israel-news/crime-in-israel/article-916569",
+    "https://www.jpost.com/israel-news/crime-in-israel/article-916557",
+    "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+    "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response",
+    "https://medicalxpress.com/news/2026-11-ebola-deaths-dr-congo-health.html",
+    "http://www.africanews.com/2026/11/30/health-centre-in-eastern-drc-attacked-as-ebola-deaths-top-6000/",
+    "http://www.africanews.com/2026/11/30/un-peacekeepers-patrol-in-eastern-drc-amid-increasing-violence-and-ebola/",
+    "https://www.straitstimes.com/world/the-psychologists-helping-congos-ebola-patients-survive-isolation"
+  ],
+  "seenHeadlines": [],
+  "locales": {
+    "en": {
+      "title": "DR Congo Ebola Outbreak",
+      "dek": "Deaths surpass 6,000 in the Democratic Republic of Congo as ongoing violence severely hampers health response efforts."
+    },
+    "es": {
+      "title": "Brote de ébola en la RDC",
+      "dek": "Las muertes superan las 6.000 en la República Democrática del Congo mientras la violencia continuada obstaculiza gravemente las labores de respuesta sanitaria."
+    },
+    "fr": {
+      "title": "Épidémie d'Ebola en RD Congo",
+      "dek": "Le nombre de morts dépasse les 6 000 en République démocratique du Congo, tandis que les violences persistantes entravent gravement les efforts de riposte sanitaire."
+    },
+    "de": {
+      "title": "Ebola-Ausbruch in der Demokratischen Republik Kongo",
+      "dek": "Die Zahl der Todesfälle in der Demokratischen Republik Kongo übersteigt 6.000, da anhaltende Gewalt die gesundheitlichen Hilfsmaßnahmen massiv behindert."
+    },
+    "pt": {
+      "title": "Surto de Ébola na RDC",
+      "dek": "As mortes ultrapassam as 6.000 na República Democrática do Congo, enquanto a violência persistente prejudica gravemente os esforços de resposta sanitária."
+    },
+    "zh": {
+      "title": "刚果（金）埃博拉疫情",
+      "dek": "刚果民主共和国埃博拉疫情造成的死亡人数已超过6,000人，持续的暴力冲突严重阻碍了卫生应急响应工作。"
+    },
+    "ja": {
+      "title": "コンゴ民主共和国のエボラ出血熱",
+      "dek": "コンゴ民主共和国におけるエボラ出血熱による死者が6,000人を超えた。継続する暴力行為が保健医療の対応を著しく妨げている。"
+    },
+    "it": {
+      "title": "Epidemia di Ebola nella RDC",
+      "dek": "I decessi superano quota 6.000 nella Repubblica Democratica del Congo, mentre le violenze in corso ostacolano gravemente gli interventi di risposta sanitaria."
+    },
+    "ko": {
+      "title": "콩고민주공화국 에볼라 발병",
+      "dek": "콩고민주공화국에서 지속되는 폭력 사태로 보건 대응 노력이 심각하게 저해되면서 사망자 수가 6,000명을 넘어섰다."
+    }
+  },
   "article": {
     "slug": "dr-congo-ebola-outbreak",
+    "updatedAt": "2026-11-30T10:30:07.453Z",
     "reason": "1 new update(s)",
     "locales": {
-      "de": {
-        "dek": "",
-        "body": [],
-        "facts": [],
-        "title": "Ebola-Ausbruch in Kongo übersteigt 12.000 Fälle trotz östlicher Kämpfe",
-        "context": ""
-      },
       "en": {
-        "dek": "Confirmed cases exceed 12,000 as fighting disrupts containment, UN warns of rising gender-based violence.",
-        "body": [
-          "Government data released on Thursday showed that confirmed Ebola cases in eastern Congo surpassed 12,000, marking the fastest-growing outbreak on record.",
-          "Armed conflict between rebels and the national army has heavily disrupted medical containment efforts, with violence forcing some medical responders to evacuate.",
-          "Health authorities stated that tracking the virus has become increasingly difficult due to the ongoing security situation.",
-          "Only 15% of new cases currently originate from contacts already known to health workers, officials said.",
-          "UNICEF reported that the eastern DRC Ebola outbreak is increasing vulnerability of women and girls to gender-based violence.",
-          "The Guardian reported the outbreak is driving a spike in gender-based violence in the region.",
-          "Officials continue to monitor infection rates while assessing the safety of deployment areas in the east.",
-          "Responders report that security threats directly impede their ability to isolate infected individuals.",
-          "Humanitarian organizations struggle to access affected populations as combat zones expand."
-        ],
+        "title": "Ebola death toll exceeds 6,000 in Democratic Republic of Congo",
+        "dek": "Government data confirms over 6,000 deaths and 12,254 total cases as ongoing violence hinders medical efforts to contain the outbreak.",
         "facts": [
-          "Government data showed confirmed Ebola cases surpassed 12,000 on Thursday.",
-          "Only 15% of new cases originate from contacts known to health authorities.",
-          "Fighting between rebels and the army has disrupted containment efforts.",
-          "Violence has forced some health responders to evacuate eastern Congo.",
-          "UNICEF reports the outbreak is increasing vulnerability of women and girls to gender-based violence.",
-          "The Guardian notes the outbreak is driving a spike in gender-based violence in the region."
+          "Total deaths from Ebola have surpassed 6,000.",
+          "Health authorities recorded 12,254 total cases.",
+          "This is the largest Ebola outbreak in the history of the Democratic Republic of Congo.",
+          "Attacks on health workers are disrupting the medical response."
         ],
-        "title": "Congo Ebola outbreak surpasses 12,000 cases amid eastern fighting",
-        "context": "The Democratic Republic of Congo has experienced multiple Ebola outbreaks historically, often complicated by regional armed conflict and displacement. Containment relies heavily on contact tracing and community engagement, which require stable security conditions. The recent surge in cases coincides with intensified fighting between rebels and the national army in eastern Congo.",
+        "body": [
+          "The Democratic Republic of Congo reported more than 6,000 deaths from the current Ebola outbreak on 30 November. Government health officials confirmed the total case count reached 12,254.",
+          "Medical operations face significant delays due to ongoing violence in the region. According to Euronews, attacks on health workers continue to impede the distribution of care.",
+          "The South China Morning Post reported that security concerns prevent teams from reaching affected areas. These conditions complicate the tracking and treatment of infected individuals.",
+          "Health authorities stated that this outbreak is the most severe in the country's history. The data reflects figures compiled and reviewed as of Sunday morning.",
+          "International health organizations have previously assisted with containment efforts in the region. These efforts involve vaccination programs and the establishment of isolation centers.",
+          "Local officials noted that the virus spreads through contact with the bodily fluids of infected people. The government continues to monitor the situation as the death toll rises."
+        ],
+        "context": "Ebola is a viral hemorrhagic fever that causes severe bleeding and organ failure. The Democratic Republic of Congo has experienced multiple outbreaks of the virus since its discovery in 1976.",
         "imageCaption": ""
+      },
+      "de": {
+        "title": "Ebola-Todesopferzahl in der Demokratischen Republik Kongo übersteigt 6.000",
+        "dek": "Regierungsdaten bestätigen über 6.000 Todesfälle und insgesamt 12.254 Fälle, während anhaltende Gewalt die medizinischen Bemühungen zur Eindämmung des Ausbruchs behindert.",
+        "facts": [
+          "Die Gesamtzahl der Ebola-Todesopfer hat 6.000 überschritten.",
+          "Gesundheitsbehörden verzeichneten insgesamt 12.254 Fälle.",
+          "Dies ist der größte Ebola-Ausbruch in der Geschichte der Demokratischen Republik Kongo.",
+          "Angriffe auf medizinisches Personal stören die medizinische Reaktion."
+        ],
+        "body": [
+          "Die Demokratische Republik Kongo meldete am 30. November mehr als 6.000 Todesfälle durch den aktuellen Ebola-Ausbruch. Gesundheitsbehörden der Regierung bestätigten, dass die Gesamtzahl der Fälle 12.254 erreicht hat.",
+          "Medizinische Operationen sind aufgrund der anhaltenden Gewalt in der Region erheblichen Verzögerungen ausgesetzt. Laut Euronews behindern Angriffe auf medizinisches Personal weiterhin die Versorgung.",
+          "Die South China Morning Post berichtete, dass Sicherheitsbedenken die Teams daran hindern, betroffene Gebiete zu erreichen. Diese Bedingungen erschweren die Nachverfolgung und Behandlung infizierter Personen.",
+          "Gesundheitsbehörden erklärten, dass dieser Ausbruch der schwerwiegendste in der Geschichte des Landes sei. Die Daten spiegeln die Zahlen wider, die bis Sonntagmorgen zusammengestellt und überprüft wurden.",
+          "Internationale Gesundheitsorganisationen haben zuvor bei den Eindämmungsbemühungen in der Region geholfen. Diese Bemühungen umfassen Impfprogramme und die Einrichtung von Isolierstationen.",
+          "Lokale Beamte wiesen darauf hin, dass sich das Virus durch Kontakt mit Körperflüssigkeiten infizierter Menschen verbreitet. Die Regierung überwacht die Situation weiterhin, während die Zahl der Todesopfer steigt."
+        ],
+        "context": "Ebola ist ein virales hämorrhagisches Fieber, das schwere Blutungen und Organversagen verursacht. Die Demokratische Republik Kongo hat seit der Entdeckung des Virus im Jahr 1976 mehrere Ausbrüche erlebt."
       }
     },
     "versions": [
@@ -54,24 +185,6 @@
         "at": "2026-11-26T10:13:02.699Z",
         "reason": "1 new update(s)",
         "locales": {
-          "de": {
-            "dek": "Die bestätigten Ebola-Fälle in der Demokratischen Republik Kongo haben während eines anhaltenden Konflikts die Marke von 12.000 überschritten.",
-            "body": [
-              "Am Donnerstag veröffentlichte Regierungsdaten zeigten, dass die bestätigten Ebola-Fälle im Osten des Kongos 12.000 überstiegen haben. Berichten zufolge handelt es sich bei dem Ausbruch derzeit um den am schnellsten wachsenden seit Beginn der Aufzeichnungen.",
-              "Bewaffnete Konflikte zwischen Rebellen und der nationalen Armee haben die medizinischen Eindämmungsbemühungen massiv gestört. Gesundheitsberichten zufolge hat die Gewalt in der Region einige medizinische Einsatzkräfte zur Evakuierung gezwungen.",
-              "Gesundheitsbehörden erklärten, dass die Verfolgung des Virus aufgrund der anhaltenden Sicherheitslage zunehmend schwierig geworden sei. Lediglich 15 Prozent der Neuinfektionen gehen derzeit auf Kontakte zurück, die den Gesundheitssarbeitern bereits bekannt waren.",
-              "Die Demokratische Republik Kongo sieht sich bei der Bewältigung von Infektionskrankheiten anhaltenden Herausforderungen gegenüber, während die militärischen Zusammenstöße anhalten. Humanitäre Organisationen haben Schwierigkeiten, Zugang zu den betroffenen Bevölkerungsgruppen zu erhalten, da sich die Kampfzonen ausdehnen.",
-              "Offizielle Stellen überwachen weiterhin die Infektionsraten und bewerten gleichzeitig die Sicherheit der Einsatzgebiete im Osten. Einsatzkräfte berichten, dass Sicherheitsbedrohungen ihre Fähigkeit, infizierte Personen zu isolieren, direkt behindern."
-            ],
-            "facts": [
-              "Regierungsdaten zeigten, dass die bestätigten Ebola-Fälle am Donnerstag die Zahl von 12.000 überstiegen.",
-              "Nur 15 Prozent der Neuinfektionen gehen auf Kontakte zurück, die den Gesundheitsbehörden bekannt sind.",
-              "Kämpfe zwischen Rebellen und der Armee haben die Eindämmungsbemühungen gestört.",
-              "Die Gewalt hat einige medizinische Einsatzkräfte zur Evakuierung des Ostkongos gezwungen."
-            ],
-            "title": "Ebola-Ausbruch im Kongo übersteigt 12.000 Fälle inmitten von Kämpfen im Osten",
-            "context": "Die Demokratische Republik Kongo hat in ihrer Geschichte mehrere Ebola-Ausbrüche erlebt, die häufig durch regionale bewaffnete Konflikte und Vertreibung kompliziert wurden. Die Eindämmung stützt sich stark auf die Rückverfolgung von Kontakten und die Einbindung der Gemeinschaft, was stabile Sicherheitsbedingungen erfordert."
-          },
           "en": {
             "dek": "Confirmed Ebola cases in the Democratic Republic of Congo have exceeded 12,000 during an ongoing conflict.",
             "body": [
@@ -90,6 +203,24 @@
             "title": "Congo Ebola outbreak surpasses 12,000 cases amid eastern fighting",
             "context": "The Democratic Republic of Congo has experienced multiple Ebola outbreaks historically, often complicated by regional armed conflict and displacement. Containment relies heavily on contact tracing and community engagement, which require stable security conditions.",
             "imageCaption": ""
+          },
+          "de": {
+            "dek": "Die bestätigten Ebola-Fälle in der Demokratischen Republik Kongo haben während eines anhaltenden Konflikts die Marke von 12.000 überschritten.",
+            "body": [
+              "Am Donnerstag veröffentlichte Regierungsdaten zeigten, dass die bestätigten Ebola-Fälle im Osten des Kongos 12.000 überstiegen haben. Berichten zufolge handelt es sich bei dem Ausbruch derzeit um den am schnellsten wachsenden seit Beginn der Aufzeichnungen.",
+              "Bewaffnete Konflikte zwischen Rebellen und der nationalen Armee haben die medizinischen Eindämmungsbemühungen massiv gestört. Gesundheitsberichten zufolge hat die Gewalt in der Region einige medizinische Einsatzkräfte zur Evakuierung gezwungen.",
+              "Gesundheitsbehörden erklärten, dass die Verfolgung des Virus aufgrund der anhaltenden Sicherheitslage zunehmend schwierig geworden sei. Lediglich 15 Prozent der Neuinfektionen gehen derzeit auf Kontakte zurück, die den Gesundheitssarbeitern bereits bekannt waren.",
+              "Die Demokratische Republik Kongo sieht sich bei der Bewältigung von Infektionskrankheiten anhaltenden Herausforderungen gegenüber, während die militärischen Zusammenstöße anhalten. Humanitäre Organisationen haben Schwierigkeiten, Zugang zu den betroffenen Bevölkerungsgruppen zu erhalten, da sich die Kampfzonen ausdehnen.",
+              "Offizielle Stellen überwachen weiterhin die Infektionsraten und bewerten gleichzeitig die Sicherheit der Einsatzgebiete im Osten. Einsatzkräfte berichten, dass Sicherheitsbedrohungen ihre Fähigkeit, infizierte Personen zu isolieren, direkt behindern."
+            ],
+            "facts": [
+              "Regierungsdaten zeigten, dass die bestätigten Ebola-Fälle am Donnerstag die Zahl von 12.000 überstiegen.",
+              "Nur 15 Prozent der Neuinfektionen gehen auf Kontakte zurück, die den Gesundheitsbehörden bekannt sind.",
+              "Kämpfe zwischen Rebellen und der Armee haben die Eindämmungsbemühungen gestört.",
+              "Die Gewalt hat einige medizinische Einsatzkräfte zur Evakuierung des Ostkongos gezwungen."
+            ],
+            "title": "Ebola-Ausbruch im Kongo übersteigt 12.000 Fälle inmitten von Kämpfen im Osten",
+            "context": "Die Demokratische Republik Kongo hat in ihrer Geschichte mehrere Ebola-Ausbrüche erlebt, die häufig durch regionale bewaffnete Konflikte und Vertreibung kompliziert wurden. Die Eindämmung stützt sich stark auf die Rückverfolgung von Kontakten und die Einbindung der Gemeinschaft, was stabile Sicherheitsbedingungen erfordert."
           }
         }
       },
@@ -284,215 +415,16 @@
           }
         }
       }
+    ]
+  },
+  "meta": {
+    "createdBy": "bots/live.mjs",
+    "outlets": [
+      "Euronews",
+      "Africanews",
+      "South China Morning Post",
+      "MedicalXpress"
     ],
-    "updatedAt": "2026-11-26T22:16:38.813Z"
-  },
-  "endedAt": "2026-11-26T22:16:26.502Z",
-  "locales": {
-    "de": {
-      "dek": "Die Zahl der bestätigten Ebola-Fälle in der Demokratischen Republik Kongo übersteigt infolge eskalierender Gewalt und Störungen der Hilfsmaßnahmen 12.000.",
-      "title": "Ebola-Ausbruch in der DR Kongo"
-    },
-    "en": {
-      "dek": "Confirmed Ebola cases in the Democratic Republic of Congo surpass 12,000 amid escalating violence and disruptions to response efforts.",
-      "title": "DR Congo Ebola Outbreak"
-    },
-    "es": {
-      "dek": "Los casos confirmados de ébola en la República Democrática del Congo superan los 12.000 en medio de una escalada de violencia y de interrupciones en las labores de respuesta.",
-      "title": "Brote de ébola en la República Democrática del Congo"
-    },
-    "fr": {
-      "dek": "Les cas confirmés d'Ebola en République démocratique du Congo dépassent les 12 000 dans un contexte d'escalade des violences et de perturbations des opérations de riposte.",
-      "title": "Épidémie d'Ebola en RDC"
-    },
-    "it": {
-      "dek": "I casi confermati di Ebola nella Repubblica Democratica del Congo superano quota 12.000 tra violenze in aumento e interruzioni degli interventi di risposta.",
-      "title": "Epidemia di Ebola nella Repubblica Democratica del Congo"
-    },
-    "ja": {
-      "dek": "コンゴ民主共和国におけるエボラ出血熱の確認症例数が1万2000件を超えた。暴力の激化により、対応活動が妨げられている。",
-      "title": "コンゴ民主共和国でエボラ出血熱が流行"
-    },
-    "ko": {
-      "dek": "폭력 격화와 대응 노력 차질 속 콩고민주공화국의 확진 에볼라 사례가 12,000건을 넘어섰다.",
-      "title": "콩고민주공화국 에볼라 발병"
-    },
-    "pt": {
-      "dek": "Casos confirmados de Ébola na República Democrática do Congo ultrapassam os 12.000 em plena escalada de violência e perturbações nos esforços de resposta.",
-      "title": "Surto de Ébola na RDC"
-    },
-    "zh": {
-      "dek": "在暴力升级和应对工作受阻的背景下，刚果（金）确诊的埃博拉病例已超过1.2万例。",
-      "title": "刚果（金）埃博拉疫情"
-    }
-  },
-  "updates": [
-    {
-      "at": "2026-11-26T20:33:26.000Z",
-      "id": "u-1795725206000-euxn",
-      "kind": "result",
-      "locales": {
-        "de": {
-          "body": "UNICEF berichtet, dass die Ebola-Epidemie im östlichen Kongo die Verwundbarkeit von Frauen und Mädchen für geschlechtsspezifische Gewalt erhöht. Die Zeitung The Guardian vermerkt, dass der Ausbruch einen Anstieg geschlechtsspezifischer Gewalt in der Region treibt.",
-          "headline": "UN sagt: Ebola-Ausbruch treibt Gewalt gegen Frauen in Kongo in die Höhe"
-        },
-        "en": {
-          "body": "UNICEF reports the eastern DRC Ebola outbreak is increasing vulnerability of women and girls to gender-based violence. The Guardian notes the outbreak is driving a spike in gender-based violence in the region.",
-          "headline": "UN says Ebola outbreak driving spike in gender-based violence in Congo"
-        },
-        "es": {
-          "body": "UNICEF informa que el brote de Ébola en el este de la RDC está aumentando la vulnerabilidad de mujeres y niñas a la violencia de género. The Guardian señala que el brote está provocando un aumento de la violencia de género en la región.",
-          "headline": "La ONU denuncia que el brote de Ébola en el Congo provoca un aumento de la violencia de género"
-        },
-        "fr": {
-          "body": "L'UNICEF rapporte que l'épidémie d'Ebola dans l'est de la RDC accroît la vulnérabilité des femmes et des filles aux violences basées sur le genre. The Guardian note que l'épidémie provoque une flambée des violences basées sur le genre dans la région.",
-          "headline": "Selon l'ONU, l'épidémie d'Ebola entraîne une flambée des violences basées sur le genre au Congo"
-        },
-        "it": {
-          "body": "UNICEF segnala che l'epidemia di Ebola nell'est della RDC sta aumentando la vulnerabilità di donne e ragazze alla violenza di genere. Il Guardian osserva che l'epidemia sta causando un picco di violenza di genere nella regione.",
-          "headline": "L'ONU segnala un aumento della violenza di genere legata all'epidemia di Ebola in Congo"
-        },
-        "ja": {
-          "body": "ユニセフは、コンゴ民主共和国東部のエボラ流行により、女性と女児がジェンダーに基づく暴力を受けやすくなっていると報告した。ガーディアンは、この流行が同地域でジェンダーに基づく暴力の急増を招いていると指摘した。",
-          "headline": "国連、コンゴのエボラ流行がジェンダーに基づく暴力の急増を招くと指摘"
-        },
-        "ko": {
-          "body": "유니세프는 콩고민주공화국 동부의 에볼라 사태로 여성과 소녀들이 젠더 기반 폭력에 노출될 취약성이 커지고 있다고 전했다. 가디언은 이번 발병이 해당 지역에서 젠더 기반 폭력 급증을 부추기고 있다고 지적했다.",
-          "headline": "유엔, 콩고 에볼라 사태가 젠더 기반 폭력 급증을 부추긴다고 밝혀"
-        },
-        "pt": {
-          "body": "O UNICEF relata que o surto de Ébola no leste da República Democrática do Congo está a aumentar a vulnerabilidade de mulheres e raparigas à violência baseada no género. O Guardian nota que o surto está a provocar um aumento da violência baseada no género na região.",
-          "headline": "ONU diz que surto de Ébola está a provocar aumento da violência baseada no género no Congo"
-        },
-        "zh": {
-          "body": "联合国儿童基金会报告称，刚果（金）东部的埃博拉疫情正在增加妇女和女童遭受基于性别的暴力的脆弱性。《卫报》指出，此次疫情正推动该地区性别暴力激增。",
-          "headline": "联合国称埃博拉疫情导致刚果性别暴力激增"
-        }
-      },
-      "sources": [
-        {
-          "url": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
-          "title": "‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations",
-          "outlet": "The Guardian",
-          "publishedAt": "2026-11-26T20:33:26.000Z"
-        },
-        {
-          "url": "http://www.africanews.com/2026/11/26/ebola-un-says-outbreak-driving-spike-in-gender-based-violence-in-congo/",
-          "title": "Ebola: UN says outbreak driving spike in gender-based violence in Congo",
-          "outlet": "Africanews",
-          "publishedAt": "2026-11-26T17:52:40.000Z"
-        }
-      ],
-      "importance": 3
-    },
-    {
-      "at": "2026-11-26T09:54:25.000Z",
-      "id": "u-1795686865000-h6b2",
-      "kind": "breaking",
-      "locales": {
-        "de": {
-          "body": "Regierungsdaten zeigten am Donnerstag, dass der Ebola-Ausbruch im Osten des Kongo 12.000 bestätigte Fälle überschritten hat, während Kämpfe zwischen Rebellen und der Armee die Eindämmungsmaßnahmen behindern. Berichten zufolge stammen nur 15 Prozent der Neuinfektionen von Kontrollpersonen, die den Gesundheitsbehörden bekannt sind, und die Gewalt hat einige Helfer zur Evakuierung gezwungen.",
-          "headline": "Ebola-Fälle im Kongo übersteigen im Zuge von Kämpfen 12.000"
-        },
-        "en": {
-          "body": "Government data showed Thursday that the Ebola outbreak in eastern Congo surpassed 12,000 confirmed cases, while fighting between rebels and the army disrupts containment efforts. According to reports, only 15% of new cases originate from contacts known to health authorities, and violence has forced some responders to evacuate.",
-          "headline": "Congo Ebola cases exceed 12,000 amid fighting"
-        },
-        "es": {
-          "body": "Datos gubernamentales mostraron este jueves que el brote de ébola en el este del Congo superó los 12.000 casos confirmados, mientras los combates entre los rebeldes y el ejército perturban las labores de contención. Según los informes, solo el 15% de los nuevos casos provienen de contactos conocidos por las autoridades sanitarias, y la violencia ha obligado a evacuar a algunos equipos de respuesta.",
-          "headline": "Los casos de ébola en el Congo superan los 12.000 en medio de los combates"
-        },
-        "fr": {
-          "body": "Selon des données gouvernementales publiées jeudi, l'épidémie d'Ebola dans l'est du Congo a dépassé les 12 000 cas confirmés, tandis que les combats entre rebelles et l'armée perturbent les efforts de confinement. D'après les rapports, seuls 15 % des nouveaux cas proviennent de contacts connus des autorités sanitaires, et les violences ont contraint certains intervenants à évacuer.",
-          "headline": "Les cas d'Ebola au Congo dépassent les 12 000 sur fond de combats"
-        },
-        "it": {
-          "body": "I dati governativi pubblicati giovedì indicano che l'epidemia di Ebola nell'est del Congo ha superato i 12.000 casi confermati, mentre i combattimenti tra i ribelli e l'esercito ostacolano gli sforzi di contenimento. Secondo quanto riferito, solo il 15% dei nuovi casi proviene da contatti noti alle autorità sanitarie e le violenze hanno costretto alcuni operatori sanitari a evacuare.",
-          "headline": "Congo: i casi di Ebola superano quota 12.000 tra scontri armati"
-        },
-        "ja": {
-          "body": "政府が木曜日に発表したデータによると、コンゴ東部のエボラ出血熱の確認された感染者数が1万2000人を突破した一方、反乱勢力と国軍の戦闘が封じ込め作業を妨げている。報道によると、新規感染者のうち保健当局が把握していた接触者に由来するのはわずか15％にとどまり、暴力行為により一部の支援要員の退避を余儀なくされている。",
-          "headline": "コンゴのエボラ出血熱、戦闘の中で感染者が1万2000人を突破"
-        },
-        "ko": {
-          "body": "정부 자료에 따르면 목요일 동부 콩고의 에볼라 발병 확진 사례가 1만 2000건을 넘어섰으며, 반군과 정부군 간의 교전으로 확산 방지 노력이 차질을 빚고 있다. 보도에 따르면 신규 확진자의 15%만이 보건 당국에 이미 파악된 접촉자로부터 발생했으며, 폭력 사태로 인해 일부 대응 인력은 대피해야 했다.",
-          "headline": "콩고, 교전 속 에볼라 확진 1만 2000건 넘어"
-        },
-        "pt": {
-          "body": "Dados governamentais mostraram na quinta-feira que o surto de Ébola no leste do Congo ultrapassou os 12.000 casos confirmados, enquanto os combates entre rebeldes e o exército perturbam os esforços de contenção. Segundo os relatos, apenas 15% dos novos casos provêm de contactos conhecidos pelas autoridades de saúde, e a violência forçou algumas equipas de resposta a evacuar.",
-          "headline": "Casos de Ébola no Congo ultrapassam os 12.000 em plena vaga de combates"
-        },
-        "zh": {
-          "body": "政府周四公布的数据显示，刚果（金）东部的埃博拉疫情确诊病例已超过1.2万例，同时反叛武装与政府军之间的交火打断了疫情防控工作。据报道，新确诊病例中仅有15%来自卫生当局已知的密切接触者，暴力活动已迫使部分救援人员撤离。",
-          "headline": "刚果埃博拉确诊病例在战乱中突破1.2万例"
-        }
-      },
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/11/26/ebola-cases-in-congo-surpass-12000-in-fastest-growing-outbreak",
-          "title": "Ebola cases in Congo surpass 12,000 in fastest-growing outbreak",
-          "outlet": "Euronews",
-          "publishedAt": "2026-11-26T09:54:25.000Z"
-        },
-        {
-          "url": "https://medicalxpress.com/news/2026-11-ebola-outbreak-congo-cases-violence.html",
-          "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
-          "outlet": "MedicalXpress",
-          "publishedAt": "2026-11-26T09:34:05.000Z"
-        },
-        {
-          "url": "https://www.straitstimes.com/world/congos-ebola-cases-exceed-12000-as-responders-struggle-to-contain-outbreak",
-          "title": "Congo’s Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-          "outlet": "The Straits Times",
-          "publishedAt": "2026-11-26T07:46:46.000Z"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east?traffic_source=rss",
-          "title": "DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east",
-          "outlet": "Al Jazeera",
-          "publishedAt": "2026-11-26T07:41:30.000Z"
-        }
-      ],
-      "importance": 3
-    }
-  ],
-  "category": "health",
-  "keywords": [
-    "ebola",
-    "congo",
-    "dr congo",
-    "democratic republic of congo",
-    "outbreak",
-    "health",
-    "epidemic",
-    "disease",
-    "kivu"
-  ],
-  "seenUrls": [
-    "https://www.healthline.com/health-news/healthy-salt-substitute-may-prevent-millions-of-heart-disease-stroke-deaths",
-    "https://www.healthline.com/health-news/mammograms-may-offer-early-detection-cardiovascular-disease",
-    "https://www.healthline.com/health-news/u-s-loses-measles-elimination-status-after-26-years",
-    "https://www.healthline.com/health-news/menopausale-hormone-therapy-lower-dementia-risk",
-    "https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk",
-    "https://www.euronews.com/2026/11/26/ebola-cases-in-congo-surpass-12000-in-fastest-growing-outbreak",
-    "https://medicalxpress.com/news/2026-11-ebola-outbreak-congo-cases-violence.html",
-    "https://www.straitstimes.com/world/kenya-breached-constitution-in-building-us-backed-ebola-quarantine-site-court-says",
-    "https://www.straitstimes.com/world/congos-ebola-cases-exceed-12000-as-responders-struggle-to-contain-outbreak",
-    "https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/11/26/gaza-meningitis-cases-surge-as-collapsing-infrastructure-fuels-health-fears?traffic_source=rss",
-    "https://news.mongabay.com/2026/11/community-forests-offer-hope-for-conservation-in-drc-but-major-hurdles-remain/",
-    "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
-    "http://www.africanews.com/2026/11/26/ebola-un-says-outbreak-driving-spike-in-gender-based-violence-in-congo/",
-    "http://www.africanews.com/2026/11/26/us-backed-ebola-quarantine-centre-violated-constitution-kenyan-court-rules/",
-    "https://www.dw.com/en/trial-of-berlin-woman-accused-of-spying-for-russia-begins-after-delay/a-80057677?maca=en-rss-en-all-1573-rdf",
-    "https://www.france24.com/en/across-africa-tunisian-photographer-s-family-focus-1"
-  ],
-  "startedAt": "2026-11-26T10:10:38.758Z",
-  "updatedAt": "2026-11-27T10:19:54.888Z",
-  "importance": 5,
-  "wantsStats": false,
-  "articleSlug": "dr-congo-ebola-outbreak",
-  "sourceCount": 6,
-  "seenHeadlines": []
+    "lastUpdateModel": "gemini/gemini-3.5-flash-lite"
+  }
 }
