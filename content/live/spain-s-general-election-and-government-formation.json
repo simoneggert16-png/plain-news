@@ -1,9 +1,437 @@
 {
+  "meta": {
+    "outlets": [
+      "Euronews",
+      "Axios",
+      "The Jerusalem Post",
+      "France 24"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
+  },
   "slug": "spain-s-general-election-and-government-formation",
-  "status": "live",
-  "category": "politics",
-  "importance": 5,
   "topic": "Spain's General Election and Government Formation",
+  "status": "live",
+  "article": {
+    "slug": "spain-s-general-election-and-government-formation",
+    "updatedAt": "2026-11-30T12:00:22.804Z",
+    "reason": "1 new update(s)",
+    "locales": {
+      "en": {
+        "title": "People's Party and Vox begin coalition talks after Spanish election",
+        "dek": "The People's Party won the most seats in Sunday's election and is now entering coalition negotiations with the far-right Vox party.",
+        "facts": [
+          "The People's Party won the most seats in the snap general election.",
+          "The People's Party and Vox are beginning coalition talks.",
+          "Pedro Sánchez resigned as secretary-general of the Socialist Party on Monday.",
+          "The election results end eight years of Socialist-led governance."
+        ],
+        "body": [
+          "The People's Party and the far-right Vox party have begun coalition talks following the national election held on 30 November, according to CNA and PUKmedia. While the People's Party secured the most seats, it did not reach an absolute majority on its own, as reported by CNA.",
+          "Vox is expected to present significant demands during the upcoming negotiations, according to Euronews. The party's involvement is necessary for the People's Party to form a governing majority in parliament, according to Tages-Anzeiger.",
+          "Pedro Sánchez resigned as secretary-general of the Spanish Socialist Workers' Party on Monday, according to The Straits Times and Euronews. He announced his departure after his party finished in second place, as reported by El País and Politico Europe.",
+          "The election results conclude eight years of rule by Prime Minister Pedro Sánchez, according to Le Monde and The Kyivan Post. Sánchez conceded the defeat after the final vote counts were confirmed, according to The Hindu and Le Monde.",
+          "The People's Party has stated that it intends to prioritize economic management and address the national housing crisis, according to France 24. The incoming government will inherit a fast-growing economy, as reported by France 24."
+        ],
+        "context": "Spain held a snap general election on 30 November to determine the composition of its parliament. The results shift the legislative control of the country toward a conservative and far-right coalition.",
+        "imageCaption": ""
+      },
+      "de": {
+        "title": "Volksspartei und Vox beginnen Koalitionsgespräche nach spanischen Wahlen",
+        "dek": "Die Volksspartei gewann die meisten Sitze bei der Sonntagswahl und beginnt nun Koalitionsverhandlungen mit der rechtsextremen Partei Vox.",
+        "facts": [
+          "Die Volksspartei gewann die meisten Sitze bei der vorgezogenen Parlamentswahl.",
+          "Die Volksspartei und Vox beginnen Koalitionsgespräche.",
+          "Pedro Sánchez trat am Montag als Generalsekretär der Sozialistischen Partei zurück.",
+          "Die Wahlergebnisse beenden acht Jahre sozialistisch geführte Regierung."
+        ],
+        "body": [
+          "Die Volksspartei und die rechtsextreme Partei Vox haben nach der nationalen Wahl am 30. November mit Koalitionsgesprächen begonnen, so CNA und PUKmedia. Obwohl die Volksspartei die meisten Sitze gewann, erreichte sie allein keine absolute Mehrheit, berichtet CNA.",
+          "Euronews zufolge wird Vox bei den bevorstehenden Verhandlungen erhebliche Forderungen stellen. Die Beteiligung der Partei ist notwendig, damit die Volksspartei eine Regierungsgmehrheit im Parlament bilden kann, so Tages-Anzeiger.",
+          "Pedro Sánchez trat am Montag als Generalsekretär der Spanischen Sozialistischen Arbeiterpartei zurück, laut The Straits Times und Euronews. Er kündigte seinen Rücktritt an, nachdem seine Partei den zweiten Platz belegt hatte, berichtet El País und Politico Europe.",
+          "Die Wahlergebnisse beenden acht Jahre Herrschaft von Premierminister Pedro Sánchez, laut Le Monde und The Kyivan Post. Sánchez räumte die Niederlage ein, nachdem die endgültigen Stimmenauszählungen bestätigt wurden, laut The Hindu und Le Monde.",
+          "Die Volksspartei erklärte, sie wolle die wirtschaftliche Steuerung priorisieren und die nationale Wohnkrise angehen, laut France 24. Die künftige Regierung übernimmt eine schnell wachsende Wirtschaft, berichtet France 24."
+        ],
+        "context": "Spanien hielt am 30. November eine vorgezogene Parlamentswahl ab, um die Zusammensetzung seines Parlaments festzulegen. Die Ergebnisse verschieben die legislative Kontrolle des Landes hin zu einer konservativen und rechtsextremen Koalition."
+      }
+    },
+    "versions": [
+      {
+        "at": "2026-11-30T11:30:06.185Z",
+        "reason": "1 new update(s)",
+        "locales": {
+          "en": {
+            "dek": "The conservative People's Party and the far-right Vox party won an absolute majority of parliamentary seats in Sunday's election, leading to Pedro Sánchez's resignation.",
+            "body": [
+              "The People's Party and the far-right Vox party secured an absolute majority of seats in the Spanish parliament following the election held on 30 November, according to Tages-Anzeiger. This parliamentary outcome follows the national vote held on Sunday, as reported by The Kyivan Post and France 24.",
+              "Pedro Sánchez resigned as secretary-general of the Spanish Socialist Workers' Party on Monday, according to The Straits Times and Euronews. He announced his departure after the party finished in second place, according to El País and Politico Europe.",
+              "The People's Party now prepares to form a new government, according to France 24. The party has stated that it intends to prioritize economic management and address the national housing crisis.",
+              "The election results conclude eight years of rule by Prime Minister Pedro Sánchez, according to Le Monde and The Kyivan Post. Sánchez conceded the defeat after the final vote counts were confirmed on 30 November, as reported by The Hindu and Le Monde.",
+              "The right-wing bloc experienced a surge in support during the voting process, according to The Kyivan Post. The incoming government will inherit a fast-growing economy, according to France 24."
+            ],
+            "facts": [
+              "The People's Party and Vox secured an absolute majority of seats.",
+              "Pedro Sánchez resigned as secretary-general of the Socialist Party on Monday.",
+              "The election results end eight years of Socialist-led governance.",
+              "The Socialist party placed second in the national vote."
+            ],
+            "title": "People's Party and Vox secure majority in Spanish election",
+            "context": "Spain held a snap general election on 30 November to determine the composition of its parliament. The results shift the legislative control of the country toward a conservative and far-right coalition.",
+            "imageCaption": ""
+          },
+          "de": {
+            "dek": "Die konservative Volkspartei und die rechtsextreme Vox-Partei errangen bei der Wahl am Sonntag die absolute Mehrheit der Parlamentssitze, was zum Rücktritt von Pedro Sánchez führte.",
+            "body": [
+              "Die Volkspartei und die rechtsextreme Vox-Partei sicherten sich nach der Wahl am 30. November die absolute Mehrheit der Sitze im spanischen Parlament, wie der Tages-Anzeiger berichtet. Dieses parlamentarische Ergebnis folgt auf die nationale Abstimmung am Sonntag, wie The Kyivan Post und France 24 meldeten.",
+              "Pedro Sánchez trat am Montag als Generalsekretär der Spanischen Sozialistischen Arbeiterpartei zurück, wie The Straits Times und Euronews berichten. Er kündigte seinen Rückzug an, nachdem die Partei den zweiten Platz belegt hatte, so El País und Politico Europe.",
+              "Die Volkspartei bereitet sich nun darauf vor, eine neue Regierung zu bilden, wie France 24 berichtet. Die Partei hat erklärt, dass sie der wirtschaftlichen Steuerung und der Bewältigung der nationalen Wohnungskrise Priorität einräumen will.",
+              "Die Wahlergebnisse beenden die achtjährige Regierungszeit von Premierminister Pedro Sánchez, wie Le Monde und The Kyivan Post berichten. Sánchez räumte die Niederlage ein, nachdem die endgültigen Stimmenauszählungen am 30. November bestätigt wurden, wie The Hindu und Le Monde berichteten.",
+              "Das rechte Lager verzeichnete während des Wahlprozesses einen Anstieg der Unterstützung, so The Kyivan Post. Die neue Regierung wird eine schnell wachsende Wirtschaft übernehmen, wie France 24 berichtet."
+            ],
+            "facts": [
+              "Die Volkspartei und Vox sicherten sich die absolute Mehrheit der Sitze.",
+              "Pedro Sánchez trat am Montag als Generalsekretär der Sozialistischen Partei zurück.",
+              "Die Wahlergebnisse beenden acht Jahre sozialistisch geführter Regierung.",
+              "Die Sozialistische Partei belegte bei der nationalen Abstimmung den zweiten Platz."
+            ],
+            "title": "Volkspartei und Vox sichern sich Mehrheit bei spanischer Wahl",
+            "context": "Spanien hielt am 30. November eine vorgezogene Parlamentswahl ab, um die Zusammensetzung seines Parlaments zu bestimmen. Die Ergebnisse verschieben die legislative Kontrolle des Landes hin zu einer konservativen und rechtsextremen Koalition."
+          }
+        }
+      },
+      {
+        "at": "2026-11-30T10:59:59.007Z",
+        "reason": "2 new update(s)",
+        "locales": {
+          "de": {
+            "dek": "Die konservative Volkspartei sicherte sich bei der vorgezogenen Wahl am Sonntag die meisten Sitze, was den Rücktritt von Premierminister Pedro Sánchez als Vorsitzender der Sozialistischen Partei zur Folge hatte.",
+            "body": [
+              "Pedro Sánchez trat am 30. November als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurück. Er kündigte seinen Rückzug nach dem zweiten Platz seiner Partei bei der vorgezogenen Parlamentswahl am Sonntag an, wie El País und Politico Europe berichteten.",
+              "Die Volkspartei gewann bei der Wahl die meisten Sitze, so France 24 und The Kyivan Post. Dieses Ergebnis beendet die achtjährige Amtszeit von Premierminister Pedro Sánchez, wie Le Monde und The Kyivan Post berichteten.",
+              "Sánchez räumte seine Niederlage ein, nachdem die endgültigen Stimmen am 30. November ausgezählt waren. Die Sozialistische Partei konnte nicht genügend Sitze sichern, um ihre bisherige Regierungsposition zu halten, wie The Hindu und Le Monde berichteten.",
+              "Die Volkspartei bereitet sich nun auf die Bildung einer neuen Regierung vor. Die Partei hat erklärt, sie wolle die nationale Wohnungskrise angehen, so France 24.",
+              "Die Wahlergebnisse spiegeln eine Verschiebung im spanischen Parlament wider. The Kyivan Post berichtete, dass der rechte Block, einschließlich der Vox-Partei, während des Wahlprozesses einen Anstieg der Unterstützung verzeichnete.",
+              "Die neue Regierung übernimmt eine schnell wachsende Wirtschaft, so France 24. Die Volkspartei hat die wirtschaftliche Steuerung als Priorität für ihre kommende Amtszeit identifiziert."
+            ],
+            "facts": [
+              "Die Volkspartei gewann bei der Parlamentswahl die meisten Sitze.",
+              "Pedro Sánchez trat als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurück.",
+              "Die Wahlergebnisse beenden die achtjährige Regierungszeit von Premierminister Pedro Sánchez.",
+              "Die Sozialistische Partei belegte bei der nationalen Abstimmung den zweiten Platz."
+            ],
+            "title": "Volkspartei gewinnt spanische Wahl, Pedro Sánchez tritt zurück",
+            "context": "Spanien hielt am 30. November eine vorgezogene Parlamentswahl ab, um die Zusammensetzung seines Parlaments zu bestimmen. Die Abstimmung beendet acht Jahre sozialistisch geführter Regierung."
+          },
+          "en": {
+            "dek": "The conservative People's Party secured the most seats in Sunday's snap election, prompting the resignation of Prime Minister Pedro Sánchez as Socialist party leader.",
+            "body": [
+              "Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party on 30 November. He announced his departure following the party's second-place finish in Sunday's snap general election, according to El País and Politico Europe.",
+              "The People's Party won the most seats in the election, according to France 24 and The Kyivan Post. This result ends the eight-year tenure of Prime Minister Pedro Sánchez, as reported by Le Monde and The Kyivan Post.",
+              "Sánchez conceded defeat after the final vote counts were confirmed on 30 November. The Socialist party failed to secure enough seats to maintain its previous governing position, according to The Hindu and Le Monde.",
+              "The People's Party now prepares to form a new government. The party has stated its intention to address the national housing crisis, according to France 24.",
+              "The election results reflect a shift in the Spanish parliament. The Kyivan Post reported that the right-wing bloc, including the Vox party, saw a surge in support during the voting process.",
+              "The incoming government inherits a fast-growing economy, according to France 24. The People's Party has identified economic management as a priority for its upcoming term."
+            ],
+            "facts": [
+              "The People's Party won the most seats in the general election.",
+              "Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party.",
+              "The election results end eight years of rule by Prime Minister Pedro Sánchez.",
+              "The Socialist party placed second in the national vote."
+            ],
+            "title": "People's Party wins Spanish election as Pedro Sánchez resigns",
+            "context": "Spain held a snap general election on 30 November to determine the composition of its parliament. The vote concludes eight years of Socialist-led governance.",
+            "imageCaption": ""
+          }
+        }
+      }
+    ]
+  },
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Rechte Parteien gewinnen Spaniens Parlamentswahl, während Pedro Sánchez zurücktritt, was Koalitionsverhandlungen auslöst, die Auswirkungen auf Verteidigungsmärkte und europäische Politik haben könnten.",
+      "title": "Parlamentswahl in Spanien und Regierungsbildung"
+    },
+    "en": {
+      "title": "Spain’s general election and government formation",
+      "dek": "Right-wing parties have won Spain’s general election as Pedro Sánchez steps down, triggering coalition negotiations that could affect defence markets and European politics."
+    },
+    "es": {
+      "dek": "Los partidos de derecha ganan las elecciones generales en España mientras Pedro Sánchez dimite, lo que desencadena negociaciones para la formación de coalición que podrían repercutir en los mercados de defensa y la política europea.",
+      "title": "Elecciones generales en España y formación de gobierno"
+    },
+    "fr": {
+      "dek": "Les partis de droite remportent les élections générales en Espagne tandis que Pedro Sánchez se retire, déclenchant des négociations de coalition susceptibles d'influer sur les marchés de la défense et la politique européenne.",
+      "title": "Élections générales et formation du gouvernement en Espagne"
+    },
+    "it": {
+      "dek": "I partiti di destra vincono le elezioni generali in Spagna mentre Pedro Sánchez si dimette, dando via a negoziati per una coalizione che potrebbero avere ripercussioni sui mercati della difesa e sulla politica europea.",
+      "title": "Elezioni generali in Spagna e formazione del governo"
+    },
+    "ja": {
+      "dek": "スペインの総選挙で右派政党が勝利し、ペドロ・サンチェス首相が退任したことで、防衛市場や欧州政治に影響を与える可能性のある連立協議が始まっている。",
+      "title": "スペインの総選挙と政権樹立"
+    },
+    "ko": {
+      "dek": "우파 정당들이 스페인 총선에서 승리하고 페드로 산체스 총리가 사임하면서, 방산 시장과 유럽 정1치에 영향을 미칠 수 있는 연정 협상이 촉발되었다.",
+      "title": "스페인 총선과 정부 구성"
+    },
+    "pt": {
+      "dek": "Os partidos de direita vencem as eleições gerais em Espanha com a demissão de Pedro Sánchez, desencadeando negociações para uma coligação que poderá afetar os mercados de defesa e a política europeia.",
+      "title": "Eleições gerais em Espanha e formação de governo"
+    },
+    "zh": {
+      "dek": "右翼政党在西班牙大选中获胜，佩德罗·桑切斯宣布卸任，随之引发的组阁谈判可能会对国防市场和欧洲政治产生影响。",
+      "title": "西班牙大选与组阁进程"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1796038405000-ivgg",
+      "at": "2026-11-30T11:33:25.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "People's Party and Vox begin coalition talks following election",
+          "body": "The People's Party won the election without an absolute majority and is expected to begin coalition talks with the far-right Vox party, according to CNA and PUKmedia. Vox is expected to make significant demands during these negotiations, Euronews reported."
+        },
+        "de": {
+          "headline": "Volkspartei und Vox beginnen nach der Wahl Koalitionsgespräche",
+          "body": "Die Volkspartei hat die Wahl ohne absolute Mehrheit gewonnen und wird laut CNA und PUKmedia voraussichtlich Koalitionsgespräche mit der rechtsextremen Partei Vox aufnehmen. Wie Euronews berichtete, wird erwartet, dass Vox im Zuge dieser Verhandlungen erhebliche Forderungen stellen wird."
+        },
+        "fr": {
+          "headline": "Le Parti populaire et Vox entament des négociations de coalition après les élections",
+          "body": "Le Parti populaire a remporté les élections sans obtenir la majorité absolue et devrait entamer des négociations de coalition avec le parti d'extrême droite Vox, selon CNA et PUKmedia. Vox devrait formuler des exigences importantes au cours de ces pourparlers, a rapporté Euronews."
+        },
+        "es": {
+          "headline": "El Partido Popular y Vox inician conversaciones de coalición tras las elecciones",
+          "body": "El Partido Popular ganó las elecciones sin mayoría absoluta y se espera que inicie conversaciones de coalición con el partido de extrema derecha Vox, según CNA y PUKmedia. Se prevé que Vox plantee exigencias significativas durante estas negociaciones, informó Euronews."
+        },
+        "zh": {
+          "headline": "人民党与呼声党在大选后开启组阁谈判",
+          "body": "据亚洲新闻台（CNA）和库尔德斯坦媒体（PUKmedia）报道，人民党在选举中获胜但未获得绝对多数席位，预计将与极右翼政党呼声党（Vox）开启组阁谈判。据欧洲新闻台（Euronews）报道，预计呼声党将在谈判中提出重大要求。"
+        },
+        "ja": {
+          "headline": "国民党とVox、選挙後の連立協議を開始",
+          "body": "CNAおよびPUKmediaによると、国民党は選挙で過半数を獲得できず、極右政党Voxとの連立協議を開始する見通しとなった。ユーロニュースは、Voxが交渉過程で大幅な要求を突きつける可能性があると報じている。"
+        },
+        "ko": {
+          "headline": "국민당과 복스, 총선 이후 연립정부 구성 협상 착수",
+          "body": "CNA와 PUK미디어에 따르면 국민당은 과반 의석을 확보하지 못한 채 총선에서 승리했으며, 극우 정당인 복스와 연립정부 구성을 위한 협상을 시작할 것으로 예상된다. 유로뉴스(Euronews)는 복스가 이번 협상 과정에서 상당한 요구 조건을 내걸 것으로 보인다고 보도했다."
+        },
+        "pt": {
+          "headline": "Partido Popular e Vox iniciam conversações de coligação após eleições",
+          "body": "O Partido Popular venceu as eleições sem maioria absoluta e deverá iniciar conversações de coligação com o partido de extrema-direita Vox, segundo a CNA e a PUKmedia. Espera-se que o Vox apresente exigências significativas durante estas negociações, avançou a Euronews."
+        },
+        "it": {
+          "headline": "Il Partito Popolare e Vox avviano i colloqui di coalizione dopo le elezioni",
+          "body": "Il Partito Popolare ha vinto le elezioni senza ottenere la maggioranza assoluta e, secondo quanto riferito da CNA e PUKmedia, dovrebbe avviare i colloqui di coalizione con il partito di estrema destra Vox. Come riportato da Euronews, si prevede che Vox avanzerà richieste significative durante queste negoziazioni."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "CNA",
+          "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
+          "url": "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581",
+          "publishedAt": "2026-11-30T11:33:25.000Z"
+        },
+        {
+          "outlet": "Euronews.com",
+          "title": "Video. Spain’s far-right Vox set to make ‘big' demands in post-election talks",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzRLN1V2Smc2WmpXRFFaX2hzdEZPN1A1UWlrSFlrS0RrNmFzTkFxNG9zcGMzRUpFcC1MaUNFVm1tM3k4aWhsbHJxN2lZZlFNdDljTkVINjNQNDVIS0p3Q3dISHlBTWc0eE43ejFaVC1BT3dwd1lhMTdwdUliTzdWSUJBMUhIelNLUG9nMEtfbTB6S3BDejhNWEdKU21wdldrclE4Y2l5Mmw0OUFlQWtuUkVQRlNJNjNKZ1lZRUYtWQ?oc=5",
+          "publishedAt": "2026-11-30T10:05:17.000Z"
+        },
+        {
+          "outlet": "PUKmedia",
+          "title": "Spain’s Conservatives Win Election, Expected to Form Coalition with Far Right",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZzluM1JTcU5qaW5uaWRmenpFSnlZQ3JNWGRGa2Zfb3dEcEJ5QUJuTEFZMDE0aTJ1cHR2d1lxS084RndwbDlUUjlIeHpUamtvYTRn?oc=5",
+          "publishedAt": "2026-11-30T07:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T11:17:38.000Z",
+      "id": "u-1796037458000-jmda",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Spaniens konservative Volkspartei und die rechtsextreme Vox haben bei der Wahl am Sonntag laut dem Tages-Anzeiger eine absolute Mehrheit der Parlamentssitze errungen. Der geschäftsführende Ministerpräsident Pedro Sánchez trat am Montag nach der Niederlage als Generalsekretär der Sozialistischen Partei zurück, wie The Straits Times and Euronews berichten.",
+          "headline": "Konservative Partei und Vox erringen absolute Mehrheit der Sitze in Spanien"
+        },
+        "en": {
+          "body": "Spain's conservative People's Party and the far-right Vox secured an absolute majority of parliamentary seats in the election held on Sunday, according to Tages-Anzeiger. Caretaker Prime Minister Pedro Sánchez stepped down on Monday as secretary-general of the Socialist Party following the defeat, according to The Straits Times and Euronews.",
+          "headline": "Conservative party and Vox secure absolute majority of seats in Spain"
+        },
+        "es": {
+          "body": "El conservador Partido Popular y la ultraderechista Vox consiguieron una mayoría absoluta de escaños parlamentarios en las elecciones celebradas el domingo, según el Tages-Anzeiger. El presidente del Gobierno en funciones, Pedro Sánchez, dimitió este lunes como secretario general del Partido Socialista tras la derrota, según The Straits Times y Euronews.",
+          "headline": "El Partido Popular y Vox consiguen la mayoría absoluta de escaños en España"
+        },
+        "fr": {
+          "body": "En Espagne, le Parti populaire (conservateur) et le parti d'extrême droite Vox ont obtenu la majorité absolue des sièges au Parlement lors des élections qui se sont tenues dimanche, selon le Tages-Anzeiger. Le Premier ministre par intérim Pedro Sánchez a démissionné lundi de son poste de secrétaire général du Parti socialiste à la suite de cette défaite, rapportent The Straits Times et Euronews.",
+          "headline": "Le Parti populaire et Vox obtiennent la majorité absolue des sièges en Espagne"
+        },
+        "it": {
+          "body": "Il Partito Popolare conservatore e il partito di estrema destra Vox si sono assicurati la maggioranza assoluta dei seggi parlamentari nelle elezioni tenutesi domenica, secondo quanto riportato dal Tages-Anzeiger. Il primo ministro facente funzioni Pedro Sánchez si è dimesso lunedì da segretario generale del Partito Socialista a seguito della sconfitta, secondo quanto riferito da The Straits Times e Euronews.",
+          "headline": "Il Partito Popolare e Vox ottengono la maggioranza assoluta dei seggi in Spagna"
+        },
+        "ja": {
+          "body": "ターゲス・アンツァイガー紙によると、日曜日に実施されたスペインの国政選挙で、保守派の国民党と極政党ボックスが議会の過半数の議席を獲得した。ザ・ストレーツ・タイムズおよびユーロニュースによると、社会党の敗北を受け、ペドロ・サンチェス暫定首相は月曜日に同党の幹事長を辞任した。",
+          "headline": "スペインで保守党とボックスが過半数の議席を獲得"
+        },
+        "ko": {
+          "body": "타게스 안차이거에 따르면 스페인의 보수 성향 국민당과 극우 정당 복스가 일요일 치러진 총선에서 의회 과반 의석을 확보했다. 스트레이츠 타임스와 유로뉴스에 따르면 페드로 산체스 임시 총리는 이번 패배의 책임을 지고 월요일 사회당 서기장직에서 사퇴했다.",
+          "headline": "스페인 보수당과 복스, 의회 과반 의석 확보"
+        },
+        "pt": {
+          "body": "O Partido Popular, de direita, e o partido de extrema-direita Vox garantiram uma maioria absoluta de assentos parlamentares nas eleições realizadas no domingo, de acordo com o Tages-Anzeiger. O primeiro-ministro em funções Pedro Sánchez demitiu-se na segunda-feira do cargo de secretário-geral do Partido Socialista na sequência da derrota, segundo o The Straits Times e a Euronews.",
+          "headline": "Partido Conservador e Vox garantem maioria absoluta de assentos em Espanha"
+        },
+        "zh": {
+          "body": "据《每日导报》报道，在周日举行的选举中，西班牙保守派人民党与极右翼的呼声党赢得了议会绝对多数席位。据《海峡时报》和欧洲新闻台报道，看守首相佩德罗·桑切斯在遭遇败选后于周一辞去了社会党总书记职务。",
+          "headline": "西班牙保守党与呼声党获得绝对多数席位"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.straitstimes.com/world/europe/spains-sanchez-quits-as-socialist-party-leader-after-election-loss",
+          "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
+          "outlet": "The Straits Times",
+          "publishedAt": "2026-11-30T11:17:38.000Z"
+        },
+        {
+          "url": "https://www.tagesanzeiger.ch/sanchez-tritt-als-chef-der-spanischen-sozialisten-zurueck-137547691450",
+          "title": "Wahlen in Spanien: Pedro Sánchez tritt nach Wahlniederlage als Chef der Sozialisten zurück",
+          "outlet": "Tages-Anzeiger",
+          "publishedAt": "2026-11-30T11:15:31.000Z"
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+          "title": "Spain's Pedro Sánchez quits as Socialist leader after brusing election loss, party says",
+          "outlet": "Euronews",
+          "publishedAt": "2026-11-30T10:59:25.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-11-30T10:38:48.000Z",
+      "id": "u-1796035128000-o7zu",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Spaniens konservative Volkspartei hat bei der vorgezogenen Parlamentswahl am Sonntag die meisten Sitze errungen, wie France 24 und The Kyivan Post berichten. Der Sieg beendet eine achtjährige Regierungszeit von Ministerpräsident Pedro Sánchez, wie Le Monde und The Kyivan Post melden.",
+          "headline": "Spaniens konservative Volkspartei gewinnt Wahl"
+        },
+        "en": {
+          "body": "Spain's conservative People's Party won the most seats in Sunday's snap general election, according to France 24 and The Kyivan Post. The victory ends eight years of rule by Prime Minister Pedro Sánchez, according to Le Monde and The Kyivan Post.",
+          "headline": "Spain's conservative People's Party wins election"
+        },
+        "es": {
+          "body": "El Partido Popular conservador de España obtuvo el mayor número de escaños en las elecciones generales anticipadas del domingo, según France 24 y The Kyivan Post. La victoria pone fin a ocho años de gobierno del presidente del Gobierno, Pedro Sánchez, según Le Monde y The Kyivan Post.",
+          "headline": "El Partido Popular conservador de España gana las elecciones"
+        },
+        "fr": {
+          "body": "Le Parti populaire conservateur espagnol a remporté le plus grand nombre de sièges lors des élections législatives anticipées de dimanche, selon France 24 et The Kyivan Post. Cette victoire met fin à huit ans de pouvoir du Premier ministre Pedro Sánchez, d'après Le Monde et The Kyivan Post.",
+          "headline": "Le Parti populaire conservateur espagnol remporte les élections"
+        },
+        "it": {
+          "body": "Il Partito Popolare conservatore spagnolo ha ottenuto il maggior numero di seggi nelle elezioni generali anticipate di domenica, secondo quanto riportato da France 24 e The Kyivan Post. La vittoria pone fine a otto anni di governo del primo ministro Pedro Sánchez, secondo Le Monde e The Kyivan Post.",
+          "headline": "Il Partito Popolare conservatore spagnolo vince le elezioni"
+        },
+        "ja": {
+          "body": "フランス24およびキーウ・ポスト紙によると、日曜日に実施された解散総選挙で、スペインの保守派である国民党が最多議席を獲得した。ル・モンド紙およびキーウ・ポスト紙によれば、この勝利によりペドロ・サンチェス首相による8年間の統治が終焉を迎える。",
+          "headline": "スペインの保守党、国民党が選挙で勝利"
+        },
+        "ko": {
+          "body": "프랑스 24와 키이반 포스트에 따르면 스페인의 보수 성향 국민당이 일요일 조기 총선에서 가장 많은 의석을 확보했다. 르몽드와 키이반 포스트는 이번 승리로 페드로 산체스 총리의 8년 집권이 막을 내리게 됐다고 보도했다.",
+          "headline": "스페인 보수 성향 국민당, 총선 승리"
+        },
+        "pt": {
+          "body": "O Partido Popular, de direita, venceu o maior número de assentos nas eleições gerais antecipadas de domingo, de acordo com a France 24 e o The Kyivan Post. A vitória põe fim a oito anos de governo do primeiro-ministro Pedro Sánchez, segundo o Le Monde e o The Kyivan Post.",
+          "headline": "Partido Popular de Espanha vence eleições"
+        },
+        "zh": {
+          "body": "据法国24电视台和《基辅邮报》报道，西班牙保守派人民党在周日举行的提前大选中赢得最多议席。据《世界报》和《基辅邮报》报道，这场胜利终结了首相佩德罗·桑切斯为期八年的执政。",
+          "headline": "西班牙保守派人民党赢得大选"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis",
+          "title": "Spain's conservatives inherit fast-growing economy, vow to fix housing crisis",
+          "outlet": "France 24",
+          "publishedAt": "2026-11-30T10:38:48.000Z"
+        },
+        {
+          "url": "https://www.kyivpost.com/post/91581",
+          "title": "Spain’s Right-Wing Bloc Wins Election as Vox Surges, Ending Sánchez’s 8-Year Rule",
+          "outlet": "The Kyiv Post",
+          "publishedAt": "2026-11-30T07:43:35.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-11-30T10:56:41.000Z",
+      "id": "u-1796036201000-zy07",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Ministerpräsident Pedro Sánchez ist nach der Wahlniederlage als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurückgetreten, wie El País und Politico Europe berichten. Sánchez räumte seine Niederlage ein, nachdem die Partei bei der Abstimmung am Sonntag den zweiten Platz belegt hatte, wie The Hindu und Le Monde melden.",
+          "headline": "Pedro Sánchez tritt als Vorsitzender der Sozialistischen Partei zurück"
+        },
+        "en": {
+          "body": "Prime Minister Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party following the election defeat, according to El País and Politico Europe. Sánchez conceded defeat after the party placed second in Sunday's vote, according to The Hindu and Le Monde.",
+          "headline": "Pedro Sánchez resigns as Socialist party leader"
+        },
+        "es": {
+          "body": "El presidente del Gobierno, Pedro Sánchez, dimitió como líder del Partido Socialista Obrero Español tras la derrota electoral, según El País y Politico Europe. Sánchez reconoció la derrota después de que el partido quedara en segundo lugar en la votación del domingo, según The Hindu y Le Monde.",
+          "headline": "Pedro Sánchez dimite como líder del partido socialista"
+        },
+        "fr": {
+          "body": "Le Premier ministre Pedro Sánchez a démissionné de ses fonctions de dirigeant du Parti socialiste ouvrier espagnol à la suite de la défaite électorale, selon El País et Politico Europe. M. Sánchez a reconnu sa défaite après que le parti a terminé deuxième lors du scrutin de dimanche, d'après The Hindu et Le Monde.",
+          "headline": "Pedro Sánchez démissionne de la tête du parti socialiste"
+        },
+        "it": {
+          "body": "Il primo ministro Pedro Sánchez si è dimesso da leader del Partito Socialista Operaio Spagnolo in seguito alla sconfitta elettorale, secondo El País e Politico Europe. Sánchez ha ammesso la sconfitta dopo che il partito si è piazzato al secondo posto nel voto di domenica, secondo The Hindu e Le Monde.",
+          "headline": "Pedro Sánchez si dimette da leader del partito socialista"
+        },
+        "ja": {
+          "body": "エル・パイス紙およびポリティコ・ヨーロッパによると、選挙での敗北を受け、ペドロ・サンチェス首相がスペイン社会労働党の党首を辞任した。ザ・ヒンドゥー紙およびル・モンド紙によると、サンチェス首相は日曜日の投票で党が第2党に甘んじた後、敗北を認めた。",
+          "headline": "ペドロ・サンチェス首相が社会労働党党首を辞任"
+        },
+        "ko": {
+          "body": "엘 파이스와 폴리티코 유럽에 따르면 페드로 산체스 총리가 선거 패배에 책임을 지고 스페인 사회노동당 대표직에서 사임했다. 더 히인두와 르몽드는 일요일 투표에서 당이 2위를 기록한 후 산체스 총리가 패배를 인정했다고 전했다.",
+          "headline": "페드로 산체스, 사회당 대표직 사임"
+        },
+        "pt": {
+          "body": "O primeiro-ministro Pedro Sánchez demitiu-se da liderança do Partido Socialista Operário Espanhol na sequência da derrota eleitoral, de acordo com o El País e o Politico Europe. Sánchez admitiu a derrota depois de o partido ter ficado em segundo lugar na votação de domingo, segundo o The Hindu e o Le Monde.",
+          "headline": "Pedro Sánchez demite-se da liderança do partido socialista"
+        },
+        "zh": {
+          "body": "据《国家报》和欧洲政治网报道，在选举失利后，首相佩德罗·桑切斯辞去了西班牙工人社会党领袖职务。据《印度教徒报》和《世界报》报道，在该党在周日的投票中名列第二后，桑切斯承认败选。",
+          "headline": "佩德罗·桑切斯辞去社会党领袖职务"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
+          "outlet": "Politico Europe",
+          "publishedAt": "2026-11-30T10:56:41.000Z"
+        },
+        {
+          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
+          "title": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
+          "outlet": "El PaÃ­s",
+          "publishedAt": "2026-11-30T10:49:14.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "politics",
   "keywords": [
     "spain",
     "election",
@@ -13,194 +441,6 @@
     "right-wing",
     "vox",
     "politics"
-  ],
-  "startedAt": "2026-11-30T10:59:48.931Z",
-  "endedAt": null,
-  "updatedAt": "2026-11-30T11:30:02.103Z",
-  "articleSlug": "spain-s-general-election-and-government-formation",
-  "sourceCount": 7,
-  "wantsStats": true,
-  "updates": [
-    {
-      "id": "u-1796037458000-jmda",
-      "at": "2026-11-30T11:17:38.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Conservative party and Vox secure absolute majority of seats in Spain",
-          "body": "Spain's conservative People's Party and the far-right Vox secured an absolute majority of parliamentary seats in the election held on Sunday, according to Tages-Anzeiger. Caretaker Prime Minister Pedro Sánchez stepped down on Monday as secretary-general of the Socialist Party following the defeat, according to The Straits Times and Euronews."
-        },
-        "de": {
-          "headline": "Konservative Partei und Vox erringen absolute Mehrheit der Sitze in Spanien",
-          "body": "Spaniens konservative Volkspartei und die rechtsextreme Vox haben bei der Wahl am Sonntag laut dem Tages-Anzeiger eine absolute Mehrheit der Parlamentssitze errungen. Der geschäftsführende Ministerpräsident Pedro Sánchez trat am Montag nach der Niederlage als Generalsekretär der Sozialistischen Partei zurück, wie The Straits Times and Euronews berichten."
-        },
-        "fr": {
-          "headline": "Le Parti populaire et Vox obtiennent la majorité absolue des sièges en Espagne",
-          "body": "En Espagne, le Parti populaire (conservateur) et le parti d'extrême droite Vox ont obtenu la majorité absolue des sièges au Parlement lors des élections qui se sont tenues dimanche, selon le Tages-Anzeiger. Le Premier ministre par intérim Pedro Sánchez a démissionné lundi de son poste de secrétaire général du Parti socialiste à la suite de cette défaite, rapportent The Straits Times et Euronews."
-        },
-        "es": {
-          "headline": "El Partido Popular y Vox consiguen la mayoría absoluta de escaños en España",
-          "body": "El conservador Partido Popular y la ultraderechista Vox consiguieron una mayoría absoluta de escaños parlamentarios en las elecciones celebradas el domingo, según el Tages-Anzeiger. El presidente del Gobierno en funciones, Pedro Sánchez, dimitió este lunes como secretario general del Partido Socialista tras la derrota, según The Straits Times y Euronews."
-        },
-        "it": {
-          "headline": "Il Partito Popolare e Vox ottengono la maggioranza assoluta dei seggi in Spagna",
-          "body": "Il Partito Popolare conservatore e il partito di estrema destra Vox si sono assicurati la maggioranza assoluta dei seggi parlamentari nelle elezioni tenutesi domenica, secondo quanto riportato dal Tages-Anzeiger. Il primo ministro facente funzioni Pedro Sánchez si è dimesso lunedì da segretario generale del Partito Socialista a seguito della sconfitta, secondo quanto riferito da The Straits Times e Euronews."
-        },
-        "zh": {
-          "headline": "西班牙保守党与呼声党获得绝对多数席位",
-          "body": "据《每日导报》报道，在周日举行的选举中，西班牙保守派人民党与极右翼的呼声党赢得了议会绝对多数席位。据《海峡时报》和欧洲新闻台报道，看守首相佩德罗·桑切斯在遭遇败选后于周一辞去了社会党总书记职务。"
-        },
-        "pt": {
-          "headline": "Partido Conservador e Vox garantem maioria absoluta de assentos em Espanha",
-          "body": "O Partido Popular, de direita, e o partido de extrema-direita Vox garantiram uma maioria absoluta de assentos parlamentares nas eleições realizadas no domingo, de acordo com o Tages-Anzeiger. O primeiro-ministro em funções Pedro Sánchez demitiu-se na segunda-feira do cargo de secretário-geral do Partido Socialista na sequência da derrota, segundo o The Straits Times e a Euronews."
-        },
-        "ja": {
-          "headline": "スペインで保守党とボックスが過半数の議席を獲得",
-          "body": "ターゲス・アンツァイガー紙によると、日曜日に実施されたスペインの国政選挙で、保守派の国民党と極政党ボックスが議会の過半数の議席を獲得した。ザ・ストレーツ・タイムズおよびユーロニュースによると、社会党の敗北を受け、ペドロ・サンチェス暫定首相は月曜日に同党の幹事長を辞任した。"
-        },
-        "ko": {
-          "headline": "스페인 보수당과 복스, 의회 과반 의석 확보",
-          "body": "타게스 안차이거에 따르면 스페인의 보수 성향 국민당과 극우 정당 복스가 일요일 치러진 총선에서 의회 과반 의석을 확보했다. 스트레이츠 타임스와 유로뉴스에 따르면 페드로 산체스 임시 총리는 이번 패배의 책임을 지고 월요일 사회당 서기장직에서 사퇴했다."
-        }
-      },
-      "sources": [
-        {
-          "outlet": "The Straits Times",
-          "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
-          "url": "https://www.straitstimes.com/world/europe/spains-sanchez-quits-as-socialist-party-leader-after-election-loss",
-          "publishedAt": "2026-11-30T11:17:38.000Z"
-        },
-        {
-          "outlet": "Tages-Anzeiger",
-          "title": "Wahlen in Spanien: Pedro Sánchez tritt nach Wahlniederlage als Chef der Sozialisten zurück",
-          "url": "https://www.tagesanzeiger.ch/sanchez-tritt-als-chef-der-spanischen-sozialisten-zurueck-137547691450",
-          "publishedAt": "2026-11-30T11:15:31.000Z"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Spain's Pedro Sánchez quits as Socialist leader after brusing election loss, party says",
-          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-          "publishedAt": "2026-11-30T10:59:25.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1796035128000-o7zu",
-      "at": "2026-11-30T10:38:48.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Spain's conservative People's Party wins election",
-          "body": "Spain's conservative People's Party won the most seats in Sunday's snap general election, according to France 24 and The Kyivan Post. The victory ends eight years of rule by Prime Minister Pedro Sánchez, according to Le Monde and The Kyivan Post."
-        },
-        "es": {
-          "headline": "El Partido Popular conservador de España gana las elecciones",
-          "body": "El Partido Popular conservador de España obtuvo el mayor número de escaños en las elecciones generales anticipadas del domingo, según France 24 y The Kyivan Post. La victoria pone fin a ocho años de gobierno del presidente del Gobierno, Pedro Sánchez, según Le Monde y The Kyivan Post."
-        },
-        "it": {
-          "headline": "Il Partito Popolare conservatore spagnolo vince le elezioni",
-          "body": "Il Partito Popolare conservatore spagnolo ha ottenuto il maggior numero di seggi nelle elezioni generali anticipate di domenica, secondo quanto riportato da France 24 e The Kyivan Post. La vittoria pone fine a otto anni di governo del primo ministro Pedro Sánchez, secondo Le Monde e The Kyivan Post."
-        },
-        "fr": {
-          "headline": "Le Parti populaire conservateur espagnol remporte les élections",
-          "body": "Le Parti populaire conservateur espagnol a remporté le plus grand nombre de sièges lors des élections législatives anticipées de dimanche, selon France 24 et The Kyivan Post. Cette victoire met fin à huit ans de pouvoir du Premier ministre Pedro Sánchez, d'après Le Monde et The Kyivan Post."
-        },
-        "de": {
-          "headline": "Spaniens konservative Volkspartei gewinnt Wahl",
-          "body": "Spaniens konservative Volkspartei hat bei der vorgezogenen Parlamentswahl am Sonntag die meisten Sitze errungen, wie France 24 und The Kyivan Post berichten. Der Sieg beendet eine achtjährige Regierungszeit von Ministerpräsident Pedro Sánchez, wie Le Monde und The Kyivan Post melden."
-        },
-        "pt": {
-          "headline": "Partido Popular de Espanha vence eleições",
-          "body": "O Partido Popular, de direita, venceu o maior número de assentos nas eleições gerais antecipadas de domingo, de acordo com a France 24 e o The Kyivan Post. A vitória põe fim a oito anos de governo do primeiro-ministro Pedro Sánchez, segundo o Le Monde e o The Kyivan Post."
-        },
-        "ko": {
-          "headline": "스페인 보수 성향 국민당, 총선 승리",
-          "body": "프랑스 24와 키이반 포스트에 따르면 스페인의 보수 성향 국민당이 일요일 조기 총선에서 가장 많은 의석을 확보했다. 르몽드와 키이반 포스트는 이번 승리로 페드로 산체스 총리의 8년 집권이 막을 내리게 됐다고 보도했다."
-        },
-        "zh": {
-          "headline": "西班牙保守派人民党赢得大选",
-          "body": "据法国24电视台和《基辅邮报》报道，西班牙保守派人民党在周日举行的提前大选中赢得最多议席。据《世界报》和《基辅邮报》报道，这场胜利终结了首相佩德罗·桑切斯为期八年的执政。"
-        },
-        "ja": {
-          "headline": "スペインの保守党、国民党が選挙で勝利",
-          "body": "フランス24およびキーウ・ポスト紙によると、日曜日に実施された解散総選挙で、スペインの保守派である国民党が最多議席を獲得した。ル・モンド紙およびキーウ・ポスト紙によれば、この勝利によりペドロ・サンチェス首相による8年間の統治が終焉を迎える。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "France 24",
-          "title": "Spain's conservatives inherit fast-growing economy, vow to fix housing crisis",
-          "url": "https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis",
-          "publishedAt": "2026-11-30T10:38:48.000Z"
-        },
-        {
-          "outlet": "The Kyiv Post",
-          "title": "Spain’s Right-Wing Bloc Wins Election as Vox Surges, Ending Sánchez’s 8-Year Rule",
-          "url": "https://www.kyivpost.com/post/91581",
-          "publishedAt": "2026-11-30T07:43:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1796036201000-zy07",
-      "at": "2026-11-30T10:56:41.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Pedro Sánchez resigns as Socialist party leader",
-          "body": "Prime Minister Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party following the election defeat, according to El País and Politico Europe. Sánchez conceded defeat after the party placed second in Sunday's vote, according to The Hindu and Le Monde."
-        },
-        "es": {
-          "headline": "Pedro Sánchez dimite como líder del partido socialista",
-          "body": "El presidente del Gobierno, Pedro Sánchez, dimitió como líder del Partido Socialista Obrero Español tras la derrota electoral, según El País y Politico Europe. Sánchez reconoció la derrota después de que el partido quedara en segundo lugar en la votación del domingo, según The Hindu y Le Monde."
-        },
-        "it": {
-          "headline": "Pedro Sánchez si dimette da leader del partito socialista",
-          "body": "Il primo ministro Pedro Sánchez si è dimesso da leader del Partito Socialista Operaio Spagnolo in seguito alla sconfitta elettorale, secondo El País e Politico Europe. Sánchez ha ammesso la sconfitta dopo che il partito si è piazzato al secondo posto nel voto di domenica, secondo The Hindu e Le Monde."
-        },
-        "fr": {
-          "headline": "Pedro Sánchez démissionne de la tête du parti socialiste",
-          "body": "Le Premier ministre Pedro Sánchez a démissionné de ses fonctions de dirigeant du Parti socialiste ouvrier espagnol à la suite de la défaite électorale, selon El País et Politico Europe. M. Sánchez a reconnu sa défaite après que le parti a terminé deuxième lors du scrutin de dimanche, d'après The Hindu et Le Monde."
-        },
-        "de": {
-          "headline": "Pedro Sánchez tritt als Vorsitzender der Sozialistischen Partei zurück",
-          "body": "Ministerpräsident Pedro Sánchez ist nach der Wahlniederlage als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurückgetreten, wie El País und Politico Europe berichten. Sánchez räumte seine Niederlage ein, nachdem die Partei bei der Abstimmung am Sonntag den zweiten Platz belegt hatte, wie The Hindu und Le Monde melden."
-        },
-        "pt": {
-          "headline": "Pedro Sánchez demite-se da liderança do partido socialista",
-          "body": "O primeiro-ministro Pedro Sánchez demitiu-se da liderança do Partido Socialista Operário Espanhol na sequência da derrota eleitoral, de acordo com o El País e o Politico Europe. Sánchez admitiu a derrota depois de o partido ter ficado em segundo lugar na votação de domingo, segundo o The Hindu e o Le Monde."
-        },
-        "ko": {
-          "headline": "페드로 산체스, 사회당 대표직 사임",
-          "body": "엘 파이스와 폴리티코 유럽에 따르면 페드로 산체스 총리가 선거 패배에 책임을 지고 스페인 사회노동당 대표직에서 사임했다. 더 히인두와 르몽드는 일요일 투표에서 당이 2위를 기록한 후 산체스 총리가 패배를 인정했다고 전했다."
-        },
-        "zh": {
-          "headline": "佩德罗·桑切斯辞去社会党领袖职务",
-          "body": "据《国家报》和欧洲政治网报道，在选举失利后，首相佩德罗·桑切斯辞去了西班牙工人社会党领袖职务。据《印度教徒报》和《世界报》报道，在该党在周日的投票中名列第二后，桑切斯承认败选。"
-        },
-        "ja": {
-          "headline": "ペドロ・サンチェス首相が社会労働党党首を辞任",
-          "body": "エル・パイス紙およびポリティコ・ヨーロッパによると、選挙での敗北を受け、ペドロ・サンチェス首相がスペイン社会労働党の党首を辞任した。ザ・ヒンドゥー紙およびル・モンド紙によると、サンチェス首相は日曜日の投票で党が第2党に甘んじた後、敗北を認めた。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "Politico Europe",
-          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
-          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "publishedAt": "2026-11-30T10:56:41.000Z"
-        },
-        {
-          "outlet": "El PaÃ­s",
-          "title": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-          "publishedAt": "2026-11-30T10:49:14.000Z"
-        }
-      ]
-    }
   ],
   "seenUrls": [
     "https://www.jpost.com/defense-and-tech/article-916579",
@@ -255,146 +495,25 @@
     "https://timesofindia.indiatimes.com/world/middle-east/saudi-draws-red-line-around-aden-as-houthis-close-in-says-yemen-war-can-end-tomorrow/articleshow/136293211.cms",
     "https://thehill.com/homenews/campaign/6244101-democratic-groups-midterms-moderates-2028/",
     "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XbHVPNG5lYnZrNko1cEZYbFdIVUtfeHI3cU56emhzZXBSZkk4aW9YZXJjcTdBdzdQMmdiTDFaSXFETjk2VWtuWHRDY05OSGJmSmtBV3F4dUtSUmo1cDVjc2NwNEhyeEZjc0dOT2ZmNG5mY3hZSG1zRVZJaw?oc=5",
+    "https://www.scmp.com/news/china/politics/article/3376316/taipei-plans-key-dialogue-shanghai-uncertainties-remain-both-sides",
+    "https://www.semafor.com/article/11/30/2026/spains-election-results-reflect-europes-rightward-shift",
+    "https://www.semafor.com/article/11/30/2026/conservatives-win-majority-in-spanish-elections",
+    "https://www.straitstimes.com/world/europe/swedish-parliament-expected-to-approve-centre-rights-kristersson-as-new-prime-minister",
+    "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
+    "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
+    "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581",
+    "https://www.euronews.com/2026/11/30/spains-shift-to-the-right-opens-new-front-in-eu-climate-battle",
+    "https://www.straitstimes.com/world/the-lefts-defeat-in-the-spain-election-offers-encouraging-lessons-for-right-wing-parties-across",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzRLN1V2Smc2WmpXRFFaX2hzdEZPN1A1UWlrSFlrS0RrNmFzTkFxNG9zcGMzRUpFcC1MaUNFVm1tM3k4aWhsbHJxN2lZZlFNdDljTkVINjNQNDVIS0p3Q3dISHlBTWc0eE43ejFaVC1BT3dwd1lhMTdwdUliTzdWSUJBMUhIelNLUG9nMEtfbTB6S3BDejhNWEdKU21wdldrclE4Y2l5Mmw0OUFlQWtuUkVQRlNJNjNKZ1lZRUYtWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZzluM1JTcU5qaW5uaWRmenpFSnlZQ3JNWGRGa2Zfb3dEcEJ5QUJuTEFZMDE0aTJ1cHR2d1lxS084RndwbDlUUjlIeHpUamtvYTRn?oc=5"
   ],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Spain's General Election and Government Formation",
-      "dek": "Right-wing parties win Spain's general election as Pedro Sánchez steps down, prompting coalition negotiations that could impact defense markets and European politics."
-    },
-    "fr": {
-      "title": "Élections générales et formation du gouvernement en Espagne",
-      "dek": "Les partis de droite remportent les élections générales en Espagne tandis que Pedro Sánchez se retire, déclenchant des négociations de coalition susceptibles d'influer sur les marchés de la défense et la politique européenne."
-    },
-    "de": {
-      "title": "Parlamentswahl in Spanien und Regierungsbildung",
-      "dek": "Rechte Parteien gewinnen Spaniens Parlamentswahl, während Pedro Sánchez zurücktritt, was Koalitionsverhandlungen auslöst, die Auswirkungen auf Verteidigungsmärkte und europäische Politik haben könnten."
-    },
-    "es": {
-      "title": "Elecciones generales en España y formación de gobierno",
-      "dek": "Los partidos de derecha ganan las elecciones generales en España mientras Pedro Sánchez dimite, lo que desencadena negociaciones para la formación de coalición que podrían repercutir en los mercados de defensa y la política europea."
-    },
-    "zh": {
-      "title": "西班牙大选与组阁进程",
-      "dek": "右翼政党在西班牙大选中获胜，佩德罗·桑切斯宣布卸任，随之引发的组阁谈判可能会对国防市场和欧洲政治产生影响。"
-    },
-    "pt": {
-      "title": "Eleições gerais em Espanha e formação de governo",
-      "dek": "Os partidos de direita vencem as eleições gerais em Espanha com a demissão de Pedro Sánchez, desencadeando negociações para uma coligação que poderá afetar os mercados de defesa e a política europeia."
-    },
-    "it": {
-      "title": "Elezioni generali in Spagna e formazione del governo",
-      "dek": "I partiti di destra vincono le elezioni generali in Spagna mentre Pedro Sánchez si dimette, dando via a negoziati per una coalizione che potrebbero avere ripercussioni sui mercati della difesa e sulla politica europea."
-    },
-    "ja": {
-      "title": "スペインの総選挙と政権樹立",
-      "dek": "スペインの総選挙で右派政党が勝利し、ペドロ・サンチェス首相が退任したことで、防衛市場や欧州政治に影響を与える可能性のある連立協議が始まっている。"
-    },
-    "ko": {
-      "title": "스페인 총선과 정부 구성",
-      "dek": "우파 정당들이 스페인 총선에서 승리하고 페드로 산체스 총리가 사임하면서, 방산 시장과 유럽 정1치에 영향을 미칠 수 있는 연정 협상이 촉발되었다."
-    }
-  },
-  "article": {
-    "slug": "spain-s-general-election-and-government-formation",
-    "updatedAt": "2026-11-30T11:30:06.185Z",
-    "reason": "1 new update(s)",
-    "locales": {
-      "en": {
-        "title": "People's Party and Vox secure majority in Spanish election",
-        "dek": "The conservative People's Party and the far-right Vox party won an absolute majority of parliamentary seats in Sunday's election, leading to Pedro Sánchez's resignation.",
-        "facts": [
-          "The People's Party and Vox secured an absolute majority of seats.",
-          "Pedro Sánchez resigned as secretary-general of the Socialist Party on Monday.",
-          "The election results end eight years of Socialist-led governance.",
-          "The Socialist party placed second in the national vote."
-        ],
-        "body": [
-          "The People's Party and the far-right Vox party secured an absolute majority of seats in the Spanish parliament following the election held on 30 November, according to Tages-Anzeiger. This parliamentary outcome follows the national vote held on Sunday, as reported by The Kyivan Post and France 24.",
-          "Pedro Sánchez resigned as secretary-general of the Spanish Socialist Workers' Party on Monday, according to The Straits Times and Euronews. He announced his departure after the party finished in second place, according to El País and Politico Europe.",
-          "The People's Party now prepares to form a new government, according to France 24. The party has stated that it intends to prioritize economic management and address the national housing crisis.",
-          "The election results conclude eight years of rule by Prime Minister Pedro Sánchez, according to Le Monde and The Kyivan Post. Sánchez conceded the defeat after the final vote counts were confirmed on 30 November, as reported by The Hindu and Le Monde.",
-          "The right-wing bloc experienced a surge in support during the voting process, according to The Kyivan Post. The incoming government will inherit a fast-growing economy, according to France 24."
-        ],
-        "context": "Spain held a snap general election on 30 November to determine the composition of its parliament. The results shift the legislative control of the country toward a conservative and far-right coalition.",
-        "imageCaption": ""
-      },
-      "de": {
-        "title": "Volkspartei und Vox sichern sich Mehrheit bei spanischer Wahl",
-        "dek": "Die konservative Volkspartei und die rechtsextreme Vox-Partei errangen bei der Wahl am Sonntag die absolute Mehrheit der Parlamentssitze, was zum Rücktritt von Pedro Sánchez führte.",
-        "facts": [
-          "Die Volkspartei und Vox sicherten sich die absolute Mehrheit der Sitze.",
-          "Pedro Sánchez trat am Montag als Generalsekretär der Sozialistischen Partei zurück.",
-          "Die Wahlergebnisse beenden acht Jahre sozialistisch geführter Regierung.",
-          "Die Sozialistische Partei belegte bei der nationalen Abstimmung den zweiten Platz."
-        ],
-        "body": [
-          "Die Volkspartei und die rechtsextreme Vox-Partei sicherten sich nach der Wahl am 30. November die absolute Mehrheit der Sitze im spanischen Parlament, wie der Tages-Anzeiger berichtet. Dieses parlamentarische Ergebnis folgt auf die nationale Abstimmung am Sonntag, wie The Kyivan Post und France 24 meldeten.",
-          "Pedro Sánchez trat am Montag als Generalsekretär der Spanischen Sozialistischen Arbeiterpartei zurück, wie The Straits Times und Euronews berichten. Er kündigte seinen Rückzug an, nachdem die Partei den zweiten Platz belegt hatte, so El País und Politico Europe.",
-          "Die Volkspartei bereitet sich nun darauf vor, eine neue Regierung zu bilden, wie France 24 berichtet. Die Partei hat erklärt, dass sie der wirtschaftlichen Steuerung und der Bewältigung der nationalen Wohnungskrise Priorität einräumen will.",
-          "Die Wahlergebnisse beenden die achtjährige Regierungszeit von Premierminister Pedro Sánchez, wie Le Monde und The Kyivan Post berichten. Sánchez räumte die Niederlage ein, nachdem die endgültigen Stimmenauszählungen am 30. November bestätigt wurden, wie The Hindu und Le Monde berichteten.",
-          "Das rechte Lager verzeichnete während des Wahlprozesses einen Anstieg der Unterstützung, so The Kyivan Post. Die neue Regierung wird eine schnell wachsende Wirtschaft übernehmen, wie France 24 berichtet."
-        ],
-        "context": "Spanien hielt am 30. November eine vorgezogene Parlamentswahl ab, um die Zusammensetzung seines Parlaments zu bestimmen. Die Ergebnisse verschieben die legislative Kontrolle des Landes hin zu einer konservativen und rechtsextremen Koalition."
-      }
-    },
-    "versions": [
-      {
-        "at": "2026-11-30T10:59:59.007Z",
-        "reason": "2 new update(s)",
-        "locales": {
-          "en": {
-            "title": "People's Party wins Spanish election as Pedro Sánchez resigns",
-            "dek": "The conservative People's Party secured the most seats in Sunday's snap election, prompting the resignation of Prime Minister Pedro Sánchez as Socialist party leader.",
-            "facts": [
-              "The People's Party won the most seats in the general election.",
-              "Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party.",
-              "The election results end eight years of rule by Prime Minister Pedro Sánchez.",
-              "The Socialist party placed second in the national vote."
-            ],
-            "body": [
-              "Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party on 30 November. He announced his departure following the party's second-place finish in Sunday's snap general election, according to El País and Politico Europe.",
-              "The People's Party won the most seats in the election, according to France 24 and The Kyivan Post. This result ends the eight-year tenure of Prime Minister Pedro Sánchez, as reported by Le Monde and The Kyivan Post.",
-              "Sánchez conceded defeat after the final vote counts were confirmed on 30 November. The Socialist party failed to secure enough seats to maintain its previous governing position, according to The Hindu and Le Monde.",
-              "The People's Party now prepares to form a new government. The party has stated its intention to address the national housing crisis, according to France 24.",
-              "The election results reflect a shift in the Spanish parliament. The Kyivan Post reported that the right-wing bloc, including the Vox party, saw a surge in support during the voting process.",
-              "The incoming government inherits a fast-growing economy, according to France 24. The People's Party has identified economic management as a priority for its upcoming term."
-            ],
-            "context": "Spain held a snap general election on 30 November to determine the composition of its parliament. The vote concludes eight years of Socialist-led governance.",
-            "imageCaption": ""
-          },
-          "de": {
-            "title": "Volkspartei gewinnt spanische Wahl, Pedro Sánchez tritt zurück",
-            "dek": "Die konservative Volkspartei sicherte sich bei der vorgezogenen Wahl am Sonntag die meisten Sitze, was den Rücktritt von Premierminister Pedro Sánchez als Vorsitzender der Sozialistischen Partei zur Folge hatte.",
-            "facts": [
-              "Die Volkspartei gewann bei der Parlamentswahl die meisten Sitze.",
-              "Pedro Sánchez trat als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurück.",
-              "Die Wahlergebnisse beenden die achtjährige Regierungszeit von Premierminister Pedro Sánchez.",
-              "Die Sozialistische Partei belegte bei der nationalen Abstimmung den zweiten Platz."
-            ],
-            "body": [
-              "Pedro Sánchez trat am 30. November als Vorsitzender der Spanischen Sozialistischen Arbeiterpartei zurück. Er kündigte seinen Rückzug nach dem zweiten Platz seiner Partei bei der vorgezogenen Parlamentswahl am Sonntag an, wie El País und Politico Europe berichteten.",
-              "Die Volkspartei gewann bei der Wahl die meisten Sitze, so France 24 und The Kyivan Post. Dieses Ergebnis beendet die achtjährige Amtszeit von Premierminister Pedro Sánchez, wie Le Monde und The Kyivan Post berichteten.",
-              "Sánchez räumte seine Niederlage ein, nachdem die endgültigen Stimmen am 30. November ausgezählt waren. Die Sozialistische Partei konnte nicht genügend Sitze sichern, um ihre bisherige Regierungsposition zu halten, wie The Hindu und Le Monde berichteten.",
-              "Die Volkspartei bereitet sich nun auf die Bildung einer neuen Regierung vor. Die Partei hat erklärt, sie wolle die nationale Wohnungskrise angehen, so France 24.",
-              "Die Wahlergebnisse spiegeln eine Verschiebung im spanischen Parlament wider. The Kyivan Post berichtete, dass der rechte Block, einschließlich der Vox-Partei, während des Wahlprozesses einen Anstieg der Unterstützung verzeichnete.",
-              "Die neue Regierung übernimmt eine schnell wachsende Wirtschaft, so France 24. Die Volkspartei hat die wirtschaftliche Steuerung als Priorität für ihre kommende Amtszeit identifiziert."
-            ],
-            "context": "Spanien hielt am 30. November eine vorgezogene Parlamentswahl ab, um die Zusammensetzung seines Parlaments zu bestimmen. Die Abstimmung beendet acht Jahre sozialistisch geführter Regierung."
-          }
-        }
-      }
-    ]
-  },
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "Euronews",
-      "Axios",
-      "The Jerusalem Post",
-      "France 24"
-    ],
-    "lastUpdateModel": "gemini/gemini-3.5-flash-lite"
-  }
+  "startedAt": "2026-11-30T10:59:48.931Z",
+  "updatedAt": "2026-11-30T12:00:13.188Z",
+  "importance": 5,
+  "wantsStats": true,
+  "articleSlug": "spain-s-general-election-and-government-formation",
+  "sourceCount": 10,
+  "seenHeadlines": []
 }
