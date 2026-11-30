@@ -8,7 +8,7 @@
     ],
     "createdBy": "bots/live.mjs",
     "statsModel": "gemini/gemini-3.1-flash-lite",
-    "lastUpdateModel": "gemini/gemini-3.5-flash-lite"
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "israeli-strikes-on-gaza",
   "stats": {
@@ -1041,62 +1041,120 @@
   },
   "updates": [
     {
-      "id": "u-1795949054000-0a5a",
-      "at": "2026-11-29T10:44:14.000Z",
+      "id": "u-1795988680000-c3le",
+      "at": "2026-11-29T21:44:40.000Z",
       "kind": "result",
       "importance": 3,
       "locales": {
         "en": {
-          "headline": "Netanyahu and Eisenkot meet on unity government",
-          "body": "Israel's Prime Minister Benjamin Netanyahu and Gadi Eisenkot met to discuss forming a unity government, according to reports. The meeting took place on November 29."
-        },
-        "es": {
-          "headline": "Netanyahu y Eisenkot se reúnen sobre un gobierno de unidad",
-          "body": "El primer ministro de Israel, Benjamín Netanyahu, y Gadi Eisenkot se reunieron para debatir la formación de un gobierno de unidad, según informaron diversos medios. El encuentro tuvo lugar el 29 de noviembre."
-        },
-        "fr": {
-          "headline": "Netanyahu et Eisenkot se rencontrent au sujet d'un gouvernement d'union",
-          "body": "Le Premier ministre israélien Benjamin Netanyahu et Gadi Eisenkot se sont rencontrés pour discuter de la formation d'un gouvernement d'union, selon des informations rapportées. La réunion a eu lieu le 29 novembre."
+          "headline": "Eisenkot calls off talks to form Israeli government with Netanyahu",
+          "body": "Eisenkot called off talks to form an Israeli government with Netanyahu after their meeting, the Washington Post reported. The two hold a 'businesslike' meeting after Netanyahu offered to temporarily relinquish power in a unity government, Al Jazeera reported."
         },
         "de": {
-          "headline": "Netanyahu und Eisenkot beraten über Regierungsbündnis",
-          "body": "Berichten zufolge sind Israels Premierminister Benjamin Netanyahu und Gadi Eisenkot zusammengekommen, um über die Bildung einer Einheitsregierung zu sprechen. Das Treffen fand am 29. November statt."
+          "headline": "Eisenkot storniert Gespräche zur Regierungsbildung mit Netanjahu",
+          "body": "Eisenkot stornierte Gespräche zur Bildung einer israelischen Regierung mit Netanjahu nach ihrem Treffen, berichtete die Washington Post. Die beiden führten ein 'geschäftsmäßiges' Gespräch, nachdem Netanjahu angeboten hatte, vorübergehend die Macht in einer Einheitsregierung niederzulegen, berichtete Al Jazeera."
+        },
+        "es": {
+          "headline": "Eisenkot suspenda conversaciones para formar gobierno israelí con Netanyahu",
+          "body": "Eisenkot suspendió las conversaciones para formar un gobierno israelí con Netanyahu tras su encuentro, informó The Washington Post. Mantuvieron una reunión 'businesslike' después de que Netanyahu ofreciera ceder temporalmente el poder en un gobierno de unidad, informó Al Jazeera."
+        },
+        "fr": {
+          "headline": "Eisenkot annule les pourparlers de formation d'un gouvernement israélien avec Netanyahu",
+          "body": "Eisenkot a annulé les pourparlers visant à former un gouvernement israélien avec Netanyahu suite à leur rencontre, selon le Washington Post. Les deux hommes ont entretenu une « rencontre professionnelle » après que Netanyahu a proposé de renoncer temporairement au pouvoir dans un gouvernement d'union, selon Al Jazeera."
         },
         "it": {
-          "headline": "Netanyahu e Eisenkot si incontrano per discutere di un governo di unità",
-          "body": "Il primo ministro israeliano Benjamin Netanyahu e Gadi Eisenkot si sono incontrati per discutere della formazione di un governo di unità, secondo quanto riferito. L'incontro ha avuto luogo il 29 novembre."
+          "headline": "Eisenkot rinuncia ai colloqui per formare un governo israeliano con Netanyahu",
+          "body": "Eisenkot ha rinunciato ai colloqui per formare un governo israeliano con Netanyahu dopo il loro incontro, ha riferito il Washington Post. I due hanno avuto un incontro 'businesslike' dopo che Netanyahu ha offerto di cedere temporaneamente i poteri in un governo di unità, ha riferito Al Jazeera."
         },
         "pt": {
-          "headline": "Netanyahu e Eisenkot reúnem-se para discutir governo de união",
-          "body": "O primeiro-ministro de Israel, Benjamin Netanyahu, e Gadi Eisenkot reuniram-se para discutir a formação de um governo de união, segundo notícias divulgadas. O encontro teve lugar a 29 de novembro."
-        },
-        "ja": {
-          "headline": "ネタニヤフ氏とアイゼンコト氏、連立政権について会談",
-          "body": "報道によると、イスラエルのベンヤミン・ネタニヤフ首相とガディ・アイゼンコト氏が統一政府の樹立について協議するため会談を行った。会談は11月29日に行われた。"
+          "headline": "Eisenkot cancela conversações para formar governo israelita com Netanyahu",
+          "body": "Eisenkot cancelou conversações para formar um governo israelita com Netanyahu após o seu encontro, avançou o Washington Post. Os dois realizaram um encontro 'businesslike' depois de Netanyahu ter oferecido renunciar temporariamente o poder num governo de unidade, avançou a Al Jazeera."
         },
         "zh": {
-          "headline": "内塔尼亚谋与埃森科特会面讨论团结政府事宜",
-          "body": "据报道，以色列总理本雅明·内塔尼亚胡与加迪·埃森科特举行会晤，讨论组建团结政府事宜。此次会晤于11月29日举行。"
+          "headline": "伊森科特叫停与内塔尼亚胡组阁谈判",
+          "body": "《华盛顿邮报》报道，伊森科特在会后叫停与内塔尼亚胡组阁谈判。据《阿拉伯新闻》报道，两人举行了‘业务般的’会晤，内塔尼亚胡提议在联合政府中暂时让位。"
+        },
+        "ja": {
+          "headline": "エイゼンコット、ネタニヤフとのイスラエル政府結成協議を中止",
+          "body": "エイゼンコットは、統一政府で一時的に権力を譲渡するというネタニヤフの提案の後、ネタニヤフとの会談の後にイスラエル政府結成の協議を中止した。ワシントン・ポストが報じた。アルジャジーラも報じた。"
         },
         "ko": {
-          "headline": "네타냐후와 아이젠코트, 연정 구성 논의 위해 회동",
-          "body": "보도에 따르면 베냐민 네타냐후 이스라엘 총리와 가디 아이젠코트가 연립정부 구성을 논의하기 위해 회동했다. 회동은 11월 29일에 이루어졌다."
+          "headline": "에이젠코트, 네타냐후와 이스라엘 정부 구성 협상 중단",
+          "body": "에이젠코트가 네타냐후와 회담한 뒤 이스라엘 정부 구성 협상을 중단했다고 워싱턴 포스트가 보도했다. 네타냐후가 통합정부에서 권력을 일시적으로 내려놓겠다고 제안한 뒤 두 사람은 '사무적'인 회담을 가졌다고 알 자지라가 전했다."
         }
       },
       "sources": [
         {
-          "outlet": "Manistee News Advocate",
-          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "outlet": "The Washington Post",
+          "title": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
+          "publishedAt": "2026-11-29T21:44:40.000Z"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "After weeks of US pressure, Israel to allow international force into Gaza to disarm Hamas",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0RFaWV4T0lfTUZhdmR0QmtFeC1FOGNvSkZXdWVyUVQ3eUdneGQyTlhmWkJXbTVnXzhZeFhKRXFKTkdHRGZkUnQxMzdOUU5pcXBvOW5fbktDaE96QUVRVDhUWmxfa1g5MWEzaUFjeEJBcVkycWlaWjZtRzlVMGJDRE5BalRFeDN1cGN2cnZGNF9yQmt6N05aaTAzaVdURUxKcEREYXM2Z2VvdnZKZEVsSTljSEtQY3RWVXFDQloweF9UQlVZczVsN3BLS0dlYUk?oc=5",
+          "publishedAt": "2026-11-29T20:26:07.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T10:44:14.000Z",
+      "id": "u-1795949054000-0a5a",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Berichten zufolge sind Israels Premierminister Benjamin Netanyahu und Gadi Eisenkot zusammengekommen, um über die Bildung einer Einheitsregierung zu sprechen. Das Treffen fand am 29. November statt.",
+          "headline": "Netanyahu und Eisenkot beraten über Regierungsbündnis"
+        },
+        "en": {
+          "body": "Israel's Prime Minister Benjamin Netanyahu and Gadi Eisenkot met to discuss forming a unity government, according to reports. The meeting took place on November 29.",
+          "headline": "Netanyahu and Eisenkot meet on unity government"
+        },
+        "es": {
+          "body": "El primer ministro de Israel, Benjamín Netanyahu, y Gadi Eisenkot se reunieron para debatir la formación de un gobierno de unidad, según informaron diversos medios. El encuentro tuvo lugar el 29 de noviembre.",
+          "headline": "Netanyahu y Eisenkot se reúnen sobre un gobierno de unidad"
+        },
+        "fr": {
+          "body": "Le Premier ministre israélien Benjamin Netanyahu et Gadi Eisenkot se sont rencontrés pour discuter de la formation d'un gouvernement d'union, selon des informations rapportées. La réunion a eu lieu le 29 novembre.",
+          "headline": "Netanyahu et Eisenkot se rencontrent au sujet d'un gouvernement d'union"
+        },
+        "it": {
+          "body": "Il primo ministro israeliano Benjamin Netanyahu e Gadi Eisenkot si sono incontrati per discutere della formazione di un governo di unità, secondo quanto riferito. L'incontro ha avuto luogo il 29 novembre.",
+          "headline": "Netanyahu e Eisenkot si incontrano per discutere di un governo di unità"
+        },
+        "ja": {
+          "body": "報道によると、イスラエルのベンヤミン・ネタニヤフ首相とガディ・アイゼンコト氏が統一政府の樹立について協議するため会談を行った。会談は11月29日に行われた。",
+          "headline": "ネタニヤフ氏とアイゼンコト氏、連立政権について会談"
+        },
+        "ko": {
+          "body": "보도에 따르면 베냐민 네타냐후 이스라엘 총리와 가디 아이젠코트가 연립정부 구성을 논의하기 위해 회동했다. 회동은 11월 29일에 이루어졌다.",
+          "headline": "네타냐후와 아이젠코트, 연정 구성 논의 위해 회동"
+        },
+        "pt": {
+          "body": "O primeiro-ministro de Israel, Benjamin Netanyahu, e Gadi Eisenkot reuniram-se para discutir a formação de um governo de união, segundo notícias divulgadas. O encontro teve lugar a 29 de novembro.",
+          "headline": "Netanyahu e Eisenkot reúnem-se para discutir governo de união"
+        },
+        "zh": {
+          "body": "据报道，以色列总理本雅明·内塔尼亚胡与加迪·埃森科特举行会晤，讨论组建团结政府事宜。此次会晤于11月29日举行。",
+          "headline": "内塔尼亚谋与埃森科特会面讨论团结政府事宜"
+        }
+      },
+      "sources": [
+        {
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUFmbVhyVmxDNFRsU2RkdFF6em1SQTRnc3FKU09kQVV5MnA1NlN2YTFQeUpkRmlVSGFTVGhrdWQzbmw5VmptUjhjVXp1R2lzdTloelhMckVhc2ZTNEJSSXFrRFI5V1Q0cU9Qc2dST2dzZjVxbWtUOHc1amYyTUlqSXNNX2FORi14emVZdVdiREJSY3JrQ1hIS2l4ZzFNRDZiUDJqZjBRc2NOSERr?oc=5",
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "outlet": "Manistee News Advocate",
           "publishedAt": "2026-11-29T10:44:14.000Z"
         },
         {
-          "outlet": "Temple Daily Telegram",
-          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VET3JEeG14dmpZYWQ2eTk2LWYtUWhYbUgzUVJMN2ZranVFaVVLelBaY0NLbEF6RHhLSFpDT3VKVW93VW8xQ2oxR1RHV2NXd0FMQTJhMWZya2ktTUFWYlRuY0RRVlkxV2JXeTRGcE5fNUZQMF9ZUzQyZUxmaTB1LWdUa3VtMXByeVpCakplNmFpbXhHNWc?oc=5",
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "outlet": "Temple Daily Telegram",
           "publishedAt": "2026-11-29T10:32:00.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-11-29T10:18:45.000Z",
@@ -3896,14 +3954,58 @@
     "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916440",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUFmbVhyVmxDNFRsU2RkdFF6em1SQTRnc3FKU09kQVV5MnA1NlN2YTFQeUpkRmlVSGFTVGhrdWQzbmw5VmptUjhjVXp1R2lzdTloelhMckVhc2ZTNEJSSXFrRFI5V1Q0cU9Qc2dST2dzZjVxbWtUOHc1amYyTUlqSXNNX2FORi14emVZdVdiREJSY3JrQ1hIS2l4ZzFNRDZiUDJqZjBRc2NOSERr?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VET3JEeG14dmpZYWQ2eTk2LWYtUWhYbUgzUVJMN2ZranVFaVVLelBaY0NLbEF6RHhLSFpDT3VKVW93VW8xQ2oxR1RHV2NXd0FMQTJhMWZya2ktTUFWYlRuY0RRVlkxV2JXeTRGcE5fNUZQMF9ZUzQyZUxmaTB1LWdUa3VtMXByeVpCakplNmFpbXhHNWc?oc=5",
-    "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
+    "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+    "https://www.jpost.com/israel-news/defense-news/article-916526",
+    "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnhrZnA2QWVZNzFmWWh0eUpLZG10ME9qWGJQdmpwaV9YYmF3RzFHVnBPQ29TbHpyQ2ItVDNwQXFuWXR6b1U3WGZwTkVjU1JBbW5OaGh2TEh1cHdMYlZiQ1FTWnBUQlFFSVhiRGpLZHpQRmhKSC1WN0hPUzgyZ3A5UktiUENpMU5QRFU3UXBHWGs5T1pVS3FvZUhqN2wwdkRZUkE?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYjRnMVAzZHZHMEJtUlZqZ0d0aGpja2lsRkZOVFJhWUpBaTV6Um1reW1hcFI2QzhBZUxZMjRLR0lfRVpGSnV1Yk51RS1fcF94VnNFcDRDX0RLOE8zaVNQQ21CclplZ2dhX2pYYWtXOHBlcVlzeEpOa3cxQnAyaTh4TDQyNmx4NGZIbEFXWGdBZXFzUk9fOTNFR0VoeHlQRVNqNVFDcQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDdMSTRqdUExQ051c3FPSVdzUm40OG1wUkE5X2FmdWVBdFBXUEpBYXFVNEJDbm9qVVdVSDVFVnFxdlZ6enRNUGxyaDdQeTJSYWRJTVZ0YmJBeW1qbmFRZGdZUnFkU2UzbnhScUdOTWNWOVJIbU5pYUJpOXlLS0hvamVVb2p4Ti1LLU5lbmxBUFRSeWJsVms5R0gwdU51V1ZDWDRZMzAzNDZJUFhXWElndFJ6WGNDQXRINGxPag?oc=5",
+    "https://www.jpost.com/israel-news/article-916523",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1FFNGhwN2l2MWlHT19lTUtqM2N2M1VFanlueGxCOEFQV29RNlZ1dzFDd2dFcU4zQmNERDFCRkhTWWZPdXFqbGxMM2VBLUJBaFFXTGR4SlVDeFhXRWpoaUFqbFUxa0xLZnI2WDlJUk5QSUlVTkh0Q1gySzdnWXhHc08xZ0JIUWZiLUVVOUdxcE1yV3N1bjI2MUxGZk9TV2PSAaQBQVVfeXFMUDhDdy1jOFhWX0d0YmpoZ0hRWXBqbmxSa3hzdGx2RHRjUF9CNHhCYkNwaUZtUXRmdmluYkF4amJ3SmdBYS05ZW9aamhFY1FDMWdjRjJBcWJyQWRzcDdkWFh2eDdBM1pQdmN3cEhHdjFDQ1hvVGlPZDJ5TUhNV3RhUnk4ZkdjLUV1M1JpVzFmbldXWVlySERuZG9EUHl2TTlyeE5BTnQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSk02RjhGbUlCM09RWnFiQUFpZzZ4V2N5YmJOcTdKMDFFNmJNaWNTcEhnMG9QVWR1MFo3a3BTLVBlamc3MkpXb2hrNlpabnN2eHl3dElqSk9OQ1lKSGU2YjRrUWN0Z2hyRUxmLUVqRVF0T2tiX2xranVON3p1V1JBM2VQajZmYmtVdzYwWlBmeHpSUC1qR3hVWXBBa3J4S2JpWlROZ25ObmxIOXE2ZGQ2OFY5NXlXb3ltalY3dlZmMA?oc=5",
+    "https://www.jpost.com/israel-news/article-916519",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2U1JuUHZSdU9Rc1BJSkdMbVVWNEJpaGdrUEVCZkZ4VWM1ZWdPOUxsTkdnbUVyRHcxOWg0ZFdxUkh5aXhaZ1RlOVpiTzl0R21rS3NkRWFB?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMklPcTMzV2tNU3p5VUdYZjRfVlZYc0RPekFQb0gxMFFVVGVmeVBDVURHOUQ5aC1OTVYyU0h2eFhmWGRSYUZtdWhHMTVTMmcwTTFkeVJMNXVkYnNMb1lyT0h2eGxtV2s4YnRqdXNTTWN2aVhLcHNJVk1tZ2k0LU5zTFY4aU0ydUVlZDhVSTBBbnJfWkJPOHhQa01JTlktM05IczB1dVN5S1VPdG9DbG56dExLR1haRHV6VURxbzlR?oc=5",
+    "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+    "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWVvYmo5MXBYOHdsc2FzMGtiX0NuNmJsbW01cG1aSlNSb0lVVzVfWWVnbk1zdjM4T0FCVXJqRXQ3QlBNOG8yNWQxMzBHYkQyRUFrOEZia3dHTHhIeWpZczc5QUJYWmY4NUxiYm44bV80bHc3YXloWWRBWlpUNE9XR29kZDdoSWwyLVVqSTczaGRvX1ZhdnNjSHlNaTRFNVF2eEZVM3Y5bHZwVmtBcC1GR1hVQ1RGV09iSmwyVlV2clR0UWJuTjZWM0J3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbU5iZ3pPbktXZUQ1YV9zSmF3VEZiRFNvanYxTW9IOXVGWjNSQ3lDdVBiMW4tQUVCbm0yOVk5d3JDX1Awb2N3SzlzalpYOEZDZDhoelRGMHpmbzI0N1ZEYU9HMjBCTDB0T1BJUFQ1MDNTZjVlSG9tYllhcjJheEhSS1hGZDJGdUhXNVHSAY8BQVVfeXFMUGJWdzlkTnVvNVBCb25WaTBDM3ZKS2pBLUpWaU02RVNrc3c4c3pOenpIelJBLVVpbzc2Wm1JaExRdlJIdlJyMUtPdUdMblAxUDBlZjJOS09hNFdHU1NSTXdxdjluSmlNQ0VXYVVLQ012elRIbnVWc1JvY1FJT25sUzR6dDVKV3oweHpfcVJrM2c?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQODg0dzA3TVNtdGhmV2FzOXZjaWxLMDZ3MkNoZk1BRTRkaDFQVW1DS0J4VFhLTjJMZmJKck9EMndBaFBvQ2ZLNWgxdjBrR0loeC1ONDBBZ2QxZmJkUW1JQlB4c3FTZmdPUXFXbWJwNGRsZ19RazhmZFBnTnVpUDdVb05LV3B3ZDlxNlhNSnlzR0RtVDA5S181WkpyM2VlR1EyUmdrZkFaU1JLQTFpcXBhQ0pKdDY0LW1OUjlHSlhyM0tGV3U1cmx6RTBDbEkza3ZRU1o0?oc=5",
+    "https://www.jpost.com/international/article-916518",
+    "https://www.straitstimes.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-stabilization-force-into-gaza",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0RFaWV4T0lfTUZhdmR0QmtFeC1FOGNvSkZXdWVyUVQ3eUdneGQyTlhmWkJXbTVnXzhZeFhKRXFKTkdHRGZkUnQxMzdOUU5pcXBvOW5fbktDaE96QUVRVDhUWmxfa1g5MWEzaUFjeEJBcVkycWlaWjZtRzlVMGJDRE5BalRFeDN1cGN2cnZGNF9yQmt6N05aaTAzaVdURUxKcEREYXM2Z2VvdnZKZEVsSTljSEtQY3RWVXFDQloweF9UQlVZczVsN3BLS0dlYUk?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHhxUFk5V0tJZWZvYm1FSlVvTFdfTWJYcE5pdVBtbkxEX1dQYXpHRGNaOU9KNmJMTm5ZNzJhcXBKUlE5VnUtVWFTUHVobXk5UzRmRFZRTWJoRzFFVFpQVVd1M3ZHY1lxMXUyTENRSVFjUzhhNjVSdzM5bFkxb1NRcDJxVDZHMktzQ3Ftc0dMZi1zUGRtWFNZeC1GUVgwRjRpVW9XZUpFY0VjVVZ2VGR5M0dB?oc=5",
+    "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkFrOFdrekduYm00V1BaSUt0N2ViWjdIaWZtV1RwSG5tWTRQZC1VSFlDTDZEZFFEb1Q5WGpZRXltbFEwZ2VGMGY3NXpyWDB0NjhmZVVVVlE3UGdFenFqRjdwTy0yX0NqUm4yU0xDVXQ4X2UzX3NjaXdlZUpsUDhXT2ZCajlVSkhCcFR1UHpBR0xBRWZ2ZzZsRkd6S2ZXXzJQZzB0ZFNQT3Q?oc=5",
+    "https://www.channelnewsasia.com/world/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-6590766",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KQW0yTWhIY2pKSGtmYklIYU9ldTcxVHF2dXdlVWpOZE1DLS1EWE90clYtOXNvejBRLTdrbC1mQUxrR1Z6UXdydktQSldtNDZKUGN4TGFMamJIQm9H?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaHRNNHJNaFRhUFU0MjR2cVJlNU1VTmtmWXZlRmpFWTJNZlF0c0hFQ3hLYzNVRENLVEp2YVA1T2dSWFFONUZKQ0YzUnJlVjVJM0tsOTlfTDVpUnJ3Yl9QbDBpUGJlWFkyRF9BZFdTN0k4ZFMwamtJTUFuOThKdnA0TWE2UXUwTmc3cTFfUWVIZk9PU3BDX0M2QzVCdDhRTWh1V29EdDNzcHJua01vb1FCNGNnYWVSRXl6X3BTQS1OejFqSS0xcmxwOWhINWVXRDdhOUd3ZnlhYWZRaHRBdk5WNWVfWnJReWJhcnRDOVNTblB0VlY0b3lyaG9IOXlwQWhTX21aVDZPTDg?oc=5",
+    "https://www.tagesschau.de/tagesschau_20_uhr/video-1692222.html",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+    "https://www.jpost.com/israel-news/defense-news/article-916514",
+    "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+    "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzFtUEtMa0pCYnA1U2gzUWE4Y1FGYUpPem5YQ0haOWFTLWp6TUdiZnJGbnpTOS1XY1R3VUxHTGNfN1g0NkJlU2twblFjaHhWMGhHT3htbFZMZE8ySUlndFVUZThqVVpVTFY2WmdoTFROQjFZWUVYeE1mcGlXQl9heC0tV1l0cGRoRGtId1JVdWlmeFgyNkRDY29oS3ZHbXRlSHp6N0kwTXc5dkdmMHhYTDVZazdPTmc2M1dwSko0Z0JUTnlIeTRBVjE5NExtTTVUY3poMHRGaTBTUHBf?oc=5",
+    "https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/",
+    "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0U3bFNNT2ZmWjdfbENnNU1OOEpCSG8tYkJyVlZYMENIYTdNeW9lRXI3VDh2VHpzWmRDSm9zRTEwYUlieEhhOUtwTURoVGlrWk5aeTZMMlpJZmNlMjMxX2gxMXdyeVk4VmRqVlFCTmlsUWdNeERudXpXanVrUktGVmJieVQxMDJVeUo4MUxKd3hnRENSaHVTRml5dWpOV1JLaWNaNm9NQjZzRFBf?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeU50UEFJOW1FejFQRkJiZUc0VHo3d1VRRmV4ekJyTklqalJWRlB4MFZMaWFfbkxtelljUmxXRE1tN01TZW9hb0trdnlubkVuWGZvb1FTSUhRbkRXNkpabENSVnQxcTFMZGxudHFzUGVQTFZ2dGRUOGZnYzYtN2dwU0JpQWM0Z3JXSzZJOThRM3NzTW9UZjZkVjhxQjlOOWc0cS0zNHZaei1IZEF2Wll0Q3lubldseGVvZ19mZXM2djU2MDdTZGMzMExMUmhsaXV4emFuX0N1N1RwdGJzNkhjNEFNWHZvWWVrQWc?oc=5",
+    "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+    "https://www.spiegel.de/ausland/israel-und-usa-warum-sich-junge-amerikanische-juden-abwenden-a-4e5924af-b483-408a-9162-9e0c759f56db#ref=rss",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDRoUmtOdHRXTjdSMlBLRlNlS3UxLVZ4OVc1aHBGLVc3b2RuVUl3RExjNUlqQkRPa2NNNG1nZXpGMlR0bXo3ZjNoVXNZaWxYZmdzRG1RRkd3ZUdnSUJ2RU93YVNYaE9TSzFndDhMdGIwdXZDMkVhSGJTeXFLR3BNSU9yZUhKa0dIWTlEWEMxZ09Ycm9QV2NRSWk0QXpQY2c?oc=5",
+    "https://www.thehindu.com/news/international/irans-supreme-leader-orders-intelligence-ministry-overhaul/article71758455.ece",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YV1R5MEJFMEYyQy01M29URHpveUNOTFg5NWZxRTRDd0pWTWZtR0E2VWV4UDBNYzFiRldwXy15MEdfLTVvaWs4VFpIRjNBRDkxQUZLd3Zidw?oc=5",
+    "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+    "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian"
   ],
   "startedAt": "2026-11-24T01:18:39.626Z",
-  "updatedAt": "2026-11-29T10:48:23.230Z",
+  "updatedAt": "2026-11-29T22:45:17.123Z",
   "importance": 5,
   "wantsStats": true,
   "articleSlug": "israeli-strikes-on-gaza",
-  "sourceCount": 43,
+  "sourceCount": 44,
   "statsHistory": [
     {
       "at": "2026-11-26T00:00:00.000Z",
@@ -3924,6 +4026,8 @@
     }
   ],
   "seenHeadlines": [
+    "IDF kills three Hamas terrorists involved in advancing terror plots in Gaza",
+    "Israel approves pilot deployment of International Stabilization Force in Gaza",
     "Netanyahu and Eisenkot meet for coalition talks",
     "Two Palestinians killed in Gaza strikes",
     "Netanyahu proposes power-sharing deal with Eisenkot",
