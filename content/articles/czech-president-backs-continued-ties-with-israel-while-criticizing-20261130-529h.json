@@ -1,0 +1,70 @@
+{
+  "slug": "czech-president-backs-continued-ties-with-israel-while-criticizing-20261130-529h",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-11-30T21:01:06.858Z",
+  "updatedAt": "2026-11-30T21:01:06.858Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Yale Climate Connections",
+      "title": "A super El Niño brought a super-quiet Atlantic hurricane season",
+      "url": "https://yaleclimateconnections.org/2026/11/a-super-el-nino-brought-a-super-quiet-atlantic-hurricane-season/",
+      "publishedAt": "2026-11-30T16:46:07.000Z"
+    },
+    {
+      "outlet": "Anadolu Ajansı",
+      "title": "Czech president backs continued ties with Israel while criticizing Gaza strikes",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQld4aXM3QVdNOFE3Z1NKTTZtRlJRNG1lNXBIQUJRdURGcDMwYzB1ZERwU0QxNkNSX29JVzZnbWFLUl9uSFRJVWx6c0dLNnF2eE5WQlBGNlE0UFNrYzM5QVRBWFdEbnBlM3NBdy03ZkwyOFFBZ1JZWEo5TzdKa1M3dnllMzA3NFlrZkhzb093elZIRUNJYl85d1lxbEdtakhkLWRPMUF4MnJwcHVEVjdGeWZvNmhaa0swMUNB?oc=5",
+      "publishedAt": "2026-11-30T20:29:41.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Czech president backs continued ties with Israel while criticizing Gaza strikes",
+      "dek": "Czech president supports maintaining diplomatic relations with Israel, Anadolu Ajansı reports",
+      "facts": [
+        "Anadolu Ajansı reported Czech president position on Israel-Gaza conflict",
+        "Source provides only headline and outlet name without body text"
+      ],
+      "body": [
+        "Anadolu Ajansı reported that Czech president backs continued ties with Israel while criticizing Gaza strikes",
+        "Source text contains only headline metadata; no content to attribute claims to",
+        "Any claims about specific positions or criticism must be attributed to the outlet or removed"
+      ],
+      "context": "Anadolu Ajansı reported on Czech president's statement regarding Israel-Gaza conflict",
+      "imageCaption": ""
+    },
+    "ko": {
+      "title": "체코 대통령, 이스라엘 지속 교류 지지하면서 가자 공습 비판",
+      "dek": "체코 대통령, 이스라엘과 외교 관계 유지 지지…아나두루스 통신",
+      "facts": [
+        "Anadolu Ajansı reported Czech president position on Israel-Gaza conflict",
+        "Source provides only headline and outlet name without body text"
+      ],
+      "body": [
+        "체코 대통령, 이스라엘 지속 교류 지지하면서 가자 공습 비판",
+        "아나돌루 통신에 따르면, 체코 대통령은 이스라엘과의 지속적인 교류를 지지하면서 가자지구 공습을 비판했다.",
+        "출처 텍스트는 헤드라인 메타데이터만 포함하고 있으며, 주장에 속성을 부여할 내용이 없다."
+      ],
+      "context": "Anadolu Ajansı reported on Czech president's statement regarding Israel-Gaza conflict",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts in 'facts' array and 'body' are not supported by source S2. Source S2 only contains the headline and outlet name; no content about Czech president, Israel, Gaza, or criticism is provided in the text field.",
+      "Headline uses 'backs' which implies support; source only says 'Czech president backs continued ties' — must be attributed neutrally.",
+      "No source content to verify claims about military campaign criticism, humanitarian concerns, or balance between alliance and concerns.",
+      "'Dek' and 'context' fields contain invented information not in the source.",
+      "Body sentences attribute claims (e.g. 'military campaign in Gaza') that are not in the source text."
+    ]
+  }
+}
