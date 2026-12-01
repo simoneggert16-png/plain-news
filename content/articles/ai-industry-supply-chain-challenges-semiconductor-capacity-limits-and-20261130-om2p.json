@@ -6,7 +6,7 @@
   "video": null,
   "importance": 3,
   "publishedAt": "2026-11-30T18:31:43.819Z",
-  "updatedAt": "2026-11-30T18:31:43.819Z",
+  "updatedAt": "2026-12-01T08:23:30.668Z",
   "sourcePolicy": "two-source",
   "sources": [
     {
@@ -167,6 +167,46 @@
         "该研究提出了机器学习方法，显著提高了人工智能相关专利识别的准确性。研究发现，目前广泛使用的资源——特别是美国专利商标局的人工智能专利数据集——在识别人工智能专利方面存在过度识别的问题。"
       ],
       "context": "全球AI建设面临双重压力：实体半导体供应受限以及专利追踪数据不精准两大挑战",
+      "imageCaption": ""
+    },
+    "fr": {
+      "title": "Défis de la chaîne d'approvisionnement de l'industrie de l'IA : limites de capacité des semi-conducteurs et erreurs dans les données de brevets révélées",
+      "dek": "La demande de serveurs d'IA dépasse la production de condensateurs MLCC tandis que les données de brevets mal étiquetent près de 19 % des dépôts liés à l'IA.",
+      "facts": [
+        "Les fabricants de condensateurs céramiques multicouches (MLCC) ont atteint leur capacité jusqu'en 2027, créant un goulot d'étranglement pour le déploiement mondial de l'IA",
+        "La demande de serveurs d'IA dépasse la capacité de fabrication des MLCC, qui régulent la tension et filtrent le bruit électrique dans l'électronique moderne",
+        "Le jeu de données de brevets d'intelligence artificielle (AIPD) de l'Office des brevets et des marques des États-Unis surestime les brevets d'IA, étiquetant incorrectement près de 19 % de tous les brevets délivrés entre 1976 et 2023",
+        "Des chercheurs de l'Université du Maryland et de l'Université de Nanjing ont développé une nouvelle méthode d'apprentissage automatique combinant l'apprentissage positif non étiqueté avec la classification coopérative des brevets pour améliorer la précision de l'identification des brevets d'IA",
+        "L'équipe a publié AIPat, un jeu de données gratuit en libre accès avec une plus grande précision pour identifier les brevets authentiquement liés à l'IA, mis à jour annuellement."
+      ],
+      "body": [
+        "Une pénurie croissante de condensateurs céramiques multicouches, surnommés le « riz de l'industrie électronique », menace de freiner l'essor mondial de l'infrastructure informatique, car la demande croissante de serveurs d'IA dépasse la capacité de fabrication jusqu'à l'année prochaine, selon les analystes.",
+        "L'approvisionnement en MLCC se resserre alors que les constructions de centres de données ne montrent aucun signe de ralentissement, indiquent les analystes du secteur, les fabricants ayant atteint leur capacité jusqu'en 2027.",
+        "Une étude récemment publiée dans Research Policy améliore substantiellement les méthodes d'identification et de suivi des brevets liés à l'IA, offrant une vision plus claire aux chercheurs, aux décideurs politiques et aux analystes industriels.",
+        "L'article, intitulé « Data and methods for identifying artificial intelligence-related patents », a été rédigé par Waverly Ding et Kunpeng Zhang de la Robert H. Smith School of Business de l'Université du Maryland, ainsi que par Chao Min, Guolong Wang et Tianjun Wu de l'Université de Nanjing.",
+        "Ce travail présente une approche par apprentissage automatique qui améliore significativement la précision de l'identification des brevets liés à l'IA, révélant que certaines ressources largement utilisées, notamment le jeu de données de brevets d'intelligence artificielle de l'Office des brevets et des marques des États-Unis, surestiment les brevets d'IA."
+      ],
+      "context": "Le déploiement mondial de l'IA est confronté à une double pression : des contraintes physiques d'approvisionnement en semi-conducteurs dues aux pénuries de condensateurs et des défis analytiques liés à l'imprécision des données de suivi des brevets.",
+      "imageCaption": ""
+    },
+    "it": {
+      "title": "Sfide nella catena di approvvigionamento dell'industria AI: limiti di capacità dei semiconduttori e difetti nei dati sui brevetti",
+      "dek": "La domanda di server AI supera la produzione di condensatori MLCC, mentre i dati sui brevetti etichettano erroneamente quasi il 19% delle domande relative all'IA.",
+      "facts": [
+        "I produttori di condensatori ceramici multistrato (MLCC) hanno raggiunto la capacità massima fino al 2027, creando un collo di bottiglia per lo sviluppo globale dell'IA",
+        "La domanda di server AI supera la capacità produttiva di MLCC, che regolano la tensione e filtrano il rumore elettrico nell'elettronica moderna",
+        "Il dataset sui brevetti di intelligenza artificiale (AIPD) dell'U.S. Patent and Trademark Office sovrastima i brevetti di IA, etichettando erroneamente quasi il 19% di tutti i brevetti rilasciati tra il 1976 e il 2023",
+        "Ricercatori dell'Università del Maryland e dell'Università di Nanjing hanno sviluppato un nuovo metodo di apprendimento automatico che combina l'apprendimento positivo non etichettato con la Classificazione Cooperativa dei Brevetti per migliorare l'accuratezza nell'identificazione dei brevetti AI",
+        "Il team ha rilasciato AIPat, un dataset gratuito e ad accesso aperto con maggiore accuratezza nell'identificare brevetti genuinamente relativi all'IA, aggiornato annualmente"
+      ],
+      "body": [
+        "Una crescente carenza di condensatori ceramici multistrato, noti come la \"riso dell'industria elettronica\", minaccia di frenare l'boom globale dell'infrastruttura di calcolo poiché la domanda crescente di server AI supera la capacità produttiva fino al prossimo anno, secondo gli analisti.",
+        "Le forniture di MLCC si stanno restringendo poiché l'espansione dei data center non mostra segni di rallentamento, secondo gli analisti del settore, con i produttori che hanno raggiunto la capacità massima fino al 2027.",
+        "Uno studio recentemente pubblicato in Research Policy migliora in modo sostanziale i metodi per identificare e tracciare i brevetti relativi all'IA, offrendo una visione più chiara per ricercatori, decisori politici e analisti del settore.",
+        "Il documento, intitolato \"Data and methods for identifying artificial intelligence-related patents\", è stato scritto da Waverly Ding e Kunpeng Zhang presso la Robert H. Smith School of Business dell'Università del Maryland, insieme a Chao Min, Guolong Wang e Tianjun Wu dell'Università di Nanchino.",
+        "Il lavoro presenta un approccio di apprendimento automatico che migliora significativamente l'accuratezza dell'identificazione dei brevetti relativi all'IA, scoprendo che alcune risorse ampiamente utilizzate, in particolare il Artificial Intelligence Patent Dataset dell'U.S. Patent and Trademark Office, identificano in eccesso i brevetti di intelligenza artificiale."
+      ],
+      "context": "Lo sviluppo globale dell'IA è sottoposto a doppi vincoli: restrizioni fisiche sull'approvvigionamento di semiconduttori dovute alla carenza di condensatori e sfide analitiche dovute a dati di tracciamento brevettuale imprecisi.",
       "imageCaption": ""
     }
   },
