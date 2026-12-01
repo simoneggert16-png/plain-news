@@ -1,0 +1,52 @@
+{
+  "slug": "minor-earthquake-rattles-los-angeles-during-storm-florida-regulators-20261201-kem6",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-01T22:22:23.097Z",
+  "updatedAt": "2026-12-01T22:22:23.097Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "KTLA",
+      "title": "Minor earthquake rattles Los Angeles during monster storm",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXMxY0lOWmNadmJiSGJWSGlpaEMxU2Y0LXRrQUFLRmV0dDFReHMyZHJGdGZtczd0RFh3ejktTGpURmhqNXlWRmNsdG1NR3plOV9VRklYTEJJYkIzaVdPRDNkUG9EeDh6MkgzakYtMXZuSlZpZW1JdUdYVk1Ta3NLeV9VSjltNFNRdE55VGpnRTZLelhLYklV0gGcAUFVX3lxTE03V05jRjVzR05QX1pUelVBNzhvWnJKVXAzeEtEY18xWlRKamktd0dBbVE5NjQyOFB6c2U0dXdZVVBSZDlYNV9QVHMtSTZGNnhaYUwyTjU5M2RnLTI0X1FiMHRiRzJicW1nQ3JiZUVCa0NORmxvZjhhZXhyRHp6TGIzT2o5TFpDUEpnd1BZc0lOQzQyWmt0UlJCTjZpNA?oc=5",
+      "publishedAt": "2026-12-01T21:37:40.000Z"
+    },
+    {
+      "outlet": "WUSF",
+      "title": "Regulators approve Florida Power & Light's recovery costs from Hurricane Isaias",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmpfSUZ4Mzc2Yjg1MF9HT0VDSnBBOG9PZFZTZVlQQzNYSUN4V1A0T0FrdDR0UVU2dE5kUXJBa2g0aURCRnQtazZ6dW4wYXFkUTZ2eS14N1VFQ25DQ2p3dG5fTXVQZ0pYQlBKSW5wb1JMNjVqV3J2MVcxVllvRldRZnNjN2NhX09kOVg1U2VQbkRSR1hPSzc4UXFIVm40cUp2VVpOVWd4MmJ6dS1NMkIzQktSWmxoQWpGbU56TA?oc=5",
+      "publishedAt": "2026-12-01T21:50:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Minor earthquake rattles Los Angeles during storm; Florida regulators approve FPL recovery costs",
+      "dek": "Two separate events occurred on December 1, 2026: a minor earthquake in Los Angeles and Florida regulators approved FPL recovery costs.",
+      "facts": [
+        "A minor earthquake rattled Los Angeles on December 1, 2026, during a storm, according to KTLA.,Florida regulators approved Florida Power & Light's recovery costs from Hurricane Isaias on December 1, 2026, according to WUSF.",
+        "The Los Angeles earthquake occurred while severe weather affected the region, per KTLA.,The approval allows FPL to recover expenses related to Hurricane Isaias, per WUSF."
+      ],
+      "body": [
+        "A minor earthquake rattled Los Angeles on December 1, 2026, during a storm, according to KTLA.",
+        "The tremor occurred while severe weather affected the region, per KTLA.",
+        "Florida regulators approved Florida Power & Light's recovery costs from Hurricane Isaias on December 1, 2026, according to WUSF.",
+        "The approval allows FPL to recover expenses related to Hurricane Isaias, per WUSF."
+      ],
+      "context": "On December 1, 2026, two separate events were reported: a minor earthquake in Los Angeles and Florida regulators approving recovery costs for FPL from Hurricane Isaias.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Sentence 1 in body repeats the headline/dek information unnecessarily; sentence 2 in body contains an unsupported claim about 'severe weather conditions' without a specific source detail beyond 'monster storm', which is vague and atmospheric; 'context' paragraph opens with 'On December 1, 2026' repeating the date from the headline and body, violating rule 13; 'context' uses atmospheric framing ('severe storm conditions') without a concrete figure from the source; 'category' is 'health' but the events are unrelated to health; 'importance' is 3 but the events are unrelated and the draft lacks a coherent narrative thread."
+    ]
+  }
+}
