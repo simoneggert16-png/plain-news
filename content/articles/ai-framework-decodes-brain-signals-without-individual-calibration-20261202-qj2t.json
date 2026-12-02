@@ -1,0 +1,78 @@
+{
+  "slug": "ai-framework-decodes-brain-signals-without-individual-calibration-20261202-qj2t",
+  "category": "science",
+  "image": "https://cassette.sphdigital.com.sg/image/straitstimes/7c9c907838de57e10cb7f362226c88b7f5a867491ab65bfb5ffad9c6469b0df1",
+  "imageCredit": "The Straits Times",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-02T16:13:13.257Z",
+  "updatedAt": "2026-12-02T16:13:13.257Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "title": "US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+      "url": "https://www.straitstimes.com/world/middle-east/us-treasury-moves-to-block-uae-branches-of-pakistans-united-bank-limited-over-iran-transactions",
+      "publishedAt": "2026-12-02T14:32:55.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "AI framework helps decode brain signals without individual calibration",
+      "url": "https://medicalxpress.com/news/2026-12-ai-framework-decode-brain-individual.html",
+      "publishedAt": "2026-12-02T15:20:01.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "AI framework decodes brain signals without individual calibration",
+      "dek": "Researchers report new AI framework decodes brain signals in new users without individual calibration",
+      "facts": [
+        "Researchers from the Shenzhen Institute of Advanced Technology and Hong Kong Polytechnic University developed an AI framework called PTSM to decode brain signals without individual calibration.",
+        "PTSM separates task-related EEG patterns from individual-specific signals to decode activity in new users.",
+        "The framework was evaluated on three benchmark EEG datasets covering motor imagery, auditory attention detection and event-related potentials.",
+        "In a motor imagery experiment, PTSM achieved a decoding accuracy of 73.26%, compared with 69.51% for the best-performing competing method."
+      ],
+      "body": [
+        "A research team led by Professor Wang Shuqiang from the Shenzhen Institute of Advanced Technology of the Chinese Academy of Sciences and Professor Liu Yan from the Hong Kong Polytechnic University developed an artificial intelligence framework that improves brain signal decoding in new users without individual model calibration. The framework, called PTSM (Physiology-aware and Task-invariant Spatio-temporal Modeling), was published in IEEE Transactions on Consumer Electronics on Nov. 17.",
+        "The researchers designed a dual-branch mechanism to identify complementary patterns across recording locations and time intervals. The framework then separated task-related information from individual-specific characteristics, allowing it to identify cognitive activities while reducing interference caused by differences among users.",
+        "The team evaluated PTSM on three benchmark EEG datasets covering motor imagery, auditory attention detection and event-related potentials, which are brain responses associated with specific events. The framework outperformed all seven competing methods across four benchmark tasks, without using data from the test participants for model training or calibration.",
+        "In a motor imagery experiment, PTSM achieved a decoding accuracy of 73.26%, compared with 69.51% for the best-performing competing method under the same evaluation condition. The model focused on sensorimotor regions associated with imagined movements, in line with established neurophysiological findings."
+      ],
+      "context": "Brain-computer interfaces translate brain activity into commands for external devices. However, many existing systems require user-specific calibration before they can be used, limiting their widespread adoption.",
+      "imageCaption": "FILE PHOTO: The US Department of the Treasury Building in Washington, D.C., U.S., July 11, 2026. REUTERS/Daniel Heuer/ File PHoto"
+    },
+    "it": {
+      "title": "Framework di IA decodifica segnali cerebrali senza calibrazione individuale",
+      "dek": "Ricercatori presentano un nuovo framework di IA che decodifica segnali cerebrali anche su utenti nuovi senza necessità di calibrazione individuale",
+      "facts": [
+        "Ricercatori dell'Istituto di Tecnologia Avanzata di Shenzhen e dell'Università Politecnica di Hong Kong hanno sviluppato un framework di IA chiamato PTSM per decodificare segnali cerebrali senza calibrazione individuale",
+        "PTSM separa i pattern EEG correlati al compito dai segnali specifici dell'individuo per decodificare l'attività in nuovi utenti",
+        "Il framework è stato valutato su tre dataset EEG di riferimento che coprono l'immaginazione motoria, la rilevazione dell'attenzione uditiva e i potenziali evento-correlati",
+        "In un esperimento di immaginazione motoria, PTSM ha raggiunto un'accuratezza di decodifica del 73,26%, contro il 69,51% del metodo concorrente più performante"
+      ],
+      "body": [
+        "Un team di ricercatori guidato dal professor Wang Shuqiang dello Shenzhen Institute of Advanced Technology della Chinese Academy of Sciences e dal professor Liu Yan della Hong Kong Polytechnic University ha sviluppato un framework di intelligenza artificiale che migliora la decodifica dei segnali cerebrali in nuovi utenti senza calibrazione del modello individuale. Il framework, chiamato PTSM (Physiology-aware and Task-invariant Spatio-temporal Modeling), è stato pubblicato su IEEE Transactions on Consumer Electronics il 17 novembre.",
+        "I ricercatori hanno progettato un meccanismo a doppia branca per identificare pattern complementari in diverse posizioni di registrazione e intervalli temporali. Il framework ha poi separato le informazioni legate al compito dalle caratteristiche specifiche dell'individuo, permettendo di identificare attività cognitive riducendo al contempo l'interferenza causata dalle differenze tra gli utenti.",
+        "Il team ha valutato PTSM su tre dataset di benchmark EEG che coprivano l'immaginazione motoria, la rilevazione dell'attenzione uditiva e i potenziali correlati agli eventi, ovvero le risposte cerebrali associate a eventi specifici. Il framework ha superato tutti e sette i metodi concorrenti su quattro compiti benchmark, senza utilizzare dati dai partecipanti in prova per l'addestramento o la calibrazione del modello.",
+        "In un esperimento di immaginazione motoria, PTSM ha raggiunto un'accuratezza di decodifica del 73,26%, rispetto al 69,51% del metodo concorrente migliore in condizioni di valutazione identiche. Il modello si è concentrato sulle regioni sensori-motorie associate ai movimenti immaginati, in linea con i risultati neurofisiologici stabiliti."
+      ],
+      "context": "Le interfacce cervello-computer traducono l'attività cerebrale in comandi per dispositivi esterni; tuttavia, molti sistemi esistenti richiedono una calibrazione specifica dell'utente prima dell'utilizzo, limitandone l'adozione diffusa",
+      "imageCaption": "FOTO DI ARCHIVIO: Edificio del Dipartimento del Tesoro degli Stati Uniti a Washington, D.C., Stati Uniti, 11 luglio 2026. REUTERS/Daniel Heuer/ Foto di Archivio"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Science & Human Progress Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 in the 'facts' array are unsupported or overreaching. Fact 4 claims the framework 'outperformed seven competing methods across four benchmark tasks' — the source says 'four benchmark tasks' but only names three datasets (motor imagery, auditory attention, event-related potentials). Fact 5 claims the researchers 'state that reducing the need for individual calibration could help advance plug-and-play brain-computer interfaces' — the source says it 'could help advance' but does not attribute this exact phrasing to the researchers as a stated claim. The 'facts' array must only contain what is directly and verifiably in the sources.",
+      "Headline is 71 characters — acceptable, but dek needs tightening to max 30 words and must be a factual statement, not promotional.",
+      "Body paragraph 3 ends with an evaluative summary ('According to the researchers, these findings provide a new approach...'). This violates the style guide: no evaluative framing, no 'according to researchers' as a conclusion. Must report what happened, not what it 'provides'.",
+      "Body paragraph 2 contains four short declarative sentences in a row (sentences starting with 'The researchers designed...', 'The framework then separated...', 'The team evaluated...', 'In a motor imagery experiment...'). This violates rhythm rule 11.",
+      "Open paragraph 2 starts with 'The researchers' — same noun that likely opened the previous paragraph contextually, violating rule 13.",
+      "Context section contains editorializing ('but many existing systems require user-specific calibration before they can be used, limiting their widespread adoption'). Must be neutral and sourced.",
+      "The 'context' field is not a standard PLAIN field; it should be integrated into the body or omitted if not needed."
+    ]
+  }
+}

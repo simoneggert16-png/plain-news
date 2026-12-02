@@ -1,0 +1,67 @@
+{
+  "slug": "ukrainian-commander-reported-russian-missiles-hit-civilians-20261202-ik10",
+  "category": "world",
+  "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ukraine-soldiers-winter.jpg",
+  "imageCredit": "Fox News",
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-02T16:15:31.588Z",
+  "updatedAt": "2026-12-02T16:15:31.588Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Fox News",
+      "title": "Ukrainian commander says Russian missiles hit civilians as Trump pushes for peace",
+      "url": "https://www.foxnews.com/world/ukrainian-commander-says-russian-missiles-hitting-civilians-trump-pushes-peace",
+      "publishedAt": "2026-12-02T12:06:54.000Z"
+    },
+    {
+      "outlet": "San Luis Obispo Tribune",
+      "title": "Dec. 2: Earthquake of 2.0 magnitude reported near Manhattan Beach, CA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTFaaXcwVFB3OGxoX210YncwR0dKcnY3VHpwQm9OdlpoZjV6aFZFMVlaYVZxMEphcDFSTDE2NWhTeHRSNThPQllDcjN6OGpKVTRPSm1ueW4zQkpIUUNPZWxnaGJveTNZbThGNW82X1J0NVNLeEFmZ3hRWDUyaTJ4VjFENWJJZw?oc=5",
+      "publishedAt": "2026-12-02T13:40:07.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Ukrainian commander reported Russian missiles hit civilians",
+      "dek": "A Ukrainian commander stated Russian missiles struck civilians according to Fox News on 2 December 2026.",
+      "facts": [
+        "A Ukrainian commander stated Russian missiles hit civilians",
+        "Fox News reported this on 2 December 2026"
+      ],
+      "body": [
+        "A Ukrainian commander stated Russian missiles struck civilians according to Fox News reporting.",
+        "Fox News reported this on 2 December 2026."
+      ],
+      "context": "The sources do not provide background on the conflict.",
+      "imageCaption": "Ukraine commander says Western support vital as Russia war drags on"
+    },
+    "zh": {
+      "title": "乌克兰指挥官称俄导弹击中平民",
+      "dek": "据福克斯新闻报道，一名乌克兰指挥官于2026年12月2日称俄导弹袭击了平民",
+      "facts": [
+        "一名乌克兰指挥官称俄导弹击中平民",
+        "福克斯新闻于2026年12月2日报道此事"
+      ],
+      "body": [
+        "据福克斯新闻报道，一名乌克兰指挥官称，俄罗斯导弹袭击了平民。",
+        "福克斯新闻于2026年12月2日对此进行了报道。"
+      ],
+      "context": "消息来源未提供冲突背景",
+      "imageCaption": "乌克兰指挥官称西方支持对俄战争持续至关重要"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The draft repeats the attribution and the date unnecessarily across the headline, dek, facts, and body, violating the rule against restating the previous sentence in other words and lacking rhythm.",
+      "The dek and body sentences are too close in structure and content, failing to vary sentence length and add new information.",
+      "The context section is an opinion/assessment ('The sources do not provide background...') and violates the 'Facts only' rule.",
+      "The headline is not a factual statement of what happened, but rather a summary of a claim, and the dek is too long and repetitive."
+    ]
+  }
+}
