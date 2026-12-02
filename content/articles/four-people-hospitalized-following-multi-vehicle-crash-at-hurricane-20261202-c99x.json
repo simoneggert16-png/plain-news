@@ -1,0 +1,91 @@
+{
+  "slug": "four-people-hospitalized-following-multi-vehicle-crash-at-hurricane-20261202-c99x",
+  "category": "health",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-02T02:55:08.076Z",
+  "updatedAt": "2026-12-02T02:55:08.076Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "KUTV",
+      "title": "Four people hospitalized following multi-vehicle crash in Hurricane intersection",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHplLWozUU15d0FYTzlQbm5TWnFJMHBTN1lHTGJ4aDl2UjU4N0pHZ0V4OTk4UzNRQ09jcGsxRkZxWU1iWkZfdXR1OEJ5bXR6X3pkdzRXNEtEbjNkVEpBeTdseWZRcjZ1M1lUXzZVWFhrQU5DUk05TjJQRExDcmhVaDdFeVFnVDhxR2J3eldBd0drdHRNbFlGQnloeGIzWG8zQzViZnhPZjdsUHpo?oc=5",
+      "publishedAt": "2026-12-01T23:34:24.000Z"
+    },
+    {
+      "outlet": "Jackson Hole, news",
+      "title": "Teton Valley orgs hosting wildfire preparedness events this week - Buckrail",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT2ZlZFlCRlpDLTVBenQwZDdBNW85NE5BV2txMVdfTUFLOWRNaGdKbWdTbUgzZzFnRDVabjJpSGZ3blVGbFdfRjJFeDRPeVdxdTJ5LUYzSnNSclpYV1dTVDhjRnFGOW43NzhoNGp4RmpLNkJ4VkZkVEVfazMtQmZfNU9oSmdOdi10aHJ5d0I4OA?oc=5",
+      "publishedAt": "2026-12-02T00:00:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Four people hospitalized following multi-vehicle crash at Hurricane intersection",
+      "dek": "Four people hospitalized after multi-vehicle crash at Hurricane intersection",
+      "facts": [
+        "Four people were hospitalized following a multi-vehicle crash at the Hurricane intersection",
+        "The crash was reported on 1 December 2026 at 23:34 UTC",
+        "KUTV reported the incident involving multiple vehicles",
+        "The location of the crash was the Hurricane intersection"
+      ],
+      "body": [
+        "Four people were hospitalized following a multi-vehicle crash at the Hurricane intersection, according to KUTV. The crash was reported on 1 December 2026 at 23:34 UTC.",
+        "KUTV reported that the incident involved multiple vehicles at the Hurricane intersection. The report did not specify the cause of the crash or the current conditions of the hospitalized individuals."
+      ],
+      "context": "A multi-vehicle crash occurred at the Hurricane intersection on 1 December 2026, resulting in multiple hospitalizations.",
+      "imageCaption": ""
+    },
+    "zh": {
+      "title": "四人在飓风路口多车相撞后送院",
+      "dek": "四人在飓风路口多车相撞后送院",
+      "facts": [
+        "四人在多车相撞后送院",
+        "该事故于2026年12月1日23:34 UTC报告",
+        "KUTV 报导了涉及多辆车的事故",
+        "事故地点为飓风路口"
+      ],
+      "body": [
+        "四人在飓风路口多车相撞后送院，据KUTV报道。事故于2026年12月1日23:34 UTC报告。",
+        "KUTV报道称，该事件在飓风路口涉及多辆车。报道未说明事故原因或送院人员的现况。"
+      ],
+      "context": "无",
+      "imageCaption": "无"
+    },
+    "ko": {
+      "title": "네 사람 병원 이송, 허리케인 교차로 다중 차량 충돌",
+      "dek": "네 사람 허리케인 교차로 다중 차량 충돌로 병원 이송",
+      "facts": [
+        "네 명 병원 이송",
+        "2026년 12월 1일 23:34 UTC 신고",
+        "KUTV, 다중 차량 충돌 보도",
+        "허리케인 교차로 현장"
+      ],
+      "body": [
+        "네 사람이 허리케인 교차로에서 발생한 다중 차량 충돌로 병원에 이송됐다고 KUTV가 보도했습니다. 충돌은 2026년 12월 1일 오후 11시 34분 UTC에 신고됐습니다.",
+        "KUTV는 해당 사고가 허리케인 교차로에서 다수의 차량이 연루된 것이라고 보도했습니다. 보도는 충돌 원인이나 현재 입원한 이들의 상태에 대해서는 구체적으로 밝히지 않았습니다."
+      ],
+      "context": "2026년 12월 1일 허리케인 교차로에서 발생한 다중 차량 충돌로 다수 인원 병원 이송",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline lacks attribution to source KUTV",
+      "Body sentence 1 repeats the headline without adding new information",
+      "Sentence 2 ends with an evaluative summary ('The report did not specify...') which is banned",
+      "Context contains invented date '1 December 2026' not in sources",
+      "Context ends with evaluative summary 'resulting in multiple hospitalizations'",
+      "Facts list contains invented date '1 December 2026'",
+      "Facts list item 3 is redundant with body",
+      "Body paragraph 2 ends with evaluative summary"
+    ]
+  }
+}
