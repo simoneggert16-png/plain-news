@@ -6,7 +6,7 @@
   "video": null,
   "importance": 5,
   "publishedAt": "2026-12-02T16:13:13.257Z",
-  "updatedAt": "2026-12-02T16:13:13.257Z",
+  "updatedAt": "2026-12-03T19:37:16.989Z",
   "sourcePolicy": "two-source",
   "sources": [
     {
@@ -58,6 +58,78 @@
       ],
       "context": "Le interfacce cervello-computer traducono l'attività cerebrale in comandi per dispositivi esterni; tuttavia, molti sistemi esistenti richiedono una calibrazione specifica dell'utente prima dell'utilizzo, limitandone l'adozione diffusa",
       "imageCaption": "FOTO DI ARCHIVIO: Edificio del Dipartimento del Tesoro degli Stati Uniti a Washington, D.C., Stati Uniti, 11 luglio 2026. REUTERS/Daniel Heuer/ Foto di Archivio"
+    },
+    "de": {
+      "title": "KI-Rahmenwerk decodiert Hirnsignale ohne individuelle Kalibrierung",
+      "dek": "Forscher berichten von einem neuen KI-Rahmenwerk, das Hirnsignale bei neuen Nutzern ohne individuelle Kalibrierung decodiert",
+      "facts": [
+        "Forscher des Shenzhen Institute of Advanced Technology und der Hong Kong Polytechnic University entwickelten ein KI-Rahmenwerk namens PTSM, um Hirnsignale ohne individuelle Kalibrierung zu decodieren.",
+        "PTSM trennt aufgabenbezogene EEG-Muster von nutzerspezifischen Signalen, um Aktivität bei neuen Nutzern zu decodieren.",
+        "Das Rahmenwerk wurde an drei Benchmark-EEG-Datensätzen evaluiert, die Motorik-Imagery, auditorische Aufmerksamkeitserkennung und ereignisbezogene Potentiale umfassen.",
+        "In einem Motorik-Imigery-Experiment erreichte PTSM eine Dekodierungsgenauigkeit von 73,26 %, verglichen mit 69,51 % für die beste konkurrierende Methode."
+      ],
+      "body": [
+        "Ein Forschungsteam um Professor Wang Shuqiang vom Shenzhen Institute of Advanced Technology der Chinesischen Akademie der Wissenschaften und Professor Liu Yan von der Hong Kong Polytechnic University hat ein künstliches Intelligenz-Framework entwickelt, das die Dekodierung von Hirnsignalen bei neuen Nutzern verbessert, ohne dass eine individuelle Kalibrierung des Modells erforderlich ist. Das Framework, PTSM (Physiology-aware und Task-invariant Spatio-temporal Modeling), wurde am 17. November in den IEEE Transactions on Consumer Electronics veröffentlicht.",
+        "Die Forschenden haben ein duales Zweig-Mechanismus entwickelt, um komplementäre Muster über Aufzeichnungsorte und Zeitintervalle zu identifizieren. Das Framework trennt anschließend informationsrelevante Inhalte von nutzer-spezifischen Eigenschaften. So kann es kognitive Aktivitäten identifizieren, während Störungen, die durch Unterschiede zwischen den Nutzern verursacht werden, reduziert werden.",
+        "Das Team hat PTSM an drei Benchmark-EEG-Datensätzen evaluiert, die Motorik-Imagery, auditorische Aufmerksamkeitserkennung und ereignisbezogene Potentiale umfassen – Hirnreaktionen, die spezifischen Ereignissen zugeordnet sind. Das Framework übertraf bei vier Benchmark-Aufgaben alle sieben konkurrierenden Methoden, ohne Daten von Testteilnehmern für das Training oder die Kalibrierung des Modells zu nutzen.",
+        "Bei einem Motorik-Imagery-Experiment erreichte PTSM eine Dekodierungsgenauigkeit von 73,26 %, verglichen mit 69,51 % des bestplatzierten konkurrierenden Verfahrens unter gleichen Bewertungsbedingungen. Das Modell fokussierte auf sensorimotorische Regionen, die mit imaginierten Bewegungen assoziiert sind, und entspricht damit etablierten neurophysiologischen Erkenntnissen."
+      ],
+      "context": "Gehirn-Schnittstellen übersetzen Hirnaktivität in Befehle für externe Geräte. Viele bestehende Systeme erfordern jedoch vor der Nutzung eine nutzerspezifische Kalibrierung, was ihre weite Verbreitung einschränkt.",
+      "imageCaption": "DATEI-AUFNAHME: Das US-Finanzministeriumsgebäude in Washington, D.C., USA, 11. Juli 2026. REUTERS/Daniel Heuer/ Datei-Foto"
+    },
+    "es": {
+      "title": "Un marco de IA descodifica señales cerebrales sin calibración individual",
+      "dek": "investigadores informan de un nuevo marco de IA que descodifica señales cerebrales en usuarios nuevos sin calibración individual",
+      "facts": [
+        "investigadores del Shenzhen Institute of Advanced Technology y la Hong Kong Polytechnic University desarrollaron un marco de IA llamado PTSM para descodificar señales cerebrales sin calibración individual.",
+        "PTSM separa los patrones de EEG relacionados con la tarea de las señales específicas de cada individuo para descodificar la actividad en usuarios nuevos.",
+        "el marco se evaluó en tres conjuntos de datos de referencia de EEG que cubren imaginación motora, detección de atención auditiva y potenciales relacionados con eventos.",
+        "en un experimento de imaginación motora, PTSM alcanzó una precisión de decodificación del 73,26%, frente al 69,51% del método competidor mejor valorado."
+      ],
+      "body": [
+        "Un equipo de investigación liderado por el profesor Wang Shuqiang del Shenzhen Institute of Advanced Technology de la Academia China de Ciencias y el profesor Liu Yan de la Universidad Politécnica de Hong Kong desarrolló un marco de inteligencia artificial que mejora la decodificación de señales cerebrales en usuarios nuevos sin calibración individual del modelo. El marco, llamado PTSM (Physiology-aware y Task-invariant Spatio-temporal Modeling), fue publicado en IEEE Transactions on Consumer Electronics el 17 de noviembre.",
+        "Los investigadores diseñaron un mecanismo de doble rama para identificar patrones complementarios en diferentes ubicaciones de grabación e intervalos de tiempo. El marco separó luego la información relacionada con la tarea de las características específicas del individuo, lo que le permitió identificar actividades cognitivas mientras reducía la interferencia causada por las diferencias entre usuarios.",
+        "El equipo evaluó PTSM en tres conjuntos de datos de referencia de EEG que cubrían imaginación motora, detección de atención auditiva y potenciales relacionados con eventos, que son respuestas cerebrales asociadas a eventos específicos. El marco superó a todos los siete métodos competidores en cuatro tareas de referencia, sin utilizar datos de los participantes de prueba para el entrenamiento o calibración del modelo.",
+        "En un experimento de imaginación motora, PTSM alcanzó una precisión de decodificación del 73,26%, frente al 69,51% del método competidor mejor clasificado bajo las mismas condiciones de evaluación. El modelo se centró en regiones sensorimotoras asociadas a movimientos imaginados, coincidiendo con hallazgos neurofisiológicos establecidos."
+      ],
+      "context": "las interfaces cerebro‑ordenador traducen la actividad cerebral en comandos para dispositivos externos. Sin embargo, muchos sistemas existentes requieren calibración específica del usuario antes de poder usarse, lo que limita su adopción generalizada.",
+      "imageCaption": "FOTO DE ARCHIVO: El edificio del Departamento del Tesoro de EE. UU. en Washington, D.C., EE. UU., 11 de julio de 2026. REUTERS/Daniel Heuer/ Foto de archivo"
+    },
+    "pt": {
+      "title": "Framework de IA decodifica sinais cerebrais sem calibração individual",
+      "dek": "Pesquisadores relatam novo framework de IA que decodifica sinais cerebrais em novos utilizadores sem calibração individual",
+      "facts": [
+        "Pesquisadores do Shenzhen Institute of Advanced Technology e da Hong Kong Polytechnic University desenvolveram um framework de IA chamado PTSM para decodificar sinais cerebrais sem calibração individual.",
+        "PTSM separa padrões de EEG relacionados a tarefas dos sinais específicos de cada indivíduo para decodificar atividade em novos utilizadores.",
+        "O framework foi avaliado em três conjuntos de dados de referência EEG que cobrem imaginação motora, detecção de atenção auditiva e potenciais relacionados a eventos.",
+        "Em um experimento de imaginação motora, o PTSM alcançou uma precisão de decodificação de 73,26%, comparado com 69,51% do método concorrente de melhor desempenho."
+      ],
+      "body": [
+        "Uma equipa de investigadores liderada pelo professor Wang Shuqiang, do Shenzhen Institute of Advanced Technology da Academia Chinesa de Ciências, e pela professora Liu Yan, da Universidade Politécnica de Hong Kong, desenvolveu um framework de inteligência artificial que melhora a decodificação de sinais cerebrais em utilizadores novos sem calibração individual do modelo. O framework, chamado PTSM (Physiology-aware and Task-invariant Spatio-temporal Modeling), foi publicado nas IEEE Transactions on Consumer Electronics a 17 de novembro.",
+        "Os investigadores desenharam um mecanismo de dupla ramificação para identificar padrões complementares em locais de gravação e intervalos de tempo. O framework separou então a informação relacionada com a tarefa das características específicas de cada utilizador, permitindo-lhe identificar atividades cognitivas enquanto reduz a interferência causada pelas diferenças entre utilizadores.",
+        "A equipa avaliou o PTSM em três conjuntos de dados de referência EEG que cobrem imaginação motora, deteção de atenção auditiva e potenciais relacionados a eventos, que são respostas cerebrais associadas a eventos específicos. O framework superou todos os sete métodos concorrentes em quatro tarefas de referência, sem utilizar dados dos participantes de teste para treino ou calibração do modelo.",
+        "Em um experimento de imaginação motora, o PTSM alcançou uma precisão de decodificação de 73,26%, comparado com 69,51% do melhor método concorrente em condições de avaliação idênticas. O modelo focou-se em regiões sensorimotoras associadas a movimentos imaginados, em linha com os achados neurofisiológicos estabelecidos."
+      ],
+      "context": "Interfaces cérebro-computador traduzem a atividade cerebral em comandos para dispositivos externos. No entanto, muitos sistemas existentes exigem calibração específica do utilizador antes de poderem ser utilizados, limitando a sua adoção generalizada.",
+      "imageCaption": "FOTO DE ARQUIVO: O Edifício do Departamento do Tesouro dos EUA em Washington, D.C., EUA, 11 de julho de 2026. REUTERS/Daniel Heuer/ Foto de arquivo"
+    },
+    "zh": {
+      "title": "AI框架无需个体校准即可解码脑信号",
+      "dek": "研究人员报告新型AI框架可在新用户中无需个体校准解码脑信号",
+      "facts": [
+        "深圳先进技术研究院和香港理工大学的研究人员开发了名为PTSM的AI框架，可无需个体校准解码脑信号",
+        "PTSM将与任务相关的脑电图（EEG）模式与个体特异性信号分离，从而解码新用户的活动",
+        "该框架在涵盖运动想象、听觉注意力检测和事件相关电位的三个基准EEG数据集上进行了评估",
+        "在运动想象实验中，PTSM的解码准确率为73.26%，优于表现最佳的竞争方法69.51%"
+      ],
+      "body": [
+        "中国科学院深圳先进技术研究院王双强教授和香港理工大学刘燕教授领衔的研究团队开发了一种人工智能框架，该框架无需个体校准即可提升新用户的脑信号解码能力。该框架名为 PTSM（生理感知与时空不变建模），于 11 月 17 日在《IEEE 消费电子学会议录》上发表。",
+        "研究人员设计了双分支机制，以在录制位置和时间间隔之间识别互补模式。该框架随后将任务相关信息与个体特征分离，从而在降低用户间差异引起的干扰的同时，识别认知活动。",
+        "该团队在三个涵盖运动想象、听觉注意检测和事件相关电位（与特定事件相关的脑反应）的基准 EEG 数据集上评估了 PTSM。该框架在四个基准任务中击败了所有七种竞争方法，且无需使用测试参与者的数据进行模型训练或校准。",
+        "在运动想象实验中，PTSM 实现了 73.26% 的解码准确率，而在相同评估条件下，最佳竞争方法的准确率为 69.51%。该模型聚焦于与想象运动相关的传感器运动区，这与既定的神经生理学发现相符。"
+      ],
+      "context": "脑机接口将脑活动转化为外部设备的指令，但现有许多系统在使用前需要用户特定校准，限制了其广泛应用。",
+      "imageCaption": "文件照片：美国华盛顿特区美国财政部大楼，2026年7月11日。路透社/Daniel Heuer/文件照片"
     }
   },
   "meta": {
