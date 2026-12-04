@@ -6,11 +6,126 @@
   "video": null,
   "importance": 4,
   "publishedAt": "2026-12-04T10:29:25.752Z",
-  "updatedAt": "2026-12-04T14:48:44.204Z",
+  "updatedAt": "2026-12-04T21:53:18.958Z",
   "sourcePolicy": "two-source",
   "live": true,
   "liveSlug": "upcoming-federal-reserve-rate-decision",
-  "stats": null,
+  "stats": {
+    "label": "Economic Indicators",
+    "note": "Recent economic data points including US Treasury yields and job market changes.",
+    "unit": "",
+    "max": null,
+    "asOf": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-04T21:53:15.942Z",
+    "source": {
+      "outlet": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-04T21:11:46.000Z",
+      "trusted": true
+    },
+    "sourceCount": 1,
+    "rows": [
+      {
+        "key": "10-year-treasury-yield-change",
+        "label": "10-year Treasury yield change",
+        "value": -1,
+        "change": null,
+        "locales": {
+          "es": {
+            "label": "Variación del rendimiento del Tesoro a 10 años"
+          },
+          "de": {
+            "label": "Veränderung der Rendite 10-jähriger Staatsanleihen"
+          },
+          "it": {
+            "label": "Variazione del rendimento dei titoli del Tesoro a 10 anni"
+          },
+          "fr": {
+            "label": "Variation du rendement des obligations du Trésor à 10 ans"
+          },
+          "pt": {
+            "label": "Variação da taxa de rendibilidade do Tesouro a 10 anos"
+          },
+          "zh": {
+            "label": "10年期美国国债收益率变动"
+          },
+          "ko": {
+            "label": "10년 만기 국채 수익률 변화"
+          },
+          "ja": {
+            "label": "10年物米国債利回りの変動"
+          }
+        }
+      },
+      {
+        "key": "november-job-losses",
+        "label": "November job losses",
+        "value": 6000,
+        "change": null,
+        "locales": {
+          "es": {
+            "label": "Pérdidas de empleo en noviembre"
+          },
+          "de": {
+            "label": "Stellenverluste im November"
+          },
+          "it": {
+            "label": "Perdite di posti di lavoro a novembre"
+          },
+          "fr": {
+            "label": "Pertes d'emplois en novembre"
+          },
+          "pt": {
+            "label": "Perdas de emprego em novembro"
+          },
+          "zh": {
+            "label": "11月份就业岗位流失"
+          },
+          "ko": {
+            "label": "11월 일자리 감소"
+          },
+          "ja": {
+            "label": "11月の雇用喪失数"
+          }
+        }
+      }
+    ],
+    "locales": {
+      "de": {
+        "label": "Wirtschaftsindikatoren",
+        "note": "Aktuelle Wirtschaftsdaten, darunter US-Staatsanleiherenditen und Veränderungen auf dem Arbeitsmarkt."
+      },
+      "fr": {
+        "label": "Indicateurs économiques",
+        "note": "Données économiques récentes, notamment les rendements du Trésor américain et l'évolution du marché de l'emploi."
+      },
+      "es": {
+        "label": "Indicadores económicos",
+        "note": "Datos económicos recientes, incluidos los rendimientos del Tesoro de EE. UU. y los cambios en el mercado laboral."
+      },
+      "it": {
+        "label": "Indicatori economici",
+        "note": "Dati economici recenti, inclusi i rendimenti dei titoli del Tesoro USA e le variazioni del mercato del lavoro."
+      },
+      "pt": {
+        "label": "Indicadores económicos",
+        "note": "Dados económicos recentes, incluindo as taxas de rendibilidade do Tesouro dos EUA e as alterações no mercado de trabalho."
+      },
+      "zh": {
+        "label": "经济指标",
+        "note": "近期经济数据，包括美国国债收益率及就业市场变化。"
+      },
+      "ja": {
+        "label": "経済指標",
+        "note": "米国債利回りや雇用市場の変化を含む、最近の経済データ。"
+      },
+      "ko": {
+        "label": "경제 지표",
+        "note": "미국 국채 수익률 및 고용 시장 변화를 포함한 최근 경제 데이터."
+      }
+    }
+  },
   "sources": [
     {
       "outlet": "Nasdaq",
