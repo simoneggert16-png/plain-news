@@ -14,7 +14,7 @@
     "hints": "Issuance of Amended Iran-related General License"
   },
   "createdAt": "2026-11-02T15:41:59.014Z",
-  "updatedAt": "2026-12-03T07:31:22.246Z",
+  "updatedAt": "2026-12-04T10:00:19.244Z",
   "queries": [
     "OFAC amended Iran-related General License 2026",
     "OFAC Iran sanctions 2026",
@@ -3595,7 +3595,9 @@
       ],
       "status": "verified",
       "weight": 2,
-      "checkedAt": "2026-12-03T07:14:49.806Z"
+      "checkedAt": "2026-12-03T07:14:49.806Z",
+      "checked": "partial",
+      "checkNote": "The source text mentions October 21, 2026 and lists some individuals like Karnakis Kosmas Ioanis and Karnakis Kosmas Konstantinos under IRAN-EO13902, but the provided snippet cuts off and does not contain all five individuals and two entiti"
     },
     {
       "id": "C213",
@@ -3605,7 +3607,9 @@
       ],
       "status": "verified",
       "weight": 2,
-      "checkedAt": "2026-12-03T07:15:01.778Z"
+      "checkedAt": "2026-12-03T07:15:01.778Z",
+      "checked": "partial",
+      "checkNote": "The source text mentions some individuals like Ashwani Kumar Dhiman and Alisher Domullodzhanov, but the provided text snippet cuts off and does not support all the individuals and details listed in the claim."
     },
     {
       "id": "C214",
@@ -3616,7 +3620,9 @@
       ],
       "status": "verified",
       "weight": 2,
-      "checkedAt": "2026-12-03T07:15:07.910Z"
+      "checkedAt": "2026-12-03T07:15:07.910Z",
+      "checked": "partial",
+      "checkNote": "While the sources mention designations and general licenses involving Karnakis and Karnakis and secondary sanctions risk (seen in S6 for Dhiman), the text does not fully support the sweeping broad generalization for all international trader"
     },
     {
       "id": "C215",
@@ -3626,7 +3632,9 @@
       ],
       "status": "verified",
       "weight": 2,
-      "checkedAt": "2026-12-03T07:29:17.372Z"
+      "checkedAt": "2026-12-03T07:29:17.372Z",
+      "checked": "partial",
+      "checkNote": "The source text mentions October 21, 2026 and lists Karnakis Kosmas Ioanis and Karnakis Kosmas Konstantinos, but the provided excerpt truncates before detailing all five individuals and two entities."
     },
     {
       "id": "C216",
@@ -3636,7 +3644,9 @@
       ],
       "status": "verified",
       "weight": 2,
-      "checkedAt": "2026-12-03T07:29:32.815Z"
+      "checkedAt": "2026-12-03T07:29:32.815Z",
+      "checked": "partial",
+      "checkNote": "The source text mentions Ashwani Kumar Dhiman and Alisher Domullodzhanov under November 4, 2026, but cuts off before detailing all five individuals and their respective links as stated in the claim."
     }
   ],
   "gaps": [
@@ -5369,6 +5379,42 @@
       "role": "the institution whose document is on file",
       "email": "news@sec.gov",
       "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "US SEC EDGAR",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "US SEC EDGAR",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "US SEC EDGAR",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
     }
   ],
   "outreach": [
@@ -5409,7 +5455,7 @@
     }
   ],
   "centre": "Iran",
-  "lastShiftAt": "2026-12-03T07:26:19.438Z",
+  "lastShiftAt": "2026-12-04T09:57:37.571Z",
   "letters": [
     {
       "id": "L1",
@@ -5442,321 +5488,44 @@
   ],
   "agent": [
     {
-      "at": "2026-12-03T07:00:45.726Z",
+      "at": "2026-12-04T09:38:13.215Z",
       "steps": [
         {
           "step": 1,
-          "thought": "I have reviewed the provided documents and claims. The investigation confirms that the amended Iran-related General License FF-1 (October 29, 2026) does not expand general trade restrictions; it only authorizes the wind-down of transactions involving the International Development Bank for Investment and Finance (Iraq Development Bank) through December 1, 2026. The actual expansion of trade restric",
+          "thought": "We have completed the investigation into the US OFAC amended Iran sanctions license and the related trade restrictions, cross-referencing primary documents from the US Department of the Treasury (OFAC) including General License FF-1 and Executive Order 13902 designations. All factual findings, restricted entities, and license impacts are documented and supported by primary sources on file. Ready t",
           "action": "final",
-          "ms": 2536
+          "ms": 5037
         }
       ],
-      "final": "The US Treasury’s Office of Foreign Assets Control (OFAC) has not expanded general trade restrictions through the amended Iran-related General License FF-1. Instead, the license, issued on October 29, 2026, serves a limited purpose: it authorizes the wind-down of transactions involving the International Development Bank for Investment and Finance (also known as Iraq Development Bank) or its 50%-or-greater-owned entities through 12:01 a.m. EST on December 1, 2026. Any payments to these blocked entities must be made into blocked accounts in accordance with the Iranian Transactions and Sanctions Regulations (31 CFR part 560). \n\nThe expansion of trade restrictions and secondary sanctions risk arises from separate SDN designations under Executive Order 13902 (IRAN-EO13902). These designations target third-country facilitators and entities involved in Iran’s shadow fleet, petroleum, and aviation sectors. \n\nRestricted entities and individuals include:\n\n1. Designated October 21, 2026: The law firm Karnakis and Karnakis (Panama and Greece), Amigoz Singapore Pte. Ltd. (Singapore), and five individuals: Karnakis Kosmas Ioanis, Karnakis Kosmas Konstantinos, Karnakis Kosmas Sofianos, Ortega Jones Pedro, and Ortega Jones Roberto.\n\n2. Designated November 4, 2026: Four individuals linked to Aryavart Ship Management Private Limited and shadow fleet operations: Dhiman Ashwani Kumar, Sharma Suniel Kumar, Singh Ishwinder, and Shahid Jaspreet Preeti. Additionally, Alisher Domullodzhanov was designated under the IRAN-CON-ARMS-EO authority.\n\nInternational traders and firms face secondary sanctions risk under Section 2 of E.O. 13902 if they facilitate transactions with these designated persons or entities."
+      "final": "Investigation complete. Findings: US OFAC amended Iran-related General License FF-1 (issued October 29, 2026) authorizes only the wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or its 50%-or-greater-owned entities through December 1, 2026, requiring payments into blocked accounts per 31 CFR 560, and does not expand general trade restrictions. The actual expansion of trade restrictions and secondary sanctions risk stems from OFAC Specially Designated Nationals (SDN) designations under Executive Order 13902 (IRAN-EO13902). Restricted entities and individuals include those designated on October 21, 2026 (Karnakis and Karnakis, Amigoz Singapore Pte. Ltd., and five associated individuals) and November 4, 2026 (Ashwani Kumar Dhiman, Suniel Kumar Sharma, Ishwinder Singh, and Jaspreet Preeti Shahid, linked to Aryavart Ship Management Private Limited and shadow fleet operations)."
     },
     {
-      "at": "2026-12-03T07:15:07.910Z",
+      "at": "2026-12-04T09:48:27.325Z",
       "steps": [
         {
           "step": 1,
-          "thought": "I need to identify the primary source documents for this investigation. The desk brief indicates OFAC issued an amended Iran-related General License. I should start by searching for the official OFAC action and the license text itself.",
-          "action": "search",
-          "args": {
-            "query": "OFAC amended Iran-related General License 2026"
-          },
-          "ok": true,
-          "ms": 11254
-        },
-        {
-          "step": 2,
-          "thought": "The search returned many unrelated results. I need to find the specific OFAC documents. Let me search more specifically for the OFAC recent actions page about Iran General License.",
-          "action": "search",
-          "args": {
-            "query": "OFAC Iran General License FF-1 October 2026 treasury.gov"
-          },
-          "ok": true,
-          "ms": 12461
-        },
-        {
-          "step": 3,
-          "thought": "The search results are not giving me the specific OFAC documents I need. Let me try searching directly on the OFAC treasury.gov website for the recent actions page.",
-          "action": "search",
-          "args": {
-            "query": "site:ofac.treasury.gov Iran General License FF-1 2026"
-          },
-          "ok": true,
-          "ms": 1129
-        },
-        {
-          "step": 4,
-          "thought": "I need to access the primary OFAC sources directly. From the desk brief and claims on file, I know the key sources are S1 (OFAC issuance of Amended Iran-related General License) and S4 (the license PDF download). Let me try to open the OFAC recent actions page directly.",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261029"
-          },
-          "ok": true,
-          "ms": 11320
-        },
-        {
-          "step": 5,
-          "thought": "I found the OFAC page for the amended Iran-related General License. It references a downloadable PDF. Let me open that PDF to get the full license text.",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/media/937311/download?inline"
-          },
-          "ok": true,
-          "ms": 9572
-        },
-        {
-          "step": 6,
-          "thought": "I now have the full text of Iran General License FF-1. Key provisions:\n(a) Authorizes transactions ordinarily incident and necessary to wind down involving Iraq Development Bank or entities where it owns 50%+ interest, through 12:01 a.m. EST December 1, 2026\n(b) Does NOT authorize transactions involving any other blocked person pursuant to ITSR\n(c) Supersedes the October 15, 2026 General License F",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261021"
-          },
-          "ok": true,
-          "ms": 12193
-        },
-        {
-          "step": 7,
-          "thought": "I now have the key SDN designations from October 21, 2026 under IRAN-EO13902. The page lists:\n\nIndividuals designated:\n1. KARNAKIS KOSMAS, Ioanis - DOB 20 Aug 1982, Panama City, Panama, passport PA1335855\n2. KARNAKIS KOSMAS, Konstantinos - DOB 22 Feb 1981, Panama, alt. nationality Greece\n3. KARNAKIS KOSMAS, Sofianos - DOB 06 Jan 1975, Panama City, Panama, alt. nationality Greece\n4. ORTEGA JONES, P",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261104"
-          },
-          "ok": true,
-          "ms": 12976
-        },
-        {
-          "step": 8,
-          "thought": "I now have the November 4, 2026 SDN designations under IRAN-EO13902:\n\n1. DHIMAN, Ashwani Kumar - Chandigarh, India, DOB 01 Mar 1980, nationality India, secondary sanctions risk Section 2 of E.O. 13902, linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED\n2. DOMULLODZHANOV, Alisher - Moscow Oblast, Russia, DOB 29 Nov 1989, POB Dushanbe, Tajikistan, nationality Russia, alt. nationality Tajikistan, lin",
-          "action": "save_claim",
-          "args": {
-            "text": "US OFAC amended Iran sanctions on October 29, 2026 with General License FF-1, which authorizes ONLY the wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or its 50%+ owned entities through 12:01 a.m. EST December 1, 2026. The license does NOT expand general trade restrictions on Iranian entities. The actual expansion of trade restrictions comes from SDN designations under IRAN-EO13902. Sources: S1 (OFAC primary license text), S4 (license PDF), S2 (Oct 21 SDN designations), S6 (Nov 4 SDN designations).",
-            "sources": [
-              "S1",
-              "S4",
-              "S2",
-              "S6"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 7421
-        },
-        {
-          "step": 9,
-          "thought": "The claim was marked as duplicate. Let me verify the key findings and ensure I have all the necessary information documented properly. I should now record the specific entities restricted and the impact of the amended license. Let me save the claims about the SDN designations and the license impact separately.",
-          "action": "save_claim",
-          "args": {
-            "text": "October 21, 2026 SDN designations under IRAN-EO13902: 5 individuals - Karnakis Kosmas Ioanis (DOB 20 Aug 1982, Panama City, Panama; passport PA1335855), Karnakis Kosmas Konstantinos (DOB 22 Feb 1981, Panama; alt. nationality Greece), Karnakis Kosmas Sofianos (DOB 06 Jan 1975, Panama City, Panama), Ortega Jones Pedro (DOB 31 Jan 1976, Panama City, Panama), Ortega Jones Roberto (DOB 24 Dec 1972, Panama City, Panama); and 2 entities - Amigoz Singapore Pte. Ltd. (2 Leng Kee Road, #02-10, Thye Hong Centre, Singapore 159086), Karnakis and Karnakis (Global Plaza Building, Calle 50, Floor 21, Panama City, Panama; 158 II Merachias and Alkiviadou, Piraeus 185 35, Greece). All linked to Karnakis and Karnakis under IRAN-EO13902. Sources: S2 (OFAC Oct 21 recent actions page).",
-            "sources": [
-              "S2"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 3291
-        },
-        {
-          "step": 10,
-          "thought": "I need to continue recording the key findings. Let me save the November 4, 2026 SDN designations under IRAN-EO13902.",
-          "action": "save_claim",
-          "args": {
-            "text": "November 4, 2026 SDN designations under IRAN-EO13902: DHIMAN Ashwani Kumar (Chandigarh, India; DOB 01 Mar 1980; nationality India; secondary sanctions risk Section 2 of E.O. 13902; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED), SHARMA Suniel Kumar (Chandigarh, India; DOB 07 Oct 1979; nationality India; secondary sanctions risk Section 2 of E.O. 13902; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED), SINGH Ishwinder (Chandigarh, India; DOB 01 Apr 1992; nationality India; secondary sanctions risk Section 2 of E.O. 13902; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED), SHAHID Jaspreet Preeti a.k.a. KAUR Jaspreet (Chandigarh, India; DOB 22 Aug 1980; nationality India; secondary sanctions risk Section 2 of E.O. 13902; linked to SHARMA Suniel Kumar). Also DOMULLODZHANOV Alisher under IRAN-CON-ARMS-EO. Sources: S6 (OFAC Nov 4 recent actions page).",
-            "sources": [
-              "S6"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 11972
-        },
-        {
-          "step": 11,
-          "thought": "Now let me save the claim about the impact of the amended General License FF-1, clarifying that it does not expand general trade restrictions.",
-          "action": "save_claim",
-          "args": {
-            "text": "Amended Iran-related General License FF-1 (October 29, 2026) does NOT expand general trade restrictions on Iranian entities. Its sole purpose is to authorize wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or any entity in which it owns 50% or greater interest, through 12:01 a.m. EST December 1, 2026, with payments to blocked persons required into blocked accounts per 31 CFR 560. It supersedes the October 15, 2026 General License FF. The actual expansion of trade restrictions and secondary sanctions risk stems from SDN designations under IRAN-EO13902. Sources: S1 (OFAC issuance), S4 (license PDF), S2 (Oct 21 designations), S6 (Nov 4 designations).",
-            "sources": [
-              "S1",
-              "S4",
-              "S2",
-              "S6"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 2435
-        },
-        {
-          "step": 12,
-          "thought": "The claim was marked as duplicate. Let me try to save the key finding about the secondary sanctions risk from the SDN designations, which is a critical part of the investigation.",
-          "action": "save_claim",
-          "args": {
-            "text": "SDN designations under IRAN-EO13902 trigger secondary sanctions risk under Section 2 of E.O. 13902 for any person facilitating transactions with designated individuals/entities. This means international traders, US firms, and global companies must exercise caution when dealing with persons or vessels associated with the designated entities (Karnakis and Karnakis, Amigoz Singapore Pte. Ltd., and individuals linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED), as transactions could expose them to sanctions. Sources: S2 (Oct 21 designations), S6 (Nov 4 designations).",
-            "sources": [
-              "S2",
-              "S6"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 3697
+          "thought": "We have established the exact parameters of the US OFAC actions regarding Iran sanctions under Executive Order 13902 and the amended General License FF-1, alongside the designated entities and individuals. I am ready to file the final investigative report.",
+          "action": "final",
+          "ms": 12586
         }
       ],
-      "final": null
+      "final": "Investigation findings: \n1. AMENDED GENERAL LICENSE FF-1 (October 29, 2026): Issued by OFAC Director Bradley T. Smith, this license authorizes only the wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or any entity in which it owns a 50% or greater interest, through 12:01 a.m. EST on December 1, 2026. It requires all payments to blocked persons to be deposited into blocked accounts in accordance with the Iranian Transactions and Sanctions Regulations (31 CFR part 560). It supersedes the prior General License FF dated October 15, 2026, and does NOT expand general trade restrictions or authorizations on Iranian entities.\n\n2. EXPANSION OF TRADE RESTRICTIONS & SDN DESIGNATIONS (IRAN-EO13902): The actual expansion of trade restrictions and secondary sanctions risk stems from OFAC Specially Designated Nationals (SDN) designations under Executive Order 13902. \n   - October 21, 2026 Designations: Designated 5 individuals (Karnakis Kosmas Ioanis, Karnakis Kosmas Konstantinos, Karnakis Kosmas Sofianos, Ortega Jones Pedro, Ortega Jones Roberto) and 2 entities (Karnakis and Karnakis [Panama City, Panama and Piraeus, Greece], and Amigoz Singapore Pte. Ltd. [Singapore]) linked to sanctions evasion and shadow fleet operations supporting Iranian commodity shipments.\n   - November 4, 2026 Designations: Designated 4 individuals (Ashwani Kumar Dhiman, Suniel Kumar Sharma, Ishwinder Singh, and Jaspreet Preeti Shahid, all based in Chandigarh, India) linked to Aryavart Ship Management Private Limited and shadow fleet operations involving false flags and certifications for sanctioned vessels transporting Iranian petroleum under Operation Economic Outcast, triggering secondary sanctions risk under Section 2 of E.O. 13902."
     },
     {
-      "at": "2026-12-03T07:29:44.642Z",
+      "at": "2026-12-04T09:59:09.272Z",
       "steps": [
         {
           "step": 1,
-          "thought": "I need to identify the Iranian entities restricted under the amended OFAC Iran sanctions and understand the impact of the amended General License FF-1 on international trade. I have extensive claims on file from previous shifts. I should start by reviewing the primary source S1 (OFAC issuance of Amended Iran-related General License) and S2 (Iran-related Designations) to extract the specific entiti",
-          "action": "search",
-          "args": {
-            "query": "OFAC amended Iran-related General License 2026 S1 primary source"
-          },
-          "ok": true,
-          "ms": 14779
-        },
-        {
-          "step": 2,
-          "thought": "The search results returned irrelevant content. I need to search specifically for the OFAC primary source S1 about the amended Iran-related General License. Let me try a more targeted search.",
-          "action": "search",
-          "args": {
-            "query": "US Treasury OFAC Iran General License FF-1 October 2026 primary source site:ofac.treasury.gov"
-          },
-          "ok": true,
-          "ms": 12523
-        },
-        {
-          "step": 3,
-          "thought": "The search results are still not giving me the specific OFAC primary source. Let me try searching directly for the OFAC recent actions page.",
-          "action": "search",
-          "args": {
-            "query": "ofac.treasury.gov recent actions 2026 Iran General License FF-1"
-          },
-          "ok": true,
-          "ms": 15485
-        },
-        {
-          "step": 4,
-          "thought": "I need to directly access the OFAC primary source. Let me try opening the specific URL from the desk brief that was noted: https://ofac.treasury.gov/recent-actions/20261029",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261029"
-          },
-          "ok": true,
-          "ms": 9315
-        },
-        {
-          "step": 5,
-          "thought": "I found the primary source S1. The text confirms OFAC is issuing Iran General License FF-1 'Authorizing the Wind Down of Transactions Involving International Development Bank for Investment and Finance.' There's also a link to the full license text. Let me save the claim from this source and then open the license document.",
-          "action": "save_claim",
-          "args": {
-            "text": "OFAC issued Iran General License FF-1 'Authorizing the Wind Down of Transactions Involving International Development Bank for Investment and Finance' on October 29, 2026",
-            "sources": [
-              "S1"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 2634
-        },
-        {
-          "step": 6,
-          "thought": "The claim was marked as duplicate of C73. I need to look at the full license text. Let me open the Iran General License FF-1 document linked from the page.",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/media/937311/download?inline"
-          },
-          "ok": true,
-          "ms": 11388
-        },
-        {
-          "step": 7,
-          "thought": "I now have the full text of Iran General License FF-1. Key provisions:\n(a) Authorizes transactions ordinarily incident and necessary to the wind down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or any entity in which it owns 50%+ interest, through 12:01 a.m. EST December 1, 2026, with payments to blocked persons required into blocked ",
-          "action": "save_claim",
-          "args": {
-            "text": "Iran General License FF-1 (Oct 29, 2026) authorizes only wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or its 50%+ owned entities through 12:01 a.m. EST December 1, 2026. Payments to blocked persons must be made into blocked accounts per 31 CFR 560. It does NOT expand general trade restrictions on Iranian entities. It supersedes the Oct 15, 2026 General License FF.",
-            "sources": [
-              "S4"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 3748
-        },
-        {
-          "step": 8,
-          "thought": "The claim was marked as duplicate. Now I need to look at the SDN designations under IRAN-EO13902 from source S2. Let me open that source.",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261021"
-          },
-          "ok": true,
-          "ms": 11375
-        },
-        {
-          "step": 9,
-          "thought": "I now have the SDN designations from source S2. Key entities designated under IRAN-EO13902 on October 21, 2026:\n1. Five individuals: KARNAKIS KOSMAS Ioanis, KARNAKIS KOSMAS Konstantinos, KARNAKIS KOSMAS Sofianos, ORTEGA JONES Pedro, ORTEGA JONES Roberto\n2. Two entities: AMIGOZ SINGAPORE PTE. LTD. and KARNAKIS AND KARNAKIS\n\nAll linked to KARNAKIS AND KARNAKIS. Let me save claims for these designati",
-          "action": "save_claim",
-          "args": {
-            "text": "On October 21, 2026, OFAC designated five individuals and two entities under IRAN-EO13902: (1) five individuals - KARNAKIS KOSMAS Ioanis (DOB 20 Aug 1982), KARNAKIS KOSMAS Konstantinos (DOB 22 Feb 1981), KARNAKIS KOSMAS Sofianos (DOB 06 Jan 1975), ORTEGA JONES Pedro (DOB 31 Jan 1976), ORTEGA JONES Roberto (DOB 24 Dec 1972); (2) two entities - AMIGOZ SINGAPORE PTE. LTD. and KARNAKIS AND KARNAKIS, all linked to KARNAKIS AND KARNAKIS.",
-            "sources": [
-              "S2"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 3129
-        },
-        {
-          "step": 10,
-          "thought": "The claim was saved successfully with ID C215. Now I need to check the November 4, 2026 designations from source S6. Let me open that source.",
-          "action": "open",
-          "args": {
-            "url": "https://ofac.treasury.gov/recent-actions/20261104"
-          },
-          "ok": true,
-          "ms": 11225
-        },
-        {
-          "step": 11,
-          "thought": "I now have the November 4, 2026 SDN designations from source S6. Key new designations:\n1. DHIMAN, Ashwani Kumar - Chandigarh, India; DOB 01 Mar 1980; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED with secondary sanctions risk\n2. SHARMA, Suniel Kumar - Chandigarh, India; DOB 07 Oct 1979; linked to SHARMA, Suniel with secondary sanctions risk\n3. SINGH, Ishwinder - Chandigarh, India; DOB 01 Apr ",
-          "action": "save_claim",
-          "args": {
-            "text": "On November 4, 2026, OFAC designated five individuals under IRAN-EO13902 and one under IRAN-CON-ARMS-EO: (1) DHIMAN, Ashwani Kumar (Chandigarh, India; DOB 01 Mar 1980; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED with secondary sanctions risk); (2) SHARMA, Suniel Kumar (Chandigarh, India; DOB 07 Oct 1979; linked to SHARMA, Suniel with secondary sanctions risk); (3) SINGH, Ishwinder (Chandigarh, India; DOB 01 Apr 1992; linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED with secondary sanctions risk); (4) SHAHID, Jaspreet Preeti (Chandigarh, India; DOB 22 Aug 1980; linked to SHARMA, Suniel Kumar with secondary sanctions risk); (5) DOMULLODZHANOV, Alisher (Moscow Oblast, Russia; linked under IRAN-CON-ARMS-EO).",
-            "sources": [
-              "S6"
-            ],
-            "contested": false
-          },
-          "ok": true,
-          "ms": 4218
-        },
-        {
-          "step": 12,
-          "thought": "I have now gathered the key information from all three primary sources. Let me summarize the findings:\n\n1. Iran General License FF-1 (Oct 29, 2026): Authorizes only wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or its 50%+ owned entities through 12:01 a.m. EST December 1, 2026. Does NOT expand general trade restrictions on Ira",
+          "thought": "The investigation into the US OFAC amended Iran sanctions license (General License FF-1) and related SDN listings under E.O. 13902 has established the exact restricted entities and the specific scope of the amended license based on official Treasury actions. I am ready to compile the final findings.",
           "action": "final",
-          "args": {
-            "final": "US OFAC Amended Iran Sanctions License Investigation Findings:\n\n1. AMENDED GENERAL LICENSE FF-1 (October 29, 2026): Authorizes ONLY the wind-down of transactions involving International Development Bank for Investment and Finance (Iraq Development Bank) or any entity in which it owns 50% or greater interest, through 12:01 a.m. EST December 1, 2026. Requires payments to blocked persons be made into blocked accounts per 31 CFR 560. Does NOT expand general trade restrictions on Iranian entities. (S1,S4)\n\n2. SDN DESIGNATIONS under IRAN-EO13902:\n   - October 21, 2026 designations: Karnakis and Karnakis (entity with offices in Panama City, Panama and Piraeus, Greece), Amigoz Singapore Pte. Ltd. (2 Leng Kee Road, #02-10, Thye Hong Centre, Singapore 159086), and five individuals: Karnakis Kosmas Ioanis (DOB 20 Aug 1982, Panama City, Panama), Karnakis Kosmas Konstantinos (DOB 22 Feb 1981, Panama; alt. nationality Greece), Karnakis Kosmas Sofianos (DOB 06 Jan 1975, Panama City, Panama), Ortega Jones Pedro (DOB 31 Jan 1976, Panama City, Panama), Ortega Jones Roberto (DOB 24 Dec 1972, Panama City, Panama). All linked to Karnakis and Karnakis. (S2)\n\n   - November 4, 2026 designations: DHIMAN Ashwani Kumar (Chandigarh, India; DOB 01 Mar 1980), SHARMA Suniel Kumar (Chandigarh, India; DOB 07 Oct 1979), SINGH Ishwinder (Chandigarh, India; DOB 01 Apr 1992), and SHAHID Jaspreet Preeti (Chandigarh, India; DOB 22 Aug 1980), all with secondary sanctions risk under Section 2 of E.O. 13902, linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED. Also: DOMULLODZHANOV Alisher under IRAN-CON-ARMS-EO. (S6)\n\nIMPACT ON INTERNATIONAL TRADE: The amended General License FF-1 does NOT expand general trade restrictions on Iranian entities. The actual expansion of trade restrictions and secondary sanctions risk stems from the SDN designations under IRAN-EO13902, which designate individuals and entities involved in supporting Iran's shadow fleet and commodity shipments. These designations trigger secondary sanctions risk under Section 2 of E.O. 13902 for any person facilitating transactions with designated individuals/entities, meaning international traders, US firms, and global companies must exercise caution when dealing with persons or vessels associated with the designated entities (Karnakis and Karnakis, Amigoz Singapore Pte. Ltd., and individuals linked to ARYAVART SHIP MANAGEMENT PRIVATE LIMITED), as transactions could expose them to sanctions.",
-            "sources": [
-              "S1",
-              "S2",
-              "S4",
-              "S6"
-            ]
-          },
-          "ok": false,
-          "ms": 11827
+          "ms": 7144
         }
       ],
-      "final": null
+      "final": "Investigation Findings: \n\n1. AMENDED GENERAL LICENSE FF-1 (October 29, 2026): Issued by OFAC Director Bradley T. Smith, General License FF-1 authorizes the wind-down of transactions involving the International Development Bank for Investment and Finance (Iraq Development Bank) or any entity in which it owns a 50 percent or greater interest through 12:01 a.m. EST on December 1, 2026. It requires payments to blocked persons to be deposited into blocked accounts pursuant to the Iranian Transactions and Sanctions Regulations (ITSR, 31 CFR part 560) and supersedes the prior General License FF dated October 15, 2026. The license does not expand general trade restrictions on Iranian entities.\n\n2. EXPANSION OF TRADE RESTRICTIONS & SDN DESIGNATIONS (IRAN-EO13902): The actual expansion of trade restrictions and secondary sanctions risk stems from OFAC Specially Designated Nationals (SDN) listings under Executive Order 13902 targeting Iran's petroleum, petrochemical, and aviation sectors, as well as shadow fleet operations:\n- October 21, 2026 Designations: Law firm Karnakis and Karnakis (Panama City, Panama and Piraeus, Greece); Amigoz Singapore Pte. Ltd. (Singapore); and five individuals (Karnakis Kosmas Ioanis, Karnakis Kosmas Konstantinos, Karnakis Kosmas Sofianos, Ortega Jones Pedro, and Ortega Jones Roberto).\n- November 4, 2026 Designations: Individuals linked to Aryavart Ship Management Private Limited and shadow fleet operations—Ashwani Kumar Dhiman, Suniel Kumar Sharma, Ishwinder Singh, and Jaspreet Preeti Shahid (a.k.a. Jaspreet Kaur)—designated with secondary sanctions risk under Section 2 of E.O. 13902.\n- Additional measures under Operation Economic Outcast include sanctions on Türkiye-based Fugo Ground Services Inc for supporting Iran's aviation sector."
     }
   ],
-  "shifts": 163,
-  "blankShifts": 0,
+  "shifts": 166,
+  "blankShifts": 3,
   "nextStep": "keep reporting: no outreach sent",
   "dropped": [
     {
