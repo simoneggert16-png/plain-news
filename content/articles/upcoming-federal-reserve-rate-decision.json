@@ -4,14 +4,141 @@
   "image": null,
   "imageCredit": null,
   "video": null,
-  "importance": 4,
+  "importance": 5,
   "publishedAt": "2026-12-04T10:29:25.752Z",
-  "updatedAt": "2026-12-04T14:48:44.204Z",
+  "updatedAt": "2026-12-04T23:05:04.250Z",
   "sourcePolicy": "two-source",
   "live": true,
   "liveSlug": "upcoming-federal-reserve-rate-decision",
-  "stats": null,
+  "stats": {
+    "max": null,
+    "asOf": "2026-10-27T00:00:00.000Z",
+    "note": "Recent economic data points including US Treasury yields and job market changes.",
+    "rows": [
+      {
+        "key": "10-year-treasury-yield-change",
+        "label": "10-year Treasury yield change",
+        "value": -1,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Veränderung der Rendite 10-jähriger Staatsanleihen"
+          },
+          "es": {
+            "label": "Variación del rendimiento del Tesoro a 10 años"
+          },
+          "fr": {
+            "label": "Variation du rendement des obligations du Trésor à 10 ans"
+          },
+          "it": {
+            "label": "Variazione del rendimento dei titoli del Tesoro a 10 anni"
+          },
+          "ja": {
+            "label": "10年物米国債利回りの変動"
+          },
+          "ko": {
+            "label": "10년 만기 국채 수익률 변화"
+          },
+          "pt": {
+            "label": "Variação da taxa de rendibilidade do Tesouro a 10 anos"
+          },
+          "zh": {
+            "label": "10年期美国国债收益率变动"
+          }
+        }
+      },
+      {
+        "key": "november-job-losses",
+        "label": "November job losses",
+        "value": 6000,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Stellenverluste im November"
+          },
+          "es": {
+            "label": "Pérdidas de empleo en noviembre"
+          },
+          "fr": {
+            "label": "Pertes d'emplois en novembre"
+          },
+          "it": {
+            "label": "Perdite di posti di lavoro a novembre"
+          },
+          "ja": {
+            "label": "11月の雇用喪失数"
+          },
+          "ko": {
+            "label": "11월 일자리 감소"
+          },
+          "pt": {
+            "label": "Perdas de emprego em novembro"
+          },
+          "zh": {
+            "label": "11月份就业岗位流失"
+          }
+        }
+      }
+    ],
+    "unit": "",
+    "label": "Economic Indicators",
+    "source": {
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "outlet": "CNBC",
+      "trusted": true,
+      "publishedAt": "2026-12-04T21:11:46.000Z"
+    },
+    "locales": {
+      "de": {
+        "note": "Aktuelle Wirtschaftsdaten, darunter US-Staatsanleiherenditen und Veränderungen auf dem Arbeitsmarkt.",
+        "label": "Wirtschaftsindikatoren"
+      },
+      "es": {
+        "note": "Datos económicos recientes, incluidos los rendimientos del Tesoro de EE. UU. y los cambios en el mercado laboral.",
+        "label": "Indicadores económicos"
+      },
+      "fr": {
+        "note": "Données économiques récentes, notamment les rendements du Trésor américain et l'évolution du marché de l'emploi.",
+        "label": "Indicateurs économiques"
+      },
+      "it": {
+        "note": "Dati economici recenti, inclusi i rendimenti dei titoli del Tesoro USA e le variazioni del mercato del lavoro.",
+        "label": "Indicatori economici"
+      },
+      "ja": {
+        "note": "米国債利回りや雇用市場の変化を含む、最近の経済データ。",
+        "label": "経済指標"
+      },
+      "ko": {
+        "note": "미국 국채 수익률 및 고용 시장 변화를 포함한 최근 경제 데이터.",
+        "label": "경제 지표"
+      },
+      "pt": {
+        "note": "Dados económicos recentes, incluindo as taxas de rendibilidade do Tesouro dos EUA e as alterações no mercado de trabalho.",
+        "label": "Indicadores económicos"
+      },
+      "zh": {
+        "note": "近期经济数据，包括美国国债收益率及就业市场变化。",
+        "label": "经济指标"
+      }
+    },
+    "updatedAt": "2026-12-04T21:53:15.942Z",
+    "sourceCount": 1
+  },
   "sources": [
+    {
+      "outlet": "South China Morning Post",
+      "title": "Christine Lagarde elected as next World Economic Forum chair",
+      "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair",
+      "publishedAt": "2026-12-04T18:50:35.000Z"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Christine Lagarde elected as head of World Economic Forum",
+      "url": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
+      "publishedAt": "2026-12-04T18:39:47.000Z"
+    },
     {
       "outlet": "Nasdaq",
       "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
@@ -46,16 +173,16 @@
   "locales": {
     "en": {
       "title": "Federal Reserve prepares for final 2026 interest rate decision",
-      "dek": "The Federal Reserve will hold its final interest rate meeting next week as investors monitor upcoming jobs data and Treasury yields.",
+      "dek": "Federal Reserve readies final 2026 interest rate decision as Treasury yields move lower and investors await jobs data.",
       "facts": [
-        "The Federal Reserve's final interest rate decision of 2026 occurs next week.",
-        "Treasury yields decreased on 4 December 2026, according to CNBC.",
-        "President Trump has requested lower borrowing costs, according to the New York Times.",
-        "The Federal Reserve is expected to raise interest rates again in December, according to Nasdaq and The Motley Fool."
+        "Federal Reserve expected to raise interest rates next week despite President Trump's push for lower costs",
+        "Treasury yields decreased on 4 December 2026 as investors await Fed decision",
+        "President Trump advocated for lower borrowing costs and reportedly spoke with Fed Chairman Powell",
+        "Federal Reserve officials maintain independence in monetary policy decision-making"
       ],
       "body": [
-        "The Federal Reserve will hold its final interest rate meeting of 2026 next week while investors monitor new jobs data. Treasury yields moved lower on 4 December 2026, according to CNBC, as market participants prepared for the upcoming announcement.",
-        "The Federal Reserve is expected to raise interest rates for the second time in 2026 at its meeting next week, according to the New York Times. Nasdaq and The Motley Fool also reported that the central bank could hike interest rates again in December.",
+        "Federal Reserve readies final 2026 interest rate decision as Treasury yields move lower on Friday and investors await jobs data and the Federal Reserve's final interest rate decision of 2026 next week, according to CNBC.",
+        "The Federal Reserve is expected to raise interest rates for the second time in 2026 at its final meeting next week, according to the New York Times. Nasdaq and The Motley Fool also reported that the Federal Reserve could hike interest rates again in December.",
         "President Trump has advocated for lower borrowing costs, according to the New York Times. The President stated that Federal Reserve Chairman Jerome Powell called him to discuss the economy.",
         "The Federal Reserve is expected to raise interest rates next week despite the public push from the President for lower rates, according to the New York Times. Market participants are awaiting the release of jobs data before the meeting, reported CNBC, because the data provides information on the labor market.",
         "Federal Reserve officials maintain independence in their decision-making process regarding monetary policy. The central bank adjusts interest rates to manage inflation and employment levels, and a solid labor market gives the Fed flexibility to focus on inflation, according to the New York Times."
@@ -64,162 +191,91 @@
       "imageCaption": ""
     },
     "de": {
-      "title": "Federal Reserve bereitet letzte Zinsentscheidung des Jahres 2026 vor",
-      "dek": "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung ab, während Investoren kommende Arbeitsmarktdaten und US-Staatsanleihenrenditen beobachten.",
+      "title": "Federal Reserve bereitet endgültige Zinsentscheidung für 2026 vor",
+      "dek": "Federal Reserve bereitet endgültige Zinsentscheidung für 2026 vor, während Staatsanleiherenditen sinken und Investoren auf Arbeitsmarktdaten warten.",
       "facts": [
-        "Die letzte Zinsentscheidung der Federal Reserve im Jahr 2026 findet nächste Woche statt.",
-        "Die Renditen von US-Staatsanleihen sanken laut CNBC am 4. Dezember 2026.",
-        "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten ausgesprochen.",
-        "Die Federal Reserve wird im Dezember laut Nasdaq und The Motley Fool voraussichtlich erneut die Zinsen anheben."
+        "Es wird erwartet, dass die Federal Reserve nächste Woche die Zinssätze erhöht, trotz des Drucks von Präsident Trump für niedrigere Kosten",
+        "Staatsanleiherenditen sanken am 4. Dezember 2026, während Investoren auf die Entscheidung der Fed warteten",
+        "Präsident Trump setzte sich für niedrigere Kreditkosten ein und sprach Berichten zufolge mit Fed-Vorsitzendem Powell",
+        "Beamte der Federal Reserve wahren Unabhängigkeit bei Entscheidungen zur Geldpolitik"
       ],
       "body": [
-        "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung des Jahres 2026 ab, während Investoren neue Arbeitsmarktdaten beobachten. Die Renditen von US-Staatsanleihen gaben am 4. Dezember 2026 laut CNBC nach, da sich die Marktteilnehmer auf die bevorstehende Ankündigung vorbereiteten.",
-        "Die Federal Reserve wird bei ihrer Sitzung in der kommenden Woche laut der New York Times voraussichtlich zum zweiten Mal im Jahr 2026 die Zinsen anheben. Nasdaq und The Motley Fool berichteten ebenfalls, dass die Zentralbank die Zinsen im Dezember erneut erhöhen könnte.",
-        "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten starkgemacht. Der Präsident erklärte, der Vorsitzende der Federal Reserve, Jerome Powell, habe ihn angerufen, um über die Wirtschaft zu sprechen.",
-        "Die Federal Reserve wird nächste Woche voraussichtlich die Zinsen anheben – ungeachtet der öffentlichen Forderungen des Präsidenten nach niedrigeren Sätzen, wie die New York Times berichtet. Marktteilnehmer warten vor der Sitzung auf die Veröffentlichung der Arbeitsmarktdaten, berichtete CNBC, da diese Aufschluss über den Arbeitsmarkt geben.",
-        "Die Offiziellen der Federal Reserve wahren die Unabhängigkeit bei ihren Entscheidungen zur Geldpolitik. Die Zentralbank passt die Zinsen an, um Inflation und Beschäftigungsniveau zu steuern, und ein robustes Arbeitsmarktgeschehen gibt der Fed laut der New York Times Spielraum, sich auf die Inflation zu konzentrieren."
+        "Die Federal Reserve bereitet die endgültige Zinsentscheidung für 2026 vor, da Staatsanleiherenditen am Freitag sinken und Investoren auf Arbeitsmarktdaten sowie die endgültige Zinsentscheidung der Federal Reserve für 2026 nächste Woche warten, so CNBC.",
+        "Es wird erwartet, dass die Federal Reserve nächste Woche bei ihrer letzten Sitzung im Jahr 2026 die Zinssätze zum zweiten Mal erhöht, so die New York Times. Nasdaq und The Motley Fool berichteten ebenfalls, dass die Federal Reserve die Zinsen möglicherweise erneut erhöhen könnte.",
+        "Präsident Trump hat sich für niedrigere Kreditkosten eingesetzt, so die New York Times. Der Präsident gab an, dass Fed-Vorsitzender Jerome Powell ihn zu einem Gespräch über die Wirtschaft angerufen habe.",
+        "Trotz des öffentlichen Drucks des Präsidenten für niedrigere Zinssätze wird erwartet, dass die Federal Reserve nächste Woche die Zinssätze erhöht, so die New York Times. Marktteilnehmer warten vor der Sitzung auf die Veröffentlichung der Arbeitsmarktdaten, berichtet CNBC, da diese Informationen über den Arbeitsmarkt liefern.",
+        "Beamte der Federal Reserve wahren Unabhängigkeit in ihrem Entscheidungsprozess bezüglich der Geldpolitik. Die Zentralbank passt die Zinssätze an, um Inflation und Beschäftigungsniveaus zu steuern, und ein stabiler Arbeitsmarkt gibt der Fed Flexibilität, sich auf die Inflation zu konzentrieren, so die New York Times."
       ],
-      "context": "Die Federal Reserve steuert die Geldpolitik des Landes durch die Festsetzung der Zinssätze. Diese Sätze beeinflussen die Kreditkosten für Unternehmen und Verbraucher."
-    },
-    "fr": {
-      "title": "La Réserve fédérale se prépare à sa décision finale sur les taux d'intérêt de 2026",
-      "dek": "La Réserve fédérale tiendra sa dernière réunion sur les taux d'intérêt la semaine prochaine, tandis que les investisseurs surveillent les prochaines données sur l'emploi et les rendements du Trésor.",
-      "facts": [
-        "La décision finale sur les taux d'intérêt de 2026 de la Réserve fédérale aura lieu la semaine prochaine",
-        "Les rendements du Trésor ont baissé le 4 décembre 2026, selon CNBC",
-        "Le président Trump a demandé des coûts d'emprunt plus bas, selon le New York Times",
-        "La Réserve fédérale devrait relever à nouveau les taux d'intérêt en décembre, selon Nasdaq et The Motley Fool"
-      ],
-      "body": [
-        "La Réserve fédérale tiendra sa dernière réunion sur les taux d'intérêt de 2026 la semaine prochaine, tandis que les investisseurs surveillent les nouvelles données sur l'emploi. Les rendements du Trésor ont baissé le 4 décembre 2026, selon CNBC, alors que les acteurs du marché se préparaient à l'annonce à venir.",
-        "La Réserve fédérale devrait relever ses taux d'intérêt une seconde fois en 2026 lors de sa réunion la semaine prochaine, selon le New York Times. Nasdaq et The Motley Fool ont également rapporté que la banque centrale pourrait augmenter les taux à nouveau en décembre.",
-        "Le président Trump a plaidé pour des coûts d'emprunt plus bas, selon le New York Times. Le président a déclaré que le président de la Réserve fédérale, Jerome Powell, l'avait appelé pour discuter de l'économie.",
-        "La Réserve fédérale devrait relever ses taux d'intérêt la semaine prochaine malgré les pressions publiques du président en faveur de taux plus bas, selon le New York Times. Les acteurs du marché attendent la publication des données sur l'emploi avant la réunion, rapporte CNBC, car ces données fournissent des informations sur le marché du travail.",
-        "Les responsables de la Réserve fédérale maintiennent leur indépendance dans leur processus décisionnel concernant la politique monétaire. La banque centrale ajuste les taux d'intérêt pour gérer l'inflation et les niveaux d'emploi, et un marché du travail solide donne à la Fed la flexibilité de se concentrer sur l'inflation, selon le New York Times."
-      ],
-      "context": "La Réserve fédérale gère la politique monétaire nationale en fixant les taux d'intérêt. Ces taux influencent le coût de l'emprunt pour les entreprises et les consommateurs.",
-      "imageCaption": ""
-    },
-    "es": {
-      "title": "La Reserva Federal se prepara para la decisión final de tipos de interés de 2026",
-      "dek": "La Reserva Federal celebrará su última reunión de tipos de interés la próxima semana mientras los inversores monitorizan los próximos datos de empleo y los rendimientos del Tesoro.",
-      "facts": [
-        "La decisión final de tipos de interés de 2026 de la Reserva Federal es la próxima semana",
-        "Los rendimientos del Tesoro disminuyeron el 4 de diciembre de 2026, según CNBC",
-        "El presidente Trump ha solicitado costes de endeudamiento más bajos, según el New York Times",
-        "Se espera que la Reserva Federal suba los tipos de interés de nuevo en diciembre, según Nasdaq y The Motley Fool"
-      ],
-      "body": [
-        "La Reserva Federal celebrará su última reunión de tipos de interés de 2026 la próxima semana, mientras los inversores observan los nuevos datos de empleo. Los rendimientos del Tesoro bajaron el 4 de diciembre de 2026, según CNBC, mientras los participantes del mercado se preparaban para el próximo anuncio.",
-        "Se espera que la Reserva Federal suba los tipos de interés por segunda vez en 2026 en su reunión de la próxima semana, según el New York Times. Nasdaq y The Motley Fool también informaron que el banco central podría subir los tipos de interés de nuevo en diciembre.",
-        "El presidente Trump ha abogado por costes de endeudamiento más bajos, según el New York Times. El presidente declaró que el presidente de la Reserva Federal, Jerome Powell, lo llamó para discutir la economía.",
-        "Se espera que la Reserva Federal suba los tipos de interés la próxima semana a pesar de la presión pública del presidente por tipos más bajos, según el New York Times. CNBC informó que los participantes del mercado esperan la publicación de los datos de empleo antes de la reunión, ya que estos proporcionan información sobre el mercado laboral.",
-        "Los funcionarios de la Reserva Federal mantienen su independencia en el proceso de toma de decisiones sobre la política monetaria. El banco central ajusta los tipos de interés para gestionar la inflación y los niveles de empleo, y un mercado laboral sólido otorga a la Fed flexibilidad para centrarse en la inflación, según el New York Times."
-      ],
-      "context": "La Reserva Federal gestiona la política monetaria de la nación fijando los tipos de interés. Estos tipos influyen en el coste de endeudamiento para empresas y consumidores.",
-      "imageCaption": ""
-    },
-    "it": {
-      "title": "La Federal Reserve si prepara alla decisione finale sui tassi di interesse del 2026",
-      "dek": "La Federal Reserve terrà la sua ultima riunione sui tassi di interesse la prossima settimana, mentre gli investitori monitorano i prossimi dati sull'occupazione e i rendimenti dei titoli del Tesoro.",
-      "facts": [
-        "La decisione finale sui tassi di interesse della Federal Reserve per il 2026 avverrà la prossima settimana",
-        "I rendimenti del Tesoro sono diminuiti il 4 dicembre 2026, secondo CNBC",
-        "Il presidente Trump ha richiesto costi di indebitamento più bassi, secondo il New York Times",
-        "Nasdaq e The Motley Fool prevedono che la Federal Reserve aumenterà nuovamente i tassi di interesse a dicembre"
-      ],
-      "body": [
-        "La Federal Reserve terrà la sua ultima riunione sui tassi di interesse del 2026 la prossima settimana, mentre gli investitori monitorano i nuovi dati sull'occupazione. I rendimenti del Tesoro sono scesi il 4 dicembre 2026, secondo CNBC, mentre i partecipanti al mercato si preparavano per il prossimo annuncio.",
-        "La Federal Reserve dovrebbe aumentare i tassi di interesse per la seconda volta nel 2026 durante la riunione della prossima settimana, secondo il New York Times. Nasdaq e The Motley Fool hanno inoltre riportato che la banca centrale potrebbe aumentare nuovamente i tassi di interesse a dicembre.",
-        "Il presidente Trump ha sostenuto costi di indebitamento più bassi, secondo il New York Times. Il Presidente ha dichiarato che il presidente della Federal Reserve, Jerome Powell, lo ha chiamato per discutere dell'economia.",
-        "La Federal Reserve dovrebbe aumentare i tassi di interesse la prossima settimana nonostante la spinta pubblica del Presidente per tassi più bassi, secondo il New York Times. I partecipanti al mercato attendono la pubblicazione dei dati sull'occupazione prima della riunione, ha riferito CNBC, poiché tali dati forniscono informazioni sul mercato del lavoro.",
-        "I funzionari della Federal Reserve mantengono l'indipendenza nel processo decisionale riguardante la politica monetaria. La banca centrale regola i tassi di interesse per gestire l'inflazione e i livelli occupazionali, e un mercato del lavoro solido conferisce alla Fed la flessibilità di concentrarsi sull'inflazione, secondo il New York Times."
-      ],
-      "context": "La Federal Reserve gestisce la politica monetaria della nazione fissando i tassi di interesse. Questi tassi influenzano il costo del denaro per imprese e consumatori.",
-      "imageCaption": ""
-    },
-    "pt": {
-      "title": "Reserva Federal prepara-se para a decisão final de taxas de juro de 2026",
-      "dek": "A Reserva Federal realizará a sua última reunião de taxas de juro na próxima semana, enquanto os investidores monitorizam os próximos dados de emprego e os rendimentos do Tesouro.",
-      "facts": [
-        "A decisão final de taxas de juro de 2026 da Reserva Federal ocorre na próxima semana",
-        "Os rendimentos do Tesouro diminuíram a 4 de dezembro de 2026, segundo a CNBC",
-        "O Presidente Trump solicitou custos de empréstimo mais baixos, segundo o New York Times",
-        "Espera-se que a Reserva Federal aumente as taxas de juro novamente em dezembro, segundo a Nasdaq e The Motley Fool"
-      ],
-      "body": [
-        "A Reserva Federal realizará a sua última reunião de taxas de juro de 2026 na próxima semana, enquanto os investidores monitorizam novos dados de emprego. Os rendimentos do Tesouro desceram a 4 de dezembro de 2026, segundo a CNBC, à medida que os participantes do mercado se preparavam para o anúncio iminente.",
-        "Espera-se que a Reserva Federal aumente as taxas de juro pela segunda vez em 2026 na reunião da próxima semana, de acordo com o New York Times. O Nasdaq e o The Motley Fool também reportaram que o banco central poderá aumentar as taxas de juro novamente em dezembro.",
-        "O Presidente Trump defendeu custos de empréstimo mais baixos, segundo o New York Times. O Presidente afirmou que o Presidente da Reserva Federal, Jerome Powell, o contactou para discutir a economia.",
-        "Espera-se que a Reserva Federal aumente as taxas de juro na próxima semana, apesar do apelo público do Presidente por taxas mais baixas, de acordo com o New York Times. Os participantes do mercado aguardam a divulgação dos dados de emprego antes da reunião, informou a CNBC, pois estes dados fornecem informação sobre o mercado de trabalho.",
-        "Os responsáveis da Reserva Federal mantêm a independência no seu processo de tomada de decisão relativamente à política monetária. O banco central ajusta as taxas de juro para gerir a inflação e os níveis de emprego, e um mercado de trabalho sólido confere à Fed flexibilidade para se focar na inflação, segundo o New York Times."
-      ],
-      "context": "A Reserva Federal gere a política monetária da nação através da definição das taxas de juro. Estas taxas influenciam o custo de empréstimo para empresas e consumidores.",
-      "imageCaption": ""
-    },
-    "zh": {
-      "title": "美联储正为2026年最后一次利率决议做准备",
-      "dek": "在投资者密切关注即将发布的就业数据和美国国债收益率之际，美联储将于下周召开最后一次利率会议。",
-      "facts": [
-        "美联储2026年的最后一次利率决议将于下周进行。",
-        "据CNBC报道，美国国债收益率于2026年12月4日下降。",
-        "据《纽约时报》报道，特朗普总统已要求降低借贷成本。",
-        "据纳斯达克和《The Motley Fool》报道，预计美联储将在12月再度加息。"
-      ],
-      "body": [
-        "美联储将于下周召开2026年的最后一次利率会议，投资者则在密切关注新的就业数据。据CNBC报道，随着市场参与者为即将到来的政策宣布做准备，美国国债收益率于2026年12月4日走低。",
-        "据《纽约时报》报道，市场预计美联储将在下周的会议上实施2026年的第二次加息。纳斯达克交易所和《傻瓜理财》也报道称，这家央行可能会在12月再度加息。",
-        "据《纽约时报》报道，特朗普总统一直主张降低借贷成本。总统表示，美联储主席杰罗姆·鲍威尔曾致电与他讨论经济问题。",
-        "据《纽约时报》报道，尽管总统公开施压要求降息，美联储预计仍将在下周加息。据CNBC报道，由于就业数据能够提供劳动力市场的相关信息，市场参与者正等待该数据在会前发布。",
-        "据《纽约时报》报道，美联储官员在制定货币政策的决策过程中保持独立性。央行通过调整利率来控制通胀和就业水平，而稳健的劳动力市场则赋予了美联储专注于应对通胀的灵活性。"
-      ],
-      "context": "美联储通过设定利率来管理国家的货币政策。这些利率会影响企业和消费者的借贷成本。",
-      "imageCaption": ""
-    },
-    "ja": {
-      "title": "連邦準備制度理事会、2026年最終金利決定に備える",
-      "dek": "連邦準備制度理事会は来週最終金利会合を開催予定で、投資家は今後の雇用統計と米国債利回りに注目している",
-      "facts": [
-        "連邦準備制度理事会の2026年最終金利決定は来週行われる",
-        "2026年12月4日、米国債利回りは低下したとCNBCが報じた",
-        "ニューヨーク・タイムズによると、トランプ大統領は借り入れコストの引き下げを要請している",
-        "NasdaqおよびThe Motley Foolによると、連邦準備制度理事会は12月に再び金利を引き上げる見込み"
-      ],
-      "body": [
-        "連邦準備制度理事会は来週、2026年の最終金利決定会合を開催する予定で、投資家は新たな雇用統計を注視している。CNBCによると、市場参加者が今後の発表に備える中、2026年12月4日には米国債利回りが低下した。",
-        "ニューヨーク・タイムズによれば、連邦準備制度理事会は来週の会合で2026年中に2度目の利上げを行う見込みである。ナスダックやザ・モトリー・フールも、中央銀行が12月に再び利上げする可能性があると報じている。",
-        "ニューヨーク・タイムズによると、トランプ大統領は借り入れコストの引き下げを主張している。大統領は、連邦準備制度理事会議長のジェローム・パウエル氏から経済について電話で連絡があったと述べた。",
-        "ニューヨーク・タイムズによれば、大統領による低金利への公的な要請にもかかわらず、連邦準備制度理事会は来週利上げを行う見込みである。CNBCが報じたところによると、市場参加者は労働市場に関する情報を提供する雇用統計の発表を会合前に待っている。",
-        "ニューヨーク・タイムズによれば、連邦準備制度理事会の当局者は、金融政策に関する意思決定プロセスにおいて独立性を維持している。中央銀行はインフレ率と雇用水準を管理するために金利を調整しており、堅調な労働市場はFRBがインフレに注力する柔軟性をもたらすとしている。"
-      ],
-      "context": "連邦準備制度理事会は金利を設定することで国の金融政策を運営しており、これらの金利は企業や消費者の借り入れコストに影響を与える",
-      "imageCaption": ""
-    },
-    "ko": {
-      "title": "연준, 2026년 마지막 금리 결정 준비",
-      "dek": "연준은 다음 주 마지막 금리 회의를 열며 투자자들은 향후 고용 데이터와 국채 수익률을 주시할 전망이다.",
-      "facts": [
-        "연준의 2026년 마지막 금리 결정은 다음 주에 이루어진다",
-        "CNBC에 따르면 2026년 12월 4일 국채 수익률이 하락했다",
-        "뉴욕타임스에 따르면 트럼프 대통령은 낮은 차입 비용을 요청했다",
-        "나스닥과 모틀리 풀에 따르면 연준은 12월에 금리를 다시 인상할 것으로 예상된다"
-      ],
-      "body": [
-        "연준은 다음 주 2026년 마지막 금리 결정 회의를 개최할 예정이며, 투자자들은 새로운 고용 데이터를 주시하고 있습니다. CNBC에 따르면, 시장 참여자들이 다가오는 발표를 준비하면서 2026년 12월 4일 국채 수익률은 하락했습니다.",
-        "뉴욕타임스에 따르면, 연준은 다음 주 회의에서 2026년에 두 번째로 금리를 인상할 것으로 예상됩니다. 나스닥과 모틀리 풀 역시 중앙은행이 12월에 금리를 추가 인상할 수 있다고 보도했습니다.",
-        "뉴욕타임스에 따르면, 트럼프 대통령은 낮은 차입 비용을 주장해 왔습니다. 대통령은 제롬 파월 연준 의장이 경제에 대해 논의하기 위해 자신에게 전화했다고 밝혔습니다.",
-        "뉴욕타임스에 따르면, 연준은 대통령의 낮은 금리 요구에도 불구하고 다음 주에 금리를 인상할 것으로 예상됩니다. CNBC는 시장 참여자들이 노동 시장에 대한 정보를 제공하는 고용 데이터 발표를 회의 전에 기다리고 있다고 보도했습니다.",
-        "뉴욕타임스에 따르면, 연준 관계자들은 통화 정책 결정 과정에서 독립성을 유지하고 있습니다. 중앙은행은 인플레이션과 고용 수준을 관리하기 위해 금리를 조정하며, 견고한 노동 시장은 연준이 인플레이션에 집중할 수 있는 유연성을 제공합니다."
-      ],
-      "context": "연준은 금리 설정을 통해 국가의 통화 정책을 관리하며, 이 금리는 기업과 소비자의 차입 비용에 영향을 미친다.",
-      "imageCaption": ""
+      "context": "Die Federal Reserve steuert die Geldpolitik des Landes durch die Festlegung von Zinssätzen. Diese Zinssätze beeinflussen die Kreditkosten für Unternehmen und Verbraucher."
     }
   },
   "history": [
     {
+      "at": "2026-12-04T12:11:11.764Z",
+      "reason": "1 new update(s)",
+      "locales": {
+        "en": {
+          "dek": "The Federal Reserve will hold its final interest rate meeting next week as investors monitor upcoming jobs data and Treasury yields.",
+          "body": [
+            "The Federal Reserve will hold its final interest rate meeting of 2026 next week while investors monitor new jobs data. Treasury yields moved lower on 4 December 2026, according to CNBC, as market participants prepared for the upcoming announcement.",
+            "The Federal Reserve is expected to raise interest rates for the second time in 2026 at its meeting next week, according to the New York Times. Nasdaq and The Motley Fool also reported that the central bank could hike interest rates again in December.",
+            "President Trump has advocated for lower borrowing costs, according to the New York Times. The President stated that Federal Reserve Chairman Jerome Powell called him to discuss the economy.",
+            "The Federal Reserve is expected to raise interest rates next week despite the public push from the President for lower rates, according to the New York Times. Market participants are awaiting the release of jobs data before the meeting, reported CNBC, because the data provides information on the labor market.",
+            "Federal Reserve officials maintain independence in their decision-making process regarding monetary policy. The central bank adjusts interest rates to manage inflation and employment levels, and a solid labor market gives the Fed flexibility to focus on inflation, according to the New York Times."
+          ],
+          "facts": [
+            "The Federal Reserve's final interest rate decision of 2026 occurs next week.",
+            "Treasury yields decreased on 4 December 2026, according to CNBC.",
+            "President Trump has requested lower borrowing costs, according to the New York Times.",
+            "The Federal Reserve is expected to raise interest rates again in December, according to Nasdaq and The Motley Fool."
+          ],
+          "title": "Federal Reserve prepares for final 2026 interest rate decision",
+          "context": "The Federal Reserve manages the nation's monetary policy by setting interest rates. These rates influence the cost of borrowing for businesses and consumers.",
+          "imageCaption": ""
+        },
+        "de": {
+          "dek": "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung ab, während Investoren kommende Arbeitsmarktdaten und US-Staatsanleihenrenditen beobachten.",
+          "body": [
+            "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung des Jahres 2026 ab, während Investoren neue Arbeitsmarktdaten beobachten. Die Renditen von US-Staatsanleihen gaben am 4. Dezember 2026 laut CNBC nach, da sich die Marktteilnehmer auf die bevorstehende Ankündigung vorbereiteten.",
+            "Die Federal Reserve wird bei ihrer Sitzung in der kommenden Woche laut der New York Times voraussichtlich zum zweiten Mal im Jahr 2026 die Zinsen anheben. Nasdaq und The Motley Fool berichteten ebenfalls, dass die Zentralbank die Zinsen im Dezember erneut erhöhen könnte.",
+            "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten starkgemacht. Der Präsident erklärte, der Vorsitzende der Federal Reserve, Jerome Powell, habe ihn angerufen, um über die Wirtschaft zu sprechen.",
+            "Die Federal Reserve wird nächste Woche voraussichtlich die Zinsen anheben – ungeachtet der öffentlichen Forderungen des Präsidenten nach niedrigeren Sätzen, wie die New York Times berichtet. Marktteilnehmer warten vor der Sitzung auf die Veröffentlichung der Arbeitsmarktdaten, berichtete CNBC, da diese Aufschluss über den Arbeitsmarkt geben.",
+            "Die Offiziellen der Federal Reserve wahren die Unabhängigkeit bei ihren Entscheidungen zur Geldpolitik. Die Zentralbank passt die Zinsen an, um Inflation und Beschäftigungsniveau zu steuern, und ein robustes Arbeitsmarktgeschehen gibt der Fed laut der New York Times Spielraum, sich auf die Inflation zu konzentrieren."
+          ],
+          "facts": [
+            "Die letzte Zinsentscheidung der Federal Reserve im Jahr 2026 findet nächste Woche statt.",
+            "Die Renditen von US-Staatsanleihen sanken laut CNBC am 4. Dezember 2026.",
+            "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten ausgesprochen.",
+            "Die Federal Reserve wird im Dezember laut Nasdaq und The Motley Fool voraussichtlich erneut die Zinsen anheben."
+          ],
+          "title": "Federal Reserve bereitet letzte Zinsentscheidung des Jahres 2026 vor",
+          "context": "Die Federal Reserve steuert die Geldpolitik des Landes durch die Festsetzung der Zinssätze. Diese Sätze beeinflussen die Kreditkosten für Unternehmen und Verbraucher."
+        }
+      }
+    },
+    {
       "at": "2026-12-04T10:30:28.085Z",
       "reason": "1 new update(s)",
       "locales": {
+        "de": {
+          "dek": "Die Federal Reserve tritt nächste Woche zusammen, um über die Zinssätze zu entscheiden, während Investoren kommende Arbeitsmarktdaten beobachten.",
+          "body": [
+            "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung des Jahres 2026 ab. Investoren beobachten derzeit neue Arbeitsmarktdaten, um das Ergebnis dieser Entscheidung vorwegzunehmen.",
+            "Die Renditen von Staatsanleihen fielen am 4. Dezember 2026, wie CNBC berichtete. Diese Bewegung erfolgte, während sich die Marktteilnehmer auf die bevorstehende Ankündigung der Federal Reserve vorbereiteten.",
+            "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten ausgesprochen. Der Präsident erklärte, der Vorsitzende der Federal Reserve, Jerome Powell, habe ihn angerufen, um die Wirtschaftslage zu erörtern.",
+            "Der New York Times zufolge wird erwartet, dass die Federal Reserve die Zinsen nächste Woche anhebt. Diese Erwartung besteht trotz des öffentlichen Drucks des Präsidenten für niedrigere Zinsen fort.",
+            "Marktteilnehmer warten vor der Sitzung der Federal Reserve auf die Veröffentlichung der Arbeitsmarktdaten, berichtete CNBC. Die Daten liefern Informationen über den aktuellen Zustand des Arbeitsmarktes.",
+            "Die Verantwortlichen der Federal Reserve wahren ihre Unabhängigkeit bei der Entscheidungsfindung zur Geldpolitik. Die Zentralbank passt die Zinssätze an, um Inflation und Beschäftigungsniveau zu steuern."
+          ],
+          "facts": [
+            "Die letzte Zinsentscheidung der Federal Reserve im Jahr 2026 findet nächste Woche statt.",
+            "Die Renditen von Staatsanleihen sanken am 4. Dezember 2026.",
+            "Präsident Trump hat niedrigere Kreditkosten gefordert.",
+            "Der New York Times zufolge wird erwartet, dass die Federal Reserve die Zinsen anhebt."
+          ],
+          "title": "Federal Reserve bereitet letzte Zinsentscheidung des Jahres 2026 vor",
+          "context": "Die Federal Reserve steuert die Geldpolitik des Landes durch die Festlegung der Zinssätze. Diese Sätze beeinflussen die Kreditkosten für Unternehmen und Verbraucher."
+        },
         "en": {
           "dek": "The Federal Reserve will meet next week to determine interest rates as investors monitor upcoming jobs data.",
           "body": [
@@ -239,31 +295,12 @@
           "title": "Federal Reserve prepares for final 2026 interest rate decision",
           "context": "The Federal Reserve manages the nation's monetary policy by setting interest rates. These rates influence the cost of borrowing for businesses and consumers.",
           "imageCaption": ""
-        },
-        "de": {
-          "dek": "Die Federal Reserve tritt nächste Woche zusammen, um über die Zinssätze zu entscheiden, während Investoren kommende Arbeitsmarktdaten beobachten.",
-          "body": [
-            "Die Federal Reserve hält nächste Woche ihre letzte Zinssitzung des Jahres 2026 ab. Investoren beobachten derzeit neue Arbeitsmarktdaten, um das Ergebnis dieser Entscheidung vorwegzunehmen.",
-            "Die Renditen von Staatsanleihen fielen am 4. Dezember 2026, wie CNBC berichtete. Diese Bewegung erfolgte, während sich die Marktteilnehmer auf die bevorstehende Ankündigung der Federal Reserve vorbereiteten.",
-            "Präsident Trump hat sich laut der New York Times für niedrigere Kreditkosten ausgesprochen. Der Präsident erklärte, der Vorsitzende der Federal Reserve, Jerome Powell, habe ihn angerufen, um die Wirtschaftslage zu erörtern.",
-            "Der New York Times zufolge wird erwartet, dass die Federal Reserve die Zinsen nächste Woche anhebt. Diese Erwartung besteht trotz des öffentlichen Drucks des Präsidenten für niedrigere Zinsen fort.",
-            "Marktteilnehmer warten vor der Sitzung der Federal Reserve auf die Veröffentlichung der Arbeitsmarktdaten, berichtete CNBC. Die Daten liefern Informationen über den aktuellen Zustand des Arbeitsmarktes.",
-            "Die Verantwortlichen der Federal Reserve wahren ihre Unabhängigkeit bei der Entscheidungsfindung zur Geldpolitik. Die Zentralbank passt die Zinssätze an, um Inflation und Beschäftigungsniveau zu steuern."
-          ],
-          "facts": [
-            "Die letzte Zinsentscheidung der Federal Reserve im Jahr 2026 findet nächste Woche statt.",
-            "Die Renditen von Staatsanleihen sanken am 4. Dezember 2026.",
-            "Präsident Trump hat niedrigere Kreditkosten gefordert.",
-            "Der New York Times zufolge wird erwartet, dass die Federal Reserve die Zinsen anhebt."
-          ],
-          "title": "Federal Reserve bereitet letzte Zinsentscheidung des Jahres 2026 vor",
-          "context": "Die Federal Reserve steuert die Geldpolitik des Landes durch die Festlegung der Zinssätze. Diese Sätze beeinflussen die Kreditkosten für Unternehmen und Verbraucher."
         }
       }
     }
   ],
   "meta": {
-    "writer": "gemini/gemini-3.5-flash-lite",
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
     "editor": null,
     "desk": "Live Desk",
     "verdict": "live-update",
