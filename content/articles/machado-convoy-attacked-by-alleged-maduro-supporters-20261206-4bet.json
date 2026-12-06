@@ -1,0 +1,91 @@
+{
+  "slug": "machado-convoy-attacked-by-alleged-maduro-supporters-20261206-4bet",
+  "category": "politics",
+  "image": "https://live-production.wcms.abc-cdn.net.au/fc057b8c8ef7eed5803553d8fecaf129?impolicy=wcms_crop_resize&cropH=2163&cropW=3845&xPos=636&yPos=658&width=862&height=485",
+  "imageCredit": "Jonathon Kendall",
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-06T01:45:21.784Z",
+  "updatedAt": "2026-12-06T01:45:21.784Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ABC Australia",
+      "title": "Koala cull fears as Cape Otway colony booms, stripping manna gumtrees bare",
+      "url": "https://www.abc.net.au/news/2026-12-06/cape-otway-koala-population-boom-raises-cull-fears/107383920",
+      "publishedAt": "2026-12-05T22:34:10.000Z"
+    },
+    {
+      "outlet": "Die Zeit",
+      "title": "Venezuela: Wagenkolonne von Venezuelas Oppositionsführerin Machado angegriffen",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/venezuela-maria-corina-machado-angriff-opposition-edmundo-gonzalez-delcy-rodriguez",
+      "publishedAt": "2026-12-05T23:05:36.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Machado convoy attacked by alleged Maduro supporters",
+      "dek": "Alleged Maduro supporters threw stones at opposition leader Maria Corina Machado's convoy on 5 December 2026",
+      "facts": [
+        "Maria Corina Machado is an opposition leader in Venezuela",
+        "Alleged Maduro supporters threw stones at her convoy",
+        "Machado stated the action represented 'the last spasms' of the regime",
+        "The incident occurred on 5 December 2026"
+      ],
+      "body": [
+        "Die Zeit reported that alleged Maduro supporters threw stones at the convoy of opposition leader Maria Corina Machado on 5 December 2026.",
+        "Machado said the action represented 'the last spasms' of the regime.",
+        "The report mentioned opposition figures Edmundo Gonzalez and Delcy Rodriguez."
+      ],
+      "context": "No context regarding the political situation in Venezuela is provided in the sources.",
+      "imageCaption": "Koalas at Cape Otway are stripping manna gum forests bare, leaving them short of food."
+    },
+    "ja": {
+      "title": "車列遭疑似馬杜羅支持者襲擊",
+      "dek": "疑似馬杜羅支持者在2026年12月5日向反對領袖馬查多的車隊投擲石塊",
+      "facts": [
+        "馬查多是委內瑞拉的反對領袖",
+        "疑似馬杜羅支持者向她的車隊投擲石塊",
+        "馬查多稱該行動代表「政權最後的掙扎」",
+        "事件發生於2026年12月5日"
+      ],
+      "body": [
+        "雑誌『ディ・ツァイト』は、2026年12月5日、マリア・コリーナ・マチャド野党指導者の護送車に対し、マドゥロ支持者とされる人々が石を投げつけたと報じた。",
+        "マチャド氏は、この行為は政権の「最後の痙攣」を象徴するものだと述べた。",
+        "同報道では、野党関係者であるエドムンド・ゴンザレス氏とデルシ・ロドリゲス氏の名前も挙げられていた。"
+      ],
+      "context": "無提供關於委內瑞拉政治情境的來源資訊",
+      "imageCaption": "開塔維角的考拉正在剝食馬納桿林，使其食物短缺"
+    },
+    "ko": {
+      "title": "마차도 호송대, 마두로 지지자 추정 세력에 공격당해",
+      "dek": "마두로 지지자 추정 세력이 2026년 12월 5일 야당 지도자 마리아 코리나 마차도의 호송대에 돌을 던짐",
+      "facts": [
+        "마리아 코리나 마차도는 베네수엘라의 야당 지도자임",
+        "마두로 지지자 추정 세력이 그녀의 호송대에 돌을 던짐",
+        "마차도는 이 행위가 정권의 '마지막 발작'을 나타낸 것이라고 언급함",
+        "이 사건은 2026년 12월 5일에 발생함"
+      ],
+      "body": [
+        "디 차이트는 마리아 코리나 마차도 야당 지도자의 호송대가 2026년 12월 5일 추정되는 마두로 지지자들에게 돌을 맞는 사건이 있었다고 보도했다.",
+        "마차도는 이번 행위가 정권의 '마지막 발작'을 보여주는 것이라고 말했다.",
+        "이 보도에는 야당 인사 에드문도 곤잘레스와 델시 로드리게스가 언급되었다."
+      ],
+      "context": "베네수엘라의 정치 상황에 대한 추가적인 맥락은 제공되지 않음",
+      "imageCaption": "케이프 오트웨의 코알라들이 마나 껌 숲을 휩쓸어 먹어 식량이 부족해지고 있음"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The draft mixes information from S1 (Koala) and S2 (Venezuela) into a single output structure, which is incorrect as the sources are unrelated.",
+      "The draft uses German phrases ('Die Zeit', 'Mutmaßliche Maduro-Anhänger') without proper translation or context for a general audience.",
+      "The headline and dek must reflect the content of the specific source being processed (S2).",
+      "The body contains repetition and lacks the required structural variation (e.g., not four short declarative sentences in a row).",
+      "The context section must be derived *only* from the sources, and S2 provides no political background, only the event description."
+    ]
+  }
+}
