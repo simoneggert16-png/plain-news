@@ -1,9 +1,124 @@
 {
+  "meta": {
+    "outlets": [
+      "Axios",
+      "Times of India",
+      "The Jerusalem Post",
+      "The Kyiv Post"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-bolt-e4b"
+  },
   "slug": "chuck-schumer-retirement-announcement",
-  "status": "live",
-  "category": "politics",
-  "importance": 5,
   "topic": "Chuck Schumer Retirement Announcement",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Senatsmehrheitsführer Chuck Schumer bestätigt, dass er 2028 nicht um Neuwahl antreten wird, was einen Übergang in der demokratischen Führung auslöst.",
+      "title": "Chuck Schumer gibt Rücktritt bekannt"
+    },
+    "en": {
+      "dek": "Senate Majority Leader Chuck Schumer confirms he will not seek reelection in 2028, sparking a transition in Democratic leadership.",
+      "title": "Chuck Schumer Retirement Announcement"
+    },
+    "es": {
+      "dek": "El líder de la mayoría del Senado, Chuck Schumer, confirma que no buscará la reelección en 2028, lo que desencadena una transición en el liderazgo demócrata.",
+      "title": "Anuncio de jubilación de Chuck Schumer"
+    },
+    "fr": {
+      "dek": "Le chef de la majorité au Sénat, Chuck Schumer, confirme qu'il ne se présentera pas aux élections de 2028, ce qui déclenche une transition au sein du leadership démocrate.",
+      "title": "Annonce de retraite de Chuck Schumer"
+    },
+    "it": {
+      "dek": "Il leader della maggioranza al Senato, Chuck Schumer, conferma che non cercherà la rielezione nel 2028, innescando una transizione nella leadership democratica.",
+      "title": "Annuncio di pensionamento di Chuck Schumer"
+    },
+    "ja": {
+      "dek": "上院多数党指導者チャック・シューマーは2028年の再選に立候補しないことを確認し、民主党指導部に移行期をもたらす。",
+      "title": "チャック・シューマーの引退表明"
+    },
+    "ko": {
+      "dek": "상원 다수당 원내대표 척 슈머가 2028년 재선에 나서지 않을 것이라고 확인하며 민주당 지도부의 변화를 촉발했다.",
+      "title": "척 슈머 은퇴 발표"
+    },
+    "pt": {
+      "dek": "O Líder da Maioria do Senado, Chuck Schumer, confirma que não procurará a reeleição em 2028, desencadeando uma transição na liderança Democrata.",
+      "title": "Anúncio de Reforma de Chuck Schumer"
+    },
+    "zh": {
+      "dek": "参议院多数党领袖查克·舒默确认他不会在2028年寻求连任，引发民主党领导层的过渡。",
+      "title": "查克·舒默宣布退休"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1796555888000-dh4x",
+      "at": "2026-12-06T11:18:08.000Z",
+      "kind": "statement",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Chuck Schumer will not seek re-election in 2028",
+          "body": "Incoming Senate Majority Leader Chuck Schumer stated he will not seek re-election in 2028 according to Axios (2) and The New York Times (4). Fox News (0) reported Schumer will retire after nearly 50 years in Congress."
+        },
+        "de": {
+          "headline": "Chuck Schumer wird 2028 nicht zur Wiederwahl antreten",
+          "body": "Der künftige Senatsmehrheitsführer Chuck Schumer erklärte gegenüber Axios (2) und The New York Times (4), dass er 2028 nicht zur Wiederwahl antreten werde. Fox News (0) berichtete, Schumer werde nach fast 50 Jahren im Kongress in den Ruhestand gehen."
+        },
+        "fr": {
+          "headline": "Chuck Schumer ne se présentera pas aux élections en 2028",
+          "body": "Le futur chef de la majorité au Sénat, Chuck Schumer, a déclaré qu'il ne se présenterait pas aux élections de 2028, selon Axios (2) et The New York Times (4). Fox News (0) a rapporté que Schumer prendra sa retraite après près de 50 ans au Congrès."
+        },
+        "es": {
+          "headline": "Chuck Schumer no buscará la reelección en 2028",
+          "body": "El próximo líder de la mayoría del Senado, Chuck Schumer, declaró que no buscará la reelección en 2028, según Axios (2) y The New York Times (4). Fox News (0) informó que Schumer se retirará después de casi 50 años en el Congreso."
+        },
+        "it": {
+          "headline": "Chuck Schumer non cercherà la rielezione nel 2028",
+          "body": "Il futuro leader della maggioranza al Senato, Chuck Schumer, ha dichiarato che non cercherà la rielezione nel 2028, secondo Axios (2) e The New York Times (4). Fox News (0) ha riportato che Schumer si ritirerà dopo quasi 50 anni al Congresso."
+        },
+        "pt": {
+          "headline": "Chuck Schumer não procurará a reeleição em 2028",
+          "body": "O futuro Líder da Maioria do Senado, Chuck Schumer, declarou que não procurará a reeleição em 2028, segundo Axios (2) e The New York Times (4). A Fox News (0) reportou que Schumer se reformará após quase 50 anos no Congresso."
+        },
+        "zh": {
+          "headline": "查克·舒默不会在2028年寻求连任",
+          "body": "据Axios (2)和《纽约时报》(4)报道，即将上任的参议院多数党领袖查克·舒默表示，他不会在2028年寻求连任。福克斯新闻 (0) 报道称，舒默将在国会服务近50年后退休。"
+        },
+        "ja": {
+          "headline": "チャック・シューマーは2028年の再選を求めない",
+          "body": "Axios (2) および The New York Times (4) によると、次期上院多数党指導者であるチャック・シューマー氏は2028年の再選を求めない意向を表明した。Fox News (0) は、シューマー氏が議会で約50年勤務した後、引退するとの報道をしている。"
+        },
+        "ko": {
+          "headline": "척 슈머, 2028년 재선에 출마하지 않을 것",
+          "body": "액시스(2)와 뉴욕타임스(4)에 따르면 차기 상원 다수당 원내대표인 척 슈머는 2028년 재선에 출마하지 않을 것이라고 밝혔다. 폭스뉴스(0)는 슈머가 의회에서 거의 50년을 보낸 후 은퇴할 것이라고 보도했다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+          "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
+          "publishedAt": "2026-12-06T11:18:08.000Z"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "publishedAt": "2026-12-06T10:52:05.000Z"
+        },
+        {
+          "outlet": "New York Times",
+          "title": "A Timeline of Chuck Schumer’s Long Political Career",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+          "publishedAt": "2026-12-06T10:10:01.000Z"
+        }
+      ]
+    }
+  ],
+  "category": "politics",
   "keywords": [
     "chuck schumer",
     "senate",
@@ -13,61 +128,19 @@
     "congress",
     "leadership"
   ],
+  "seenUrls": [
+    "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
+    "https://thehill.com/policy/healthcare/6260596-democrats-probe-rfk-hhs/",
+    "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+    "https://www.jpost.com/american-politics/article-917256",
+    "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+    "https://timesofindia.indiatimes.com/city/srinagar/ladakh-autonomous-hill-development-council-election-results-2026-live-updates-congress-bjp/articleshow/136496220.cms"
+  ],
   "startedAt": "2026-12-06T10:46:00.363Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-06T10:46:00.363Z",
-  "articleSlug": null,
-  "sourceCount": 4,
+  "updatedAt": "2026-12-06T11:36:20.108Z",
+  "importance": 5,
   "wantsStats": true,
-  "updates": [],
-  "seenUrls": [],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Chuck Schumer Retirement Announcement",
-      "dek": "Senate Majority Leader Chuck Schumer confirms he will not seek reelection in 2028, sparking a transition in Democratic leadership."
-    },
-    "es": {
-      "title": "Anuncio de jubilación de Chuck Schumer",
-      "dek": "El líder de la mayoría del Senado, Chuck Schumer, confirma que no buscará la reelección en 2028, lo que desencadena una transición en el liderazgo demócrata."
-    },
-    "fr": {
-      "title": "Annonce de retraite de Chuck Schumer",
-      "dek": "Le chef de la majorité au Sénat, Chuck Schumer, confirme qu'il ne se présentera pas aux élections de 2028, ce qui déclenche une transition au sein du leadership démocrate."
-    },
-    "de": {
-      "title": "Chuck Schumer gibt Rücktritt bekannt",
-      "dek": "Senatsmehrheitsführer Chuck Schumer bestätigt, dass er 2028 nicht um Neuwahl antreten wird, was einen Übergang in der demokratischen Führung auslöst."
-    },
-    "it": {
-      "title": "Annuncio di pensionamento di Chuck Schumer",
-      "dek": "Il leader della maggioranza al Senato, Chuck Schumer, conferma che non cercherà la rielezione nel 2028, innescando una transizione nella leadership democratica."
-    },
-    "pt": {
-      "title": "Anúncio de Reforma de Chuck Schumer",
-      "dek": "O Líder da Maioria do Senado, Chuck Schumer, confirma que não procurará a reeleição em 2028, desencadeando uma transição na liderança Democrata."
-    },
-    "zh": {
-      "title": "查克·舒默宣布退休",
-      "dek": "参议院多数党领袖查克·舒默确认他不会在2028年寻求连任，引发民主党领导层的过渡。"
-    },
-    "ja": {
-      "title": "チャック・シューマーの引退表明",
-      "dek": "上院多数党指導者チャック・シューマーは2028年の再選に立候補しないことを確認し、民主党指導部に移行期をもたらす。"
-    },
-    "ko": {
-      "title": "척 슈머 은퇴 발표",
-      "dek": "상원 다수당 원내대표 척 슈머가 2028년 재선에 나서지 않을 것이라고 확인하며 민주당 지도부의 변화를 촉발했다."
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "Axios",
-      "Times of India",
-      "The Jerusalem Post",
-      "The Kyiv Post"
-    ]
-  }
+  "articleSlug": null,
+  "sourceCount": 3,
+  "seenHeadlines": []
 }
