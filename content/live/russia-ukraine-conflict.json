@@ -8,40 +8,129 @@
       "The Kyiv Post"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
   },
   "slug": "russia-ukraine-conflict",
   "topic": "Russia-Ukraine conflict",
   "status": "live",
   "article": {
     "slug": "russia-ukraine-conflict",
-    "updatedAt": "2026-12-06T06:48:31.697Z",
     "reason": "1 new update(s)",
     "locales": {
-      "en": {
-        "title": "Four killed in Russian missile and drone attacks across Ukraine",
-        "dek": "Russian strikes on Kyiv and Kaniv overnight killed four people, President Zelenskiy said.",
-        "facts": [
-          "Four people were killed by Russian attacks on Kyiv and Kaniv overnight and on Saturday morning, according to Ukrainian President Volodymyr Zelenskiy",
-          "Russian forces targeted power substations in the Kyiv and Dnipro regions during overnight strikes, according to France 24",
-          "Russian drone strikes hit Kyiv on 4 December, according to AFP and the New York Times",
-          "A fire killed five people at Russia's main nuclear weapons research centre in Sarov on 4 December, according to Euronews and EA WorldView"
-        ],
+      "de": {
+        "dek": "Russische Luftangriffe auf den Südosten der Ukraine und Kiew haben siebzehn Menschen das Leben gekostet, während die diplomatischen Spannungen wegen eines umstrittenen Protokolls eines Telefonats zunehmen.",
         "body": [
-          "Russian forces carried out a morning attack using ballistic and cruise missiles on the city of Kaniv in central Ukraine on Saturday, 5 December, according to The Kyiv Post. The strike damaged infrastructure and prompted authorities to halt traffic across the dam.",
-          "Missiles hit Kyiv and the town of Kaniv during the aerial assault overnight and on Saturday morning, killing four people, Ukrainian President Volodymyr Zelenskiy announced on Saturday, Dec. 5.",
-          "Russian drone strikes hit Kyiv on 4 December, according to AFP and the New York Times. The attacks damaged the city's opera house and resulted in the death of an 80-year-old orchestra member.",
-          "A fire killed five people at Russia's main nuclear weapons research centre in Sarov on 4 December, according to Euronews and EA WorldView. Officials at the Sarov site stated that the blaze poses no wider danger to the public, Euronews reported.",
-          "Russian forces targeted power substations in the Kyiv and Dnipro regions during overnight strikes, according to France 24. The Russian defense ministry stated that its forces also struck a cargo ship in the Black Sea that it alleged was transporting military equipment, as reported by France 24 and The Kyiv Post.",
-          "UK and French leaders have dismissed as fake a transcript purporting to show their leaders discussing plans to aid Ukraine, according to The Guardian and DW. Officials from both countries described the document as a crude attempt at disinformation and a smoke screen.",
-          "Russian Foreign Minister Sergei Lavrov stated that he had grounds to believe the transcript is authentic, though he provided no evidence, according to The Hindu and South China Morning Post.",
-          "Moscow summoned the French and British ambassadors on Thursday. Both France and Britain stated that an alleged transcript depicting a conversation between French President Emmanuel Macron and British Prime Minister Andy Burnham is fake, according to Al Jazeera and Dawn."
+          "Russische Streitkräfte starteten am Freitagabend einen Angriff mit 123 Drohnen, 25 Marschflugkörpern und ballistischen Raketen, wie Euronews berichtet. Die Angriffe auf den Südosten der Ukraine forderten fünf Todesopfer und 40 Verletzte.",
+          "Diese Angriffe folgten auf eine Reihe von Schlägen gegen Kiew und das Wasserkraftwerk Kaniw, bei denen laut Reuters und Anadolu Ajansı zwölf Menschen getötet wurden. Premierminister Serhij Korezkyj erklärte, die Anlage in Kaniw sei ein Hauptziel während des Angriffs gewesen.",
+          "Russische Drohnenangriffe trafen am 4. Dezember auch Kiew, beschädigten das Opernhaus der Stadt und töteten ein 80-jähriges Orchestermitglied, wie AFP und die New York Times berichteten. Unabhängig davon tötete eine düsengetriebene Drohne am 4. Dezember zwei Menschen in Merefa, berichtete die Kyiv Post.",
+          "Die diplomatischen Spannungen verschärften sich, nachdem Russland ein Protokoll veröffentlicht hatte, das angeblich ein Gespräch zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham über Hilfen für die Ukraine wiedergibt. Frankreich und Großbritannien wiesen das Dokument als plumpen Desinformationsversuch zurück, wie The Guardian und DW berichteten.",
+          "Russland bestellte am Donnerstag die Botschafter Frankreichs und Großbritanniens ein, um die Angelegenheit zu erörtern, während Frankreich seinerseits einen hochrangigen russischen Diplomaten in Paris einbestellte, um gegen das Dokument zu protestieren, wie Al Jazeera und Le Monde berichteten. Der russische Außenminister Sergei Lawrow erklärte, er habe Grund zu der Annahme, dass das Protokoll authentisch sei, lieferte jedoch keine Beweise, wie The Hindu und die South China Morning Post berichteten.",
+          "Unabhängig davon kamen bei einem Brand im wichtigsten russischen Forschungszentrum für Atomwaffen in Sarow fünf Menschen ums Leben, wie Euronews und EA WorldView meldeten. Beamte vor Ort erklärten, dass der Brand keine Gefahr für die Öffentlichkeit darstelle."
         ],
-        "context": "The military conflict between Russia and Ukraine involves regular aerial strikes on energy infrastructure, ballistic missile attacks on cities, and naval engagements in the Black Sea. Both nations maintain separate military strategies regarding power grid targets and maritime transport.",
+        "facts": [
+          "Bei russischen Angriffen auf den Südosten der Ukraine wurden am Freitagabend fünf Menschen getötet und 40 verletzt.",
+          "Laut Reuters kamen bei früheren Angriffen auf Kiew und Kaniw zwölf Menschen ums Leben.",
+          "Russland bestellte die Botschafter Frankreichs und Großbritanniens wegen eines umstrittenen Telefonprotokolls ein.",
+          "Großbritannien und Frankreich bezeichneten das Protokoll als plumpen Desinformationsversuch."
+        ],
+        "title": "Russische Raketen- und Drohnenangriffe fordern siebzehn Todesopfer in der Ukraine",
+        "context": "Der militärische Konflikt zwischen Russland und der Ukraine umfasst regelmäßige Luftangriffe auf die Energieinfrastruktur, ballistische Raketenangriffe auf Städte und Gefechte zur See. Beide Nationen verfolgen unterschiedliche militärische Strategien in Bezug auf Ziele im Stromnetz und den Seeverkehr."
+      },
+      "en": {
+        "dek": "Russian aerial strikes on southeastern Ukraine and Kyiv have resulted in seventeen deaths, while diplomatic tensions rise over a disputed phone call transcript.",
+        "body": [
+          "Russian forces launched an attack using 123 drones, 25 cruise missiles, and ballistic missiles on Friday night, according to Euronews. The strikes on southeastern Ukraine resulted in five deaths and left 40 people injured.",
+          "These attacks followed a series of strikes on Kyiv and the Kaniv hydroelectric power station that killed twelve people, according to Reuters and Anadolu Ajansı. Prime Minister Sergii Koretskyi stated that the Kaniv facility was a primary target during the assault.",
+          "Russian drone strikes also hit Kyiv on 4 December, damaging the city's opera house and killing an 80-year-old orchestra member, according to AFP and the New York Times. Separately, a jet-powered drone killed two people in Merefa on 4 December, The Kyiv Post reported.",
+          "Diplomatic tensions escalated after Russia released a transcript purporting to show French President Emmanuel Macron and British Prime Minister Andy Burnham discussing aid to Ukraine. France and the UK dismissed the document as a crude attempt at disinformation, according to The Guardian and DW.",
+          "Russia summoned the French and British ambassadors on Thursday to discuss the matter, while France also summoned a senior Russian diplomat in Paris to protest the document, according to Al Jazeera and Le Monde. Russian Foreign Minister Sergei Lavrov stated he had grounds to believe the transcript is authentic, though he provided no evidence, as reported by The Hindu and the South China Morning Post.",
+          "Separately, a fire killed five people at Russia's main nuclear weapons research centre in Sarov, according to Euronews and EA WorldView. Officials at the site stated that the blaze poses no wider danger to the public."
+        ],
+        "facts": [
+          "Five people were killed and 40 injured in Russian strikes on southeastern Ukraine on Friday night.",
+          "Twelve people were killed in earlier attacks on Kyiv and Kaniv, according to Reuters.",
+          "Russia summoned French and British ambassadors over a disputed transcript of a phone call.",
+          "The UK and France described the transcript as a crude attempt at disinformation."
+        ],
+        "title": "Russian missile and drone attacks kill seventeen across Ukraine",
+        "context": "The military conflict between Russia and Ukraine involves regular aerial strikes on energy infrastructure, ballistic missile attacks on cities, and naval engagements. Both nations maintain separate military strategies regarding power grid targets and maritime transport.",
         "imageCaption": ""
       }
     },
     "versions": [
+      {
+        "at": "2026-12-06T08:16:16.247Z",
+        "reason": "1 new update(s)",
+        "locales": {
+          "de": {
+            "dek": "Berichten zufolge kamen bei russischen Angriffen auf Kiew und Kaniw zwölf Menschen ums Leben, während internationale Führungspersönlichkeiten auf einen Termin für Friedensverhandlungen drängen.",
+            "body": [
+              "Bei russischen Angriffen auf die Ukraine kamen zwölf Menschen ums Leben; das Wasserkraftwerk Kaniw wurde laut Reuters und Anadolu Ajansı als primäres Ziel identifiziert. Premierminister Serhij Korezkyj erklärte, die Anlage sei ein Hauptziel während des Angriffs gewesen.",
+              "Russische Streitkräfte führten am Samstag, dem 5. Dezember, einen morgendlichen Angriff mit ballistischen Raketen und Marschflugkörpern auf die Stadt Kaniw durch, wie The Kyiv Post berichtete. Der Einschlag beschädigte die Infrastruktur und veranlasste die Behörden, den Verkehr über den Damm zu stoppen.",
+              "Zwei Menschen wurden getötet und 17 weitere verletzt, nachdem Russland Kiew mit ballistischen Raketen angegriffen hatte, so Audacy und die NZZ. Diese Angriffe folgten auf einen separaten Vorfall am Freitag, dem 4. Dezember, bei dem eine strahlgetriebene Drohne in Merefa zwei Menschen tötete, berichtete The Kyiv Post.",
+              "CIA-Direktor John Ratcliffe erklärte, dass Russland vor dem Frühjahr wahrscheinlich kein Abkommen zur Beendigung des Krieges in Betracht ziehen werde. Berichten von Der Spiegel und Reuters zufolge ist der Kreml bereit, den Kampf über den Winter fortzusetzen.",
+              "Europäische Verbündete und die Ukraine drängen Russland, einem Termin für Friedensgespräche zuzustimmen, wobei die NATO diese Initiative unterstützt, so The Defense Post. Unterdessen schätzten britische Geheimdienstmitarbeiter, dass seit Beginn der Invasion 600.000 russische Soldaten in der Ukraine gefallen sind, wie die Los Angeles Times und die Times of India berichteten.",
+              "Die diplomatischen Spannungen bleiben hoch nach einem Streit über ein angebliches Transkript eines Telefonats zwischen französischen und britischen Führungspersönlichkeiten. Beamte beider Länder bezeichneten das Dokument laut The Guardian und DW als plumpen Versuch der Desinformation."
+            ],
+            "facts": [
+              "Bei russischen Angriffen auf die Ukraine wurden laut Reuters und Anadolu Ajansı zwölf Menschen getötet.",
+              "CIA-Direktor John Ratcliffe erklärte, dass Russland vor dem Frühjahr wahrscheinlich nicht verhandeln werde.",
+              "Europäische Verbündete und die Ukraine drängen Russland, einem Termin für Friedensgespräche zuzustimmen.",
+              "Der britische Geheimdienst schätzt, dass seit Beginn der Invasion 600.000 russische Soldaten gefallen sind."
+            ],
+            "title": "Russische Raketen- und Drohnenangriffe fordern zwölf Todesopfer in der Ukraine",
+            "context": "Der militärische Konflikt zwischen Russland und der Ukraine umfasst regelmäßige Luftangriffe auf die Energieinfrastruktur, ballistische Raketenangriffe auf Städte und Gefechte zur See. Beide Nationen verfolgen unterschiedliche militärische Strategien in Bezug auf Ziele im Stromnetz und den Seeverkehr."
+          },
+          "en": {
+            "dek": "Russian strikes on Kyiv and Kaniv killed twelve people, according to reports, as international leaders urge a date for peace negotiations.",
+            "body": [
+              "Twelve people were killed in Russian attacks on Ukraine, with the Kaniv hydroelectric power station identified as a primary target, according to Reuters and Anadolu Ajansı. Prime Minister Sergii Koretskyi stated that the facility was a key objective during the assault.",
+              "Russian forces carried out a morning attack using ballistic and cruise missiles on the city of Kaniv on Saturday, 5 December, according to The Kyiv Post. The strike damaged infrastructure and prompted authorities to halt traffic across the dam.",
+              "Two people were killed and 17 others were wounded after Russia struck Kyiv with ballistic missiles, according to Audacy and NZZ. These strikes followed a separate incident on Friday, 4 December, where a jet-powered drone killed two people in Merefa, The Kyiv Post reported.",
+              "CIA Director John Ratcliffe stated that Russia is unlikely to consider a deal to end the war until the spring. According to reports from Der Spiegel and Reuters, the Kremlin is prepared to continue fighting throughout the winter.",
+              "European allies and Ukraine are urging Russia to agree on a date for peace talks, with NATO supporting the initiative, according to The Defense Post. Meanwhile, British intelligence officials estimated that 600,000 Russian troops have been killed in Ukraine since the invasion began, as reported by the Los Angeles Times and the Times of India.",
+              "Diplomatic tensions remain high following a dispute over a purported phone call transcript between French and British leaders. Officials from both countries described the document as a crude attempt at disinformation, according to The Guardian and DW."
+            ],
+            "facts": [
+              "Twelve people were killed in Russian attacks on Ukraine, according to Reuters and Anadolu Ajansı.",
+              "CIA Director John Ratcliffe stated that Russia is unlikely to negotiate before spring.",
+              "European allies and Ukraine are urging Russia to agree on a date for peace talks.",
+              "British intelligence estimates 600,000 Russian troops have been killed since the invasion began."
+            ],
+            "title": "Russian missile and drone attacks kill twelve across Ukraine",
+            "context": "The military conflict between Russia and Ukraine involves regular aerial strikes on energy infrastructure, ballistic missile attacks on cities, and naval engagements. Both nations maintain separate military strategies regarding power grid targets and maritime transport.",
+            "imageCaption": ""
+          }
+        }
+      },
+      {
+        "at": "2026-12-06T06:48:31.697Z",
+        "reason": "1 new update(s)",
+        "locales": {
+          "en": {
+            "dek": "Russian strikes on Kyiv and Kaniv overnight killed four people, President Zelenskiy said.",
+            "body": [
+              "Russian forces carried out a morning attack using ballistic and cruise missiles on the city of Kaniv in central Ukraine on Saturday, 5 December, according to The Kyiv Post. The strike damaged infrastructure and prompted authorities to halt traffic across the dam.",
+              "Missiles hit Kyiv and the town of Kaniv during the aerial assault overnight and on Saturday morning, killing four people, Ukrainian President Volodymyr Zelenskiy announced on Saturday, Dec. 5.",
+              "Russian drone strikes hit Kyiv on 4 December, according to AFP and the New York Times. The attacks damaged the city's opera house and resulted in the death of an 80-year-old orchestra member.",
+              "A fire killed five people at Russia's main nuclear weapons research centre in Sarov on 4 December, according to Euronews and EA WorldView. Officials at the Sarov site stated that the blaze poses no wider danger to the public, Euronews reported.",
+              "Russian forces targeted power substations in the Kyiv and Dnipro regions during overnight strikes, according to France 24. The Russian defense ministry stated that its forces also struck a cargo ship in the Black Sea that it alleged was transporting military equipment, as reported by France 24 and The Kyiv Post.",
+              "UK and French leaders have dismissed as fake a transcript purporting to show their leaders discussing plans to aid Ukraine, according to The Guardian and DW. Officials from both countries described the document as a crude attempt at disinformation and a smoke screen.",
+              "Russian Foreign Minister Sergei Lavrov stated that he had grounds to believe the transcript is authentic, though he provided no evidence, according to The Hindu and South China Morning Post.",
+              "Moscow summoned the French and British ambassadors on Thursday. Both France and Britain stated that an alleged transcript depicting a conversation between French President Emmanuel Macron and British Prime Minister Andy Burnham is fake, according to Al Jazeera and Dawn."
+            ],
+            "facts": [
+              "Four people were killed by Russian attacks on Kyiv and Kaniv overnight and on Saturday morning, according to Ukrainian President Volodymyr Zelenskiy",
+              "Russian forces targeted power substations in the Kyiv and Dnipro regions during overnight strikes, according to France 24",
+              "Russian drone strikes hit Kyiv on 4 December, according to AFP and the New York Times",
+              "A fire killed five people at Russia's main nuclear weapons research centre in Sarov on 4 December, according to Euronews and EA WorldView"
+            ],
+            "title": "Four killed in Russian missile and drone attacks across Ukraine",
+            "context": "The military conflict between Russia and Ukraine involves regular aerial strikes on energy infrastructure, ballistic missile attacks on cities, and naval engagements in the Black Sea. Both nations maintain separate military strategies regarding power grid targets and maritime transport.",
+            "imageCaption": ""
+          }
+        }
+      },
       {
         "at": "2026-12-06T00:13:50.228Z",
         "reason": "2 new update(s)",
@@ -500,7 +589,8 @@
           }
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-06T10:16:18.903Z"
   },
   "endedAt": null,
   "locales": {
@@ -543,62 +633,364 @@
   },
   "updates": [
     {
-      "id": "u-1796529559000-7t76",
-      "at": "2026-12-06T03:59:19.000Z",
-      "kind": "result",
+      "id": "u-1796551572000-d1yh",
+      "at": "2026-12-06T10:06:12.000Z",
+      "kind": "statement",
       "importance": 3,
       "locales": {
         "en": {
-          "headline": "CIA chief warns Russia may delay Ukraine peace talks until spring",
-          "body": "CIA Director John Ratcliffe said the Kremlin is poised to fight through the winter while Ukraine holds its ground. He added that Putin may be forced to negotiate only after winter. The assessment suggests Russia is unlikely to agree to a deal until spring."
-        },
-        "fr": {
-          "headline": "Le directeur de la CIA prévient que la Russie pourrait retarder les pourparlers de paix en Ukraine jusqu'au printemps",
-          "body": "Le directeur de la CIA, John Ratcliffe, a déclaré que le Kremlin était prêt à combattre tout l'hiver alors que l'Ukraine tient bon. Il a ajouté que Poutine pourrait être contraint de négocier uniquement après l'hiver. L'évaluation suggère que la Russie est peu susceptible d'accepter un accord avant le printemps."
-        },
-        "es": {
-          "headline": "El director de la CIA advierte que Rusia podría retrasar las conversaciones de paz en Ucrania hasta la primavera",
-          "body": "El director de la CIA, John Ratcliffe, afirmó que el Kremlin está preparado para luchar durante el invierno mientras Ucrania resiste. Añadió que Putin podría verse obligado a negociar solo después del invierno. El análisis sugiere que Rusia es poco probable que esté de acuerdo en un acuerdo hasta la primavera."
-        },
-        "it": {
-          "headline": "Il capo della CIA avverte: la Russia potrebbe posticipare i negoziati di pace in Ucraina fino alla primavera",
-          "body": "Il direttore della CIA John Ratcliffe ha affermato che il Cremlino è pronto a combattere attraverso l'inverno mentre l'Ucraina regge il colpo. Ha aggiunto che Putin potrebbe essere costretto a negoziare solo dopo l'inverno. La valutazione suggerisce che la Russia è improbabile che accetti un accordo fino alla primavera."
-        },
-        "zh": {
-          "headline": "中央情报局局长警告俄罗斯可能将乌克兰和平谈判推迟至春季",
-          "body": "中央情报局局长约翰·拉特克利夫表示，克里姆林宫准备在整个冬季继续作战，而乌克兰则坚守阵地。他补充说，普京可能只有在冬季结束后才被迫进行谈判。该评估表明，俄罗斯不太可能在春季之前同意达成协议。"
+          "headline": "CIA director says Russia may consider diplomacy after winter offensive",
+          "body": "CIA Director John Ratcliffe stated that Russian President Vladimir Putin could turn to diplomacy if the country's winter offensive fails. According to reports from Modern Diplomacy and The Kyiv Independent, the director indicated that Russia is unlikely to consider a peace deal before the spring."
         },
         "de": {
-          "headline": "CIA-Chef warnt: Russland könnte Friedensgespräche zur Ukraine bis zum Frühjahr verzögern",
-          "body": "CIA-Direktor John Ratcliffe sagte, der Kreml sei bereit, den Winter über weiterzukämpfen, während die Ukraine an ihren Positionen festhalte. Er fügte hinzu, Putin könne erst nach dem Winter zu Verhandlungen gezwungen sein. Die Einschätzung legt nahe, dass Russland voraussichtlich erst im Frühjahr einem Abkommen zustimmen wird."
+          "headline": "CIA-Direktor: Russland könnte nach Winteroffensive zu Diplomatie bereit sein",
+          "body": "CIA-Direktor John Ratcliffe erklärte, dass der russische Präsident Wladimir Putin zu diplomatischen Schritten übergehen könnte, sollte die Winteroffensive des Landes scheitern. Berichten von Modern Diplomacy und The Kyiv Independent zufolge deutete der Direktor an, dass Russland vor dem Frühjahr kaum ein Friedensabkommen in Betracht ziehen dürfte."
+        },
+        "it": {
+          "headline": "Il direttore della CIA afferma che la Russia potrebbe valutare la diplomazia dopo l'offensiva invernale",
+          "body": "Il direttore della CIA John Ratcliffe ha dichiarato che il presidente russo Vladimir Putin potrebbe aprirsi alla diplomazia qualora l'offensiva invernale del Paese dovesse fallire. Secondo quanto riportato da Modern Diplomacy e The Kyiv Independent, il direttore ha indicato che è improbabile che la Russia prenda in considerazione un accordo di pace prima della primavera."
+        },
+        "fr": {
+          "headline": "Le directeur de la CIA estime que la Russie pourrait envisager la diplomatie après son offensive hivernale",
+          "body": "Le directeur de la CIA, John Ratcliffe, a déclaré que le président russe Vladimir Poutine pourrait se tourner vers la diplomatie si l'offensive hivernale du pays échouait. Selon des rapports de Modern Diplomacy et du Kyiv Independent, le directeur a indiqué qu'il est peu probable que la Russie envisage un accord de paix avant le printemps."
+        },
+        "es": {
+          "headline": "El director de la CIA afirma que Rusia podría considerar la diplomacia tras la ofensiva invernal",
+          "body": "El director de la CIA, John Ratcliffe, declaró que el presidente ruso, Vladímir Putin, podría recurrir a la diplomacia si la ofensiva invernal del país fracasa. Según informes de Modern Diplomacy y The Kyiv Independent, el director indicó que es poco probable que Rusia considere un acuerdo de paz antes de la primavera."
+        },
+        "zh": {
+          "headline": "中情局局长称俄罗斯或在冬季攻势后考虑外交途径",
+          "body": "中情局局长约翰·拉特克利夫表示，如果俄罗斯的冬季攻势失败，俄罗斯总统弗拉基米尔·普京可能会转向外交途径。据《现代外交》和《基辅独立报》报道，该局长指出，俄罗斯在春季之前不太可能考虑和平协议。"
         },
         "ko": {
-          "headline": "CIA 국장, 러시아가 우크라이나 평화회담을 봄까지 미룰 수 있다고 경고",
-          "body": "존 래트클리프 CIA 국장은 우크라이나가 버티는 가운데 크렘린이 겨울 내내 전투를 이어갈 태세라고 말했다. 그는 푸틴이 겨울이 지난 뒤에야 협상에 나설 수밖에 없을 것이라고 덧붙였다. 이런 평가는 러시아가 봄이 되어서야 합의에 동의할 가능성이 크다는 점을 시사한다."
+          "headline": "CIA 국장, 러시아 겨울 공세 실패 시 외교 고려 가능성 시사",
+          "body": "존 랫클리프 CIA 국장은 블라디미르 푸틴 러시아 대통령이 겨울 공세가 실패할 경우 외교적 해법을 모색할 가능성이 있다고 밝혔다. 모던 디플로머시와 키이우 인디펜던트의 보도에 따르면, 랫클리프 국장은 러시아가 봄 이전에는 평화 협상을 고려할 가능성이 낮다고 언급했다."
         },
         "ja": {
-          "headline": "CIA長官、ロシアがウクライナ和平協議を春まで先延ばしする可能性があると警告",
-          "body": "CIAのジョン・ラトクリフ長官は、クレムリンが冬の間も戦い続ける構えで、ウクライナは持ちこたえていると述べた。プーチン氏は冬が明けた後にしか交渉を余儀なくされない可能性があると付け加えた。この評価は、ロシアが春まで合意に応じる可能性が低いことを示唆している。"
+          "headline": "CIA長官、ロシアは冬季攻勢後に外交を検討する可能性を示唆",
+          "body": "CIAのジョン・ラトクリフ長官は、ロシアのウラジーミル・プーチン大統領が冬季攻勢に失敗した場合、外交に転じる可能性があると述べた。モダン・ディプロマシーおよびキーウ・インディペンデントの報道によると、同長官は、ロシアが春になる前に和平合意を検討する可能性は低いとの見方を示した。"
         },
         "pt": {
-          "headline": "Chefe da CIA adverte que a Rússia pode adiar conversações de paz sobre a Ucrânia até à primavera",
-          "body": "O diretor da CIA, John Ratcliffe, afirmou que o Kremlin está preparado para continuar a lutar durante o inverno, enquanto a Ucrânia mantém as suas posições. Acrescentou que Putin poderá ser forçado a negociar apenas após o inverno. Esta avaliação sugere que é improvável que a Rússia aceite um acordo antes da primavera."
+          "headline": "Diretor da CIA diz que a Rússia poderá considerar a diplomacia após a ofensiva de inverno",
+          "body": "O diretor da CIA, John Ratcliffe, afirmou que o presidente russo, Vladimir Putin, poderá recorrer à diplomacia caso a ofensiva de inverno do país fracasse. Segundo relatos da Modern Diplomacy e do The Kyiv Independent, o diretor indicou que é improvável que a Rússia considere um acordo de paz antes da primavera."
         }
       },
       "sources": [
         {
-          "outlet": "Dawn",
-          "title": "Pakistan and the global order",
+          "outlet": "Modern Diplomacy",
+          "title": "CIA Chief: Russia Unlikely to Consider Ukraine Peace Deal Before Spring",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX1R1eDRFaG9lNk5rOHRicDNMVkI3UExwQjhVX25WWTUxSWE0akFRRV91enZIWFlxMVlTSVpocFN0TjB5MmwwZ1lqZ3ZwdGdjN3ZiUzZQbzBPbWdEQkRYUnF3VHctWEtRUi1scG9yYTJHaGRfM1JjSXBJWFpQSHhvbUVZcmZBOE5iUXFMeFRrT3FmMjNZcEpKNHI1RzNlMWFqYjEzR2R4LUFieFdLTEE?oc=5",
+          "publishedAt": "2026-12-06T10:06:12.000Z"
+        },
+        {
+          "outlet": "The Kyiv Independent",
+          "title": "Putin could turn to diplomacy if Russia's winter offensive fails, CIA director says",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFVTNkM2YTlXbFdQcDBqeDVsS1VRRnRjMkdISHFaTkFzZnJIVEZoVGFIQ0RjYk5tS0pEWGt5RFZnNFdiQnVjUTMyUERMZ09KWXR5Z2ZwMGxzTHFfTFJNMlBkRGcwZjFrVXNYRTRsd2d0eUJGYWhaTVlZUVNYZHBkaUdVdlNWUEthRllkYVR3N3pNYXhXYkZlanZoaEVNQ2VKcFM2WllTbVpBdmJySk5j?oc=5",
+          "publishedAt": "2026-12-06T09:54:15.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T09:38:24.000Z",
+      "id": "u-1796549904000-c979",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Russische Streitkräfte haben in der Nacht zum Freitag einen Angriff mit 123 Drohnen, 25 Marschflugkörpern und ballistischen Raketen gestartet, wie Euronews berichtet. Bei den Angriffen auf die Südostukraine wurden fünf Menschen getötet und 40 verletzt.",
+          "headline": "Fünf Tote bei russischen Angriffen auf die Südostukraine"
+        },
+        "en": {
+          "body": "Russian forces launched an attack using 123 drones, 25 cruise missiles, and ballistic missiles on Friday night, according to Euronews. Five people were killed and 40 were injured in the strikes on southeastern Ukraine.",
+          "headline": "Five killed in Russian strikes on southeastern Ukraine"
+        },
+        "es": {
+          "body": "Las fuerzas rusas lanzaron un ataque con 123 drones, 25 misiles de crucero y misiles balísticos la noche del viernes, según Euronews. Cinco personas murieron y 40 resultaron heridas en los ataques contra el sureste de Ucrania.",
+          "headline": "Cinco muertos en ataques rusos en el sureste de Ucrania"
+        },
+        "fr": {
+          "body": "Les forces russes ont lancé une attaque à l'aide de 123 drones, 25 missiles de croisière et des missiles balistiques vendredi soir, selon Euronews. Cinq personnes ont été tuées et 40 blessées lors de ces frappes dans le sud-est de l'Ukraine.",
+          "headline": "Cinq morts dans des frappes russes dans le sud-est de l'Ukraine"
+        },
+        "it": {
+          "body": "Le forze russe hanno lanciato un attacco utilizzando 123 droni, 25 missili da crociera e missili balistici nella notte di venerdì, secondo quanto riportato da Euronews. Cinque persone sono rimaste uccise e 40 ferite negli attacchi nel sud-est dell'Ucraina.",
+          "headline": "Cinque morti negli attacchi russi nel sud-est dell'Ucraina"
+        },
+        "ja": {
+          "body": "ユーロニュースによると、ロシア軍は金曜夜、ドローン123機、巡航ミサイル25発、および弾道ミサイルを使用した攻撃を行った。このウクライナ南東部への攻撃により、5人が死亡、40人が負傷した。",
+          "headline": "ウクライナ南東部へのロシア軍攻撃で5人死亡"
+        },
+        "ko": {
+          "body": "유로뉴스에 따르면 금요일 밤 러시아군이 드론 123대, 순항 미사일 25대, 탄도 미사일을 동원해 공격을 감행했다. 이번 우크라이나 남동부 공습으로 5명이 사망하고 40명이 부상을 입었다.",
+          "headline": "러시아의 우크라이나 남동부 공습으로 5명 사망"
+        },
+        "pt": {
+          "body": "As forças russas lançaram um ataque utilizando 123 drones, 25 mísseis de cruzeiro e mísseis balísticos na noite de sexta-feira, segundo a Euronews. Cinco pessoas morreram e 40 ficaram feridas nos ataques ao sudeste da Ucrânia.",
+          "headline": "Cinco mortos em ataques russos no sudeste da Ucrânia"
+        },
+        "zh": {
+          "body": "据欧洲新闻台报道，俄罗斯军队于周五晚间发动袭击，动用了123架无人机、25枚巡航导弹及弹道导弹。此次针对乌克兰东南部的袭击造成5人死亡，40人受伤。",
+          "headline": "俄罗斯袭击乌克兰东南部致五人死亡"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+          "outlet": "Euronews",
+          "publishedAt": "2026-12-06T09:38:24.000Z"
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92183",
+          "title": "CIA Chief Says Putin Unlikely to Seek Peace Before Spring",
+          "outlet": "The Kyiv Post",
+          "publishedAt": "2026-12-06T08:16:00.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-06T08:13:55.000Z",
+      "id": "u-1796544835000-x97q",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Israel hat erklärt, dass seine Streitkräfte Nafez Sabih, den Leiter des militärischen Flügels der Hamas, bei einem nächtlichen Angriff im Gazastreifen getötet haben. Nach Angaben der israelischen Streitkräfte (IDF) wurde der Angriff durchgeführt, um die von ihm ausgehende Bedrohung zu beseitigen. Palästinensischen Medienberichten zufolge wurden bei dem auf den Hamas-Militärchef zielenden Angriff vier Menschen getötet, während Euronews anmerkte, dass er der fünfte Chef des militärischen Flügels der Hamas ist, der seit Beginn des Krieges im Oktober 2023 ins Visier genommen wurde.",
+          "headline": "Israel gibt Tötung von Hamas-Militärchef Nafez Sabih bei Angriff im Gazastreifen bekannt"
+        },
+        "en": {
+          "body": "Israel stated that its forces killed Nafez Sabih, who was the head of Hamas's military wing, during an overnight strike in Gaza. According to the IDF, the strike was carried out to remove the threat he posed. Palestinian media reported that four people were killed in the strike targeting the Hamas military head, while Euronews noted he is the fifth Hamas military wing chief targeted since the war began in October 2023.",
+          "headline": "Israel says it killed Hamas military wing head Nafez Sabih in Gaza strike"
+        },
+        "es": {
+          "body": "Israel declaró que sus fuerzas mataron a Nafez Sabih, que era el jefe del ala militar de Hamás, durante un bombardeo nocturno en Gaza. Según las Fuerzas de Defensa de Israel (FDI), el ataque se llevó a cabo para eliminar la amenaza que suponía. Los medios palestinos informaron de que cuatro personas murieron en el ataque dirigido contra el jefe militar de Hamás, mientras que Euronews señaló que es el quinto jefe del ala militar de Hamás atacado desde el inicio de la guerra en octubre de 2023.",
+          "headline": "Israel afirma haber matado a Nafez Sabih, jefe del ala militar de Hamás, en un bombardeo en Gaza"
+        },
+        "fr": {
+          "body": "Israël a déclaré que ses forces avaient tué Nafez Sabih, chef de la branche militaire du Hamas, lors d'une frappe nocturne à Gaza. Selon l'armée israélienne, cette frappe a été menée pour éliminer la menace qu'il représentait. Des médias palestiniens ont rapporté que quatre personnes ont été tuées lors de cette frappe ciblant le responsable militaire du Hamas, tandis qu'Euronews a souligné qu'il s'agit du cinquième chef de la branche militaire du Hamas visé depuis le début de la guerre en octobre 2023.",
+          "headline": "Israël affirme avoir tué Nafez Sabih, chef de la branche militaire du Hamas, lors d'une frappe à Gaza"
+        },
+        "it": {
+          "body": "Israele ha dichiarato che le sue forze hanno ucciso Nafez Sabih, capo dell'ala militare di Hamas, durante un attacco notturno a Gaza. Secondo le forze armate israeliane (Idf), il raid è stato condotto per eliminare la minaccia da lui rappresentata. I media palestinesi hanno riferito che quattro persone sono rimaste uccise nell'attacco mirato al dirigente militare di Hamas, mentre Euronews ha osservato che si tratta del quinto capo dell'ala militare di Hamas preso di mira dall'inizio della guerra nell'ottobre 2023.",
+          "headline": "Israele afferma di aver ucciso Nafez Sabih, capo dell'ala militare di Hamas, in un raid a Gaza"
+        },
+        "ja": {
+          "body": "イスラエルは、ガザ地区で夜間に実施した空爆により、ハマスの軍事部門の指導者であるナフェズ・サビフ氏を殺害したと発表した。イスラエル国防軍（IDF）によると、この空爆は同氏がもたらす脅威を取り除くために実行されたという。パレスチナのメディアは、ハマスの軍事指導者を狙ったこの空爆で4人が死亡したと報じており、ユーロニュースは、同氏が2023年10月の開戦以降に標的となったハマス軍事部門の指導者としては5人目になると伝えている。",
+          "headline": "イスラエル、ガザ空爆でハマス軍事部門の指導者ナフェズ・サビフ氏を殺害と発表"
+        },
+        "ko": {
+          "body": "이스라엘은 가자 지구를 겨냥한 야간 공습 중 하마스 군사 조직의 책임자인 나페즈 사비히를 사살했다고 밝혔다. 이스라엘군(IDF)에 따르면 이번 공습은 그가 제기한 위협을 제거하기 위해 감행됐다. 팔레스타인 매체들은 하마스 군사 지도자를 겨냥한 이번 공습으로 4명이 사망했다고 보도했으며, 유로뉴스(Euronews)는 그가 2023년 10월 전쟁 발발 이후 표적이 된 다섯 번째 하마스 군사 조직 책임자라고 전했다.",
+          "headline": "이스라엘, 가자 지구 공습으로 하마스 군사 조직 책임자 나페즈 사비히 사살했다고 밝혀"
+        },
+        "pt": {
+          "body": "Israel afirmou que as suas forças mataram Nafez Sabih, que era o chefe da ala militar do Hamas, durante um ataque noturno em Gaza. De acordo com as FDI, o ataque foi realizado para eliminar a ameaça que ele representava. Os meios de comunicação palestinianos noticiaram que quatro pessoas morreram no ataque visando o chefe militar do Hamas, enquanto a Euronews assinalou que ele é o quinto chefe da ala militar do Hamas a ser visado desde o início da guerra em outubro de 2023.",
+          "headline": "Israel diz ter morto Nafez Sabih, chefe da ala militar do Hamas, em ataque em Gaza"
+        },
+        "zh": {
+          "body": "以色列表示，其部队在对加沙的一场夜间空袭中打死了哈马斯军事翼负责人纳费兹·萨比赫（Nafez Sabih）。据以色列国防军称，此次空袭旨在消除他构成的威胁。巴勒斯坦媒体报道称，针对这名哈马斯军事负责人的空袭造成四人死亡，欧洲新闻台（Euronews）则指出，他是自2023年10月战争爆发以来遭到定点清除的第五位哈马斯军事翼负责人。",
+          "headline": "以色列称在加沙空袭中打死哈马斯军事翼负责人纳费兹·萨比赫"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "outlet": "BBC",
+          "publishedAt": "2026-12-06T08:13:55.000Z"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+          "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "outlet": "Euronews",
+          "publishedAt": "2026-12-06T07:39:22.000Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTlqcTdhMEZZa3g0azBWaHdwZUViUjlab2c4OEptZk1ENXRuYUZlOG42VWpuZGJhUFpmRHFWQmM2MkNrREkzNWdfd1p1TmRzcGJfdW83d0J0UmltM3BjN2w5c0d3UWZONDM3SWc4d1l6RDhSM2tKVVgtaTRTZEE3bFJoQWJnTzJpVnVUREMzMExRM0NwTXVVTHhpeC1uTU1TN1hwOFo2WmpJS2t3bF82bEo2TC05ekR6Y0Q5R3dhbTk5ZWRnZENubDNn?oc=5",
+          "title": "Latest chief of Hamas’s military wing killed in Gaza strike, Palestinian media reports",
+          "outlet": "The Times of Israel",
+          "publishedAt": "2026-12-06T07:29:33.000Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZjRVa2J0TEVZMEpQTl9kYW5sTlU4UFRNTXZTTzl0eDFjUThNUUVrSEZHRVNBeEQwZUNJR1o1R3pROTQ1MEpxR0ZKRHpKSXlXLXR4bFJKaG5tcGRLRlZLMlVUYzAtLTJiNW42V0lsa05aLTJlblVKM09xMFZERDdtajlHb1NpWVg1VnNGa01CY1lXRVhQSWhqclRFY1MzeVQwai05ZVZOcXZ1V3hBeHZCSGRFMk5uMzk4b0o3aU9lZTd2azJqck5kd3hRbmhHNW91?oc=5",
+          "title": "4 killed in overnight Gaza strike targeting Hamas military head — Palestinian media reports",
+          "outlet": "The Times of Israel",
+          "publishedAt": "2026-12-06T06:32:14.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-06T07:02:00.000Z",
+      "id": "u-1796540520000-jb69",
+      "kind": "statement",
+      "locales": {
+        "de": {
+          "body": "CIA-Direktor John Ratcliffe erklärte, dass Russland wahrscheinlich nicht bis zum Frühling bereit sein wird, ein Abkommen zum Ende des Krieges in der Ukraine in Betracht zu ziehen. Berichten von Der Spiegel und Reuters zufolge ist der Kreml bereit, den Kampf den gesamten Winter fortzusetzen.",
+          "headline": "CIA-Direktor John Ratcliffe: Russland wird vor dem Frühling wahrscheinlich nicht verhandeln"
+        },
+        "en": {
+          "body": "CIA Director John Ratcliffe stated that Russia is unlikely to consider a deal to end the war in Ukraine until the spring. According to reports from Der Spiegel and Reuters, the Kremlin is prepared to continue fighting throughout the winter.",
+          "headline": "CIA Director John Ratcliffe says Russia unlikely to negotiate before spring"
+        },
+        "es": {
+          "body": "El director de la CIA, John Ratcliffe, declaró que es poco probable que Rusia considere un acuerdo para poner fin a la guerra en Ucrania hasta la primavera. Según informes de Der Spiegel y Reuters, el Kremlin está preparado para continuar luchando durante todo el invierno.",
+          "headline": "El director de la CIA, John Ratcliffe, dice que es poco probable que Rusia negocie antes de la primavera"
+        },
+        "fr": {
+          "body": "Le directeur de la CIA John Ratcliffe a déclaré que la Russie ne considérerait probablement pas un accord pour mettre fin à la guerre en Ukraine avant le printemps. Selon des rapports du Der Spiegel et de Reuters, le Kremlin est prêt à continuer les combats tout au long de l'hiver.",
+          "headline": "Le directeur de la CIA John Ratcliffe estime que la Russie ne négociera probablement pas avant le printemps"
+        },
+        "it": {
+          "body": "Il direttore della CIA John Ratcliffe ha dichiarato che è improbabile che la Russia consideri un accordo per porre fine alla guerra in Ucraina prima della primavera. Secondo rapporti di Der Spiegel e Reuters, il Cremlino è pronto a continuare i combattimenti durante tutto l'inverno.",
+          "headline": "Il direttore della CIA John Ratcliffe dice che la Russia improbabile negoziare prima della primavera"
+        },
+        "ja": {
+          "body": "CIA長官のジョン・ラトクリフは、ロシアが冬季まで戦闘を続ける用意があるとの報道がある中、ウクライナ戦争の終結に向けた交渉は春まで行われない可能性が高いと述べた。デア・スピーゲルとロイターの報道によれば、クリミアは冬季を通じて戦闘を継続する準備ができているという。",
+          "headline": "CIA長官ジョン・ラトクリフ「ロシアは春までウクライナ戦争の交渉をしない可能性」"
+        },
+        "ko": {
+          "body": "존 래틀리프 CIA 국장은 러시아가 봄이 되어서야 우크라이나 전쟁 종식을 위한 합의를 고려할 가능성이 높다고 말했다. 데어 슈피겔과 로이터 보도에 따르면, 크렘린은 겨울 내내 전투를 계속할 준비가 되어 있다.",
+          "headline": "존 래틀리프 CIA 국장, 러시아가 봄 이전에 협상에 나설 가능성 낮다고 밝혀"
+        },
+        "pt": {
+          "body": "O diretor da CIA, John Ratcliffe, afirmou que a Rússia dificilmente considerará um acordo para pôr fim à guerra na Ucrânia antes da primavera. Segundo notícias da Der Spiegel e da Reuters, o Kremlin está preparado para continuar a combater durante todo o inverno.",
+          "headline": "Diretor da CIA John Ratcliffe diz que a Rússia dificilmente negociará antes da primavera"
+        },
+        "zh": {
+          "body": "中情局局长拉特克利夫表示，俄罗斯在春季前不太可能考虑结束乌克兰战争的协议。据《德意志周报》和路透社报道，克里姆林宫准备在冬季继续作战。",
+          "headline": "中情局局长拉特克利夫称：俄罗斯在春季前不太可能谈判"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
+          "title": "Russland-Ukraine-Krieg: John Ratcliffe glaubt offenbar nicht an baldigen Friedenswillen Putins",
+          "outlet": "Der Spiegel",
+          "publishedAt": "2026-12-06T07:02:00.000Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "outlet": "Reuters",
+          "publishedAt": "2026-12-06T02:08:10.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-06T06:23:21.000Z",
+      "id": "u-1796538201000-ktzs",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Europäische Verbündete und die Ukraine drängen Russland, sich auf ein Datum für Friedensgespräche zu einigen, wobei die NATO die Initiative unterstützt. The Defense Post berichtet: Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche. France 24 berichtet, dass die rechtspopulistische französische Präsidentschaftskandidatin Marine Le Pen am Sonntag auf dem Jahrestreffen der regierenden Partei Brüder Italiens der italienischen Ministerpräsidentin Giorgia Meloni in Rom sprechen wird, um künftige Allianzen aufzubauen.",
+          "headline": "Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche"
+        },
+        "en": {
+          "body": "European allies and Ukraine are urging Russia to agree on a date for peace talks, with NATO supporting the initiative. The Defense Post reports Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks. France 24 reports French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances.",
+          "headline": "Europe, NATO, Ukraine urge Russia to agree date for peace talks"
+        },
+        "es": {
+          "body": "Aliados europeos y Ucrania instan a Rusia a acordar una fecha para conversaciones de paz, con la OTAN apoyando la iniciativa. El Defense Post informa que Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz. France 24 informa que la candidata francesa a la presidencia, Marine Le Pen, está prevista para abordar una reunión anual del Partido Hermanos de Italia de la primera ministra Giorgia Meloni en Roma el domingo, con el objetivo de construir alianzas futuras.",
+          "headline": "Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz"
+        },
+        "fr": {
+          "body": "Les alliés européens et l'Ukraine pressent la Russie d'accorder une date aux pourparlers de paix, l'OTAN soutenant l'initiative. Le Defence Post rapporte que l'Europe, l'OTAN et l'Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix. France 24 rapporte que la candidate d'extrême droite présidentielle française Marine Le Pen doit s'adresser à une réunion annuelle du parti italien Frères d'Italie de la Première ministre Giorgia Meloni à Rome dimanche, dans le but de construire de futurs alliances.",
+          "headline": "Europe, OTAN, Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix"
+        },
+        "it": {
+          "body": "Alleati europei e l'Ucraina chiedono a Mosca di concordare una data per i negoziati di pace, con il sostegno della NATO. Il Defense Post riporta: Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace. France 24 riporta che Marine Le Pen, candidata di estrema destra alle presidenziali francesi, è attesa a Roma domenica per un incontro annuale del partito di Fratelli d'Italia di Giorgia Meloni, al fine di costruire alleanze future.",
+          "headline": "Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace"
+        },
+        "ja": {
+          "body": "欧州の同盟国とウクライナはロシアに対し、和平協議の日程に合意するよう促しており、NATOがこの動きを支持している。The Defense Postは「欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す」と報じた。France 24によると、フランスの極右大統領候補マリーヌ・ルペンは日曜日にローマで、イタリアのジョルジャ・メローニ首相が率いる与党「イタリアの同胞」の年次集会で演説する予定で、将来の連携構築を目指している。",
+          "headline": "欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す"
+        },
+        "ko": {
+          "body": "유럽 동맹국과 우크라이나는 NATO의 지지를 받으며 러시아에 평화 회담 날짜 합의를 촉구하고 있다. 디펜스 포스트는 유럽, NATO, 우크라이나가 러시아에 평화 회담 날짜 합의를 촉구한다고 보도했다. 프랑스 24는 프랑스 극우 대통령 후보 마린 르펜이 일요일 로마에서 이탈리아 총리 조르자 멜로니가 이끄는 '이탈리아의 형제들'당 연례 모임에서 연설하며 향후 동맹 구축을 모색할 것이라고 보도했다.",
+          "headline": "유럽, NATO, 우크라이나, 러시아에 평화 회담 날짜 합의 촉구"
+        },
+        "pt": {
+          "body": "Aliados europeus e Ucrânia instam a Rússia a acordar uma data para negociações de paz, com o apoio da NATO à iniciativa. O Defense Post reporta: Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz. A France 24 reporta que a candidata presidencial de extrema-direita francesa, Marine Le Pen, deve dirigir-se a um encontro anual do partido governante italianos, Brothers of Italy, da Primeira-Ministra Giorgia Meloni, em Roma, no domingo, procurando construir futuras alianças.",
+          "headline": "Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz"
+        },
+        "zh": {
+          "body": "欧洲盟友和乌克兰正敦促俄罗斯商定和谈日期，北约对此表示支持。《防务邮报》报道称，欧洲、北约、乌克兰敦促俄罗斯商定和谈日期。法国24报道，法国极右翼总统候选人玛丽娜·勒庞将于周日在罗马出席意大利总理焦尔吉娅·梅洛尼领导的执政党意大利兄弟党年度集会并发表讲话，意在建立未来联盟。",
+          "headline": "欧洲、北约、乌克兰敦促俄罗斯商定和谈日期"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4c9IBpwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4cw?oc=5",
+          "title": "Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks",
+          "outlet": "The Defense Post",
+          "publishedAt": "2026-12-06T05:18:58.000Z"
+        },
+        {
+          "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+          "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+          "outlet": "France 24",
+          "publishedAt": "2026-12-06T06:23:21.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-06T03:59:19.000Z",
+      "id": "u-1796529559000-7t76",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "CIA-Direktor John Ratcliffe sagte, der Kreml sei bereit, den Winter über weiterzukämpfen, während die Ukraine an ihren Positionen festhalte. Er fügte hinzu, Putin könne erst nach dem Winter zu Verhandlungen gezwungen sein. Die Einschätzung legt nahe, dass Russland voraussichtlich erst im Frühjahr einem Abkommen zustimmen wird.",
+          "headline": "CIA-Chef warnt: Russland könnte Friedensgespräche zur Ukraine bis zum Frühjahr verzögern"
+        },
+        "en": {
+          "body": "CIA Director John Ratcliffe said the Kremlin is poised to fight through the winter while Ukraine holds its ground. He added that Putin may be forced to negotiate only after winter. The assessment suggests Russia is unlikely to agree to a deal until spring.",
+          "headline": "CIA chief warns Russia may delay Ukraine peace talks until spring"
+        },
+        "es": {
+          "body": "El director de la CIA, John Ratcliffe, afirmó que el Kremlin está preparado para luchar durante el invierno mientras Ucrania resiste. Añadió que Putin podría verse obligado a negociar solo después del invierno. El análisis sugiere que Rusia es poco probable que esté de acuerdo en un acuerdo hasta la primavera.",
+          "headline": "El director de la CIA advierte que Rusia podría retrasar las conversaciones de paz en Ucrania hasta la primavera"
+        },
+        "fr": {
+          "body": "Le directeur de la CIA, John Ratcliffe, a déclaré que le Kremlin était prêt à combattre tout l'hiver alors que l'Ukraine tient bon. Il a ajouté que Poutine pourrait être contraint de négocier uniquement après l'hiver. L'évaluation suggère que la Russie est peu susceptible d'accepter un accord avant le printemps.",
+          "headline": "Le directeur de la CIA prévient que la Russie pourrait retarder les pourparlers de paix en Ukraine jusqu'au printemps"
+        },
+        "it": {
+          "body": "Il direttore della CIA John Ratcliffe ha affermato che il Cremlino è pronto a combattere attraverso l'inverno mentre l'Ucraina regge il colpo. Ha aggiunto che Putin potrebbe essere costretto a negoziare solo dopo l'inverno. La valutazione suggerisce che la Russia è improbabile che accetti un accordo fino alla primavera.",
+          "headline": "Il capo della CIA avverte: la Russia potrebbe posticipare i negoziati di pace in Ucraina fino alla primavera"
+        },
+        "ja": {
+          "body": "CIAのジョン・ラトクリフ長官は、クレムリンが冬の間も戦い続ける構えで、ウクライナは持ちこたえていると述べた。プーチン氏は冬が明けた後にしか交渉を余儀なくされない可能性があると付け加えた。この評価は、ロシアが春まで合意に応じる可能性が低いことを示唆している。",
+          "headline": "CIA長官、ロシアがウクライナ和平協議を春まで先延ばしする可能性があると警告"
+        },
+        "ko": {
+          "body": "존 래트클리프 CIA 국장은 우크라이나가 버티는 가운데 크렘린이 겨울 내내 전투를 이어갈 태세라고 말했다. 그는 푸틴이 겨울이 지난 뒤에야 협상에 나설 수밖에 없을 것이라고 덧붙였다. 이런 평가는 러시아가 봄이 되어서야 합의에 동의할 가능성이 크다는 점을 시사한다.",
+          "headline": "CIA 국장, 러시아가 우크라이나 평화회담을 봄까지 미룰 수 있다고 경고"
+        },
+        "pt": {
+          "body": "O diretor da CIA, John Ratcliffe, afirmou que o Kremlin está preparado para continuar a lutar durante o inverno, enquanto a Ucrânia mantém as suas posições. Acrescentou que Putin poderá ser forçado a negociar apenas após o inverno. Esta avaliação sugere que é improvável que a Rússia aceite um acordo antes da primavera.",
+          "headline": "Chefe da CIA adverte que a Rússia pode adiar conversações de paz sobre a Ucrânia até à primavera"
+        },
+        "zh": {
+          "body": "中央情报局局长约翰·拉特克利夫表示，克里姆林宫准备在整个冬季继续作战，而乌克兰则坚守阵地。他补充说，普京可能只有在冬季结束后才被迫进行谈判。该评估表明，俄罗斯不太可能在春季之前同意达成协议。",
+          "headline": "中央情报局局长警告俄罗斯可能将乌克兰和平谈判推迟至春季"
+        }
+      },
+      "sources": [
+        {
           "url": "https://www.dawn.com/news/2049387/pakistan-and-the-global-order",
+          "title": "Pakistan and the global order",
+          "outlet": "Dawn",
           "publishedAt": "2026-12-06T03:59:19.000Z"
         },
         {
-          "outlet": "CNA",
-          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
           "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "outlet": "CNA",
           "publishedAt": "2026-12-06T02:27:00.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-12-06T00:00:00.000Z",
@@ -633,13 +1025,13 @@
           "body": "영국은 러시아가 내년에 유럽 전역에 분열을 조성하고 민주주의를 약화시키기 위해 무기화된 거짓말을 대량으로 쏟아부을 것으로 예상한다. 스카이뉴스에 따르면, MI6 수장은 이것이 AI로 증폭된 허위 사실을 활용한 전략의 일환이라고 밝혔다.",
           "headline": "MI6 수장, 선거 앞두고 러시아의 AI 기반 허위정보 공세 경고"
         },
+        "pt": {
+          "body": "O Reino Unido prevê que a Rússia lance no próximo ano uma vaga de mentiras instrumentalizadas para criar divisão e minar as democracias em toda a Europa. Segundo a Sky News, o chefe do MI6 afirmou que esta iniciativa faz parte de uma estratégia que recorre a falsidades potenciadas por inteligência artificial.",
+          "headline": "Chefe do MI6 alerta para desinformação russa impulsionada por IA antes de eleições"
+        },
         "zh": {
           "body": "英国预计俄罗斯将在明年释放大量武器化的谎言，以制造欧洲各国的分裂并破坏民主制度。据天空新闻报道，MI6首脑表示，这是利用人工智能增强的虚假信息所采取的战略的一部分。",
           "headline": "MI6首脑警告俄利用人工智能散布虚假信息冲击选举"
-        },
-        "pt": {
-          "headline": "Chefe do MI6 alerta para desinformação russa impulsionada por IA antes de eleições",
-          "body": "O Reino Unido prevê que a Rússia lance no próximo ano uma vaga de mentiras instrumentalizadas para criar divisão e minar as democracias em toda a Europa. Segundo a Sky News, o chefe do MI6 afirmou que esta iniciativa faz parte de uma estratégia que recorre a falsidades potenciadas por inteligência artificial."
         }
       },
       "sources": [
@@ -691,13 +1083,13 @@
           "body": "인도 보안당국은 호르무즈 해협부터 러시아와 맞서는 우크라이나 전선까지 현대전의 양상을 바꾸고 있는 더 가볍고 빠르고 값싼 드론들을 예의주시해 왔다. 사우스차이나모닝포스트에 따르면, 이웃 파키스탄과의 긴장 고조도 이런 감시의 한 요인으로 작용하고 있다.",
           "headline": "인도 보안당국, 현대전 바꾸는 드론 예의주시"
         },
+        "pt": {
+          "body": "As forças de segurança da Índia têm acompanhado de perto a forma como drones mais leves, rápidos e baratos estão a transformar a guerra moderna, desde o Estreito de Ormuz até à linha da frente na Ucrânia contra a Rússia. Segundo o South China Morning Post, as tensões com o vizinho Paquistão constituem também um fator nesta monitorização.",
+          "headline": "Forças de segurança da Índia monitorizam drones que transformam a guerra moderna"
+        },
         "zh": {
           "body": "印度安全部队正密切关注轻型、快速且廉价的无人机如何改变现代战争，从霍尔木兹海峡到乌克兰对俄战线。据南华早报报道，与邻国巴基斯坦的紧张局势也是监测因素之一。",
           "headline": "印度安全部队监测改变现代战争的无人机"
-        },
-        "pt": {
-          "headline": "Forças de segurança da Índia monitorizam drones que transformam a guerra moderna",
-          "body": "As forças de segurança da Índia têm acompanhado de perto a forma como drones mais leves, rápidos e baratos estão a transformar a guerra moderna, desde o Estreito de Ormuz até à linha da frente na Ucrânia contra a Rússia. Segundo o South China Morning Post, as tensões com o vizinho Paquistão constituem também um fator nesta monitorização."
         }
       },
       "sources": [
@@ -1782,15 +2174,59 @@
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nelAyQzduMEpXRWNQUktuOHJBLWpFcENDMXMxbnc3Yi1uZlpQZ25KTUZrajBjaWN1WjVadFlobTE4Z29YbE9nOEpmR0hxNjRuZTliSUlOTFhCdWdWV1dCaVFn?oc=5",
     "https://www.straitstimes.com/world/europe/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
-    "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile"
+    "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+    "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4c9IBpwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4cw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeXBSa0s3UlQ3cjNzODNmWUhIYzV6TW1MLVkxOXVCQ1d1WWItOFlrQ2YwUFViWWJDSUZqbHpsX1hWUkp0cUVONUNuTlV5S1c0Szc1VjFhd1hEQURlY0xwUnB6ZzJRaVNZa2hIWm5rQWM5R3cwUTY0VWdETjE4bUhnaVhuT3RpT0FPWWFwNmNHSEIzNjBxeGc0c0JxRjk1Q1N2aVZXUHN3c2VjamJrcERIZXJtQUFjY1J2S19YSElLUWlhQ0M2aFFjbFdnVlRsY19NSTV6WGdNeHQ4dnhpd21Bcl9wVzgxYVktZ3phMm51cFlQUjFlWExMUW1lT2dFZ09VdGpEbFAwNEZ4VE9nMDVB?oc=5",
+    "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
+    "https://www.kyivpost.com/post/92177",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+    "https://www.kyivpost.com/post/92180",
+    "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlFSjVjS1N2bjMtZ1JORXFsRk9JS3RnRjVXLXdRbDB4M2lITHh1THJLQmcwNUVlblBOM0hvMDh4b0s2N0g2ZUUzWXhZNkdRWkRfNmtPenVlbk53MFhzUkZXY09wQzhHLXl6SThRRnc2T2d3VV9VaXNYX2hwTEFpSGFLbjVsa3VER2d3NlhCSWRkRWdHeThUb2JiREh0cUNZQ1ZUZ1ln?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTlqcTdhMEZZa3g0azBWaHdwZUViUjlab2c4OEptZk1ENXRuYUZlOG42VWpuZGJhUFpmRHFWQmM2MkNrREkzNWdfd1p1TmRzcGJfdW83d0J0UmltM3BjN2w5c0d3UWZONDM3SWc4d1l6RDhSM2tKVVgtaTRTZEE3bFJoQWJnTzJpVnVUREMzMExRM0NwTXVVTHhpeC1uTU1TN1hwOFo2WmpJS2t3bF82bEo2TC05ekR6Y0Q5R3dhbTk5ZWRnZENubDNn?oc=5",
+    "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+    "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbGdGUzRRV3JrNDJ5cFJac3c0NjdwU0dMV2NuMjl5dWxkZ1Nub05HVWtRbWZ2MEVwelREQTdZM1YzUk93ZWxvU1VJMVBBMVpQOXJXN3c0MW1DTXVOMmdQdTJvOExZUWt3R0hNU0s1ZE83WVJsc3pkVWxodW1INzF2blBpOWNHdU03REowb201RXQxZ2lhbXVSYWtXbm1xS1B6U1haRG1EaVFpbFpEZk5zZTRmUzVvUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZjRVa2J0TEVZMEpQTl9kYW5sTlU4UFRNTXZTTzl0eDFjUThNUUVrSEZHRVNBeEQwZUNJR1o1R3pROTQ1MEpxR0ZKRHpKSXlXLXR4bFJKaG5tcGRLRlZLMlVUYzAtLTJiNW42V0lsa05aLTJlblVKM09xMFZERDdtajlHb1NpWVg1VnNGa01CY1lXRVhQSWhqclRFY1MzeVQwai05ZVZOcXZ1V3hBeHZCSGRFMk5uMzk4b0o3aU9lZTd2azJqck5kd3hRbmhHNW91?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2FCdzZEc0k0cGJrMjY2c3VBT0lvdXhPdVZ6RE9CeGQtcWJKemdSSmRDeGRsSjlaUnZkelFuRjlJX1Jqa1MyLVJkd2ZQUkJjRDhPWFYwbWFYUFpLSVRkRjl3RlJTd3BfLWlIYm5TcW45SzNrYzFLbEtueWtpRGQyemN3czVXZ0dHQ201T2NfaTduY2pLQkJBZExXbVlFTzBmdDdGTGNZalc5YmdmY2owM2Jsb2FDQ3RBQTc5aTlLWGsyVXd6X2pTS2dlb27SAdMBQVVfeXFMT3d6RlAtejBKNE8yWFd0bGZaTjM1ekM4ZUZ2LUc1NFZJa1gtMGdYdHNWbXNPeEZwR2gwTm1ualFkelM5bzJZakMybUtuNUdoUXFrOG9hLXBMOXdfRXg5MWYzc1ZGZlZJdVM3dkdIU0FzR2JERkpqMm01S1lrZTM5Tkx4RVdHVGk4RzByNzRISU5YazlucVhqSFdqcTNhRnlRZGxBQm9VeS1TaUVpRk9JRkVhcUZheF9IMkNwSnhRSkNEazVMY2VVWEhaQXVUN2tkbjFhQQ?oc=5",
+    "https://www.kyivpost.com/post/92187",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWURNS0VMdFlCZ3lOVllxdFd1Nlc4OWN3bWhKMlg4cGt2MXpDejF3ekdScWNkZVVuY1VoaklCWktXRXhzcDhIaGVGNFA4RUpfemZBQVlTRGJBVEl6RVJ0bFAyblY4dlVYZ0gwNE9KcGdXRm1JY01MNmRNYkZWVURoMnJPTDBCcVl3XzRzRmo3LU1ZX2h5ajNSRUJUV0VRa0NwS2xWbg?oc=5",
+    "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHpYTFZMSGtLN0JVclZlRTJudDliSmNQMGJGOHJfcEtxUXRPSVFwSnl1bkF1b0lwWlVwWTZFdnRGUWd5bDE2Y3JGUUNKY05JVkF4UkYzRldjbVQ1UFY4NE1oOXo4UHlfSjV0eWsxSnNBZzgzcU1ObHZPbXFLbEE3cEE2T210ZUtLOUNjblQxRFlJRFhfVUE?oc=5",
+    "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "https://www.welt.de/politik/ausland/video6b152545054a9871c77f3df7/militaerexperte-nico-lange-russland-kriegt-da-nichts-hin-an-der-front.html",
+    "https://timesofindia.indiatimes.com/world/us/a-vermont-air-traffic-controller-paid-the-family-homes-expenses-after-separating-from-her-husband-who-withdrew-over-20000-from-his-retirement-savings-judges-have-upheld-a-divorce-ruling-giving-her-the-home/articleshow/136496966.cms",
+    "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+    "https://www.kyivpost.com/post/92185",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzc1OGdLNzhJUEJHTkE1Y2pxV1hDSlU0ZFl5dlJkTm1aMHo3SGhMbTRoMXF1U04wSU96VFdDeW1lQjB5TVM4Q1BFa2VBVnAzYVduTFZPelFiTVBOVzV1VHJaMUFyMVdNU2ZuOWVYazJKdE0wY3dPTnlOVXQ2UU5ZVXQwanMwZjFHVl82MzJGeXUzaThQdFpYb1Z2VGZtQWVwXzd3bEdSR1h0ZUwz0gGyAUFVX3lxTE1ZVE9fSUxlU3BURXVpS2ZYQXFpbTJ4cEJ2ODFPTS1QUE5jc095N19BLTd1QzB3MTBsWE9ZeVRxR2ZsOUNhdVBvVXVpX2hNNVRjbEdzNGFmV3QzWVRfWkh3eWZhYnFJcmItbEl4dmV0cnpQTk15bmhDcWNUWFZmYmxoUmUyLUNmbXdwVE1SR0FNSVVIWENHQWNwb1g3dkRhWUFLOXc4YTQyeEI2bE1DNWR2d2c?oc=5",
+    "https://www.kicker.de/das-fragile-gebilde-bvb-sofort-wird-alles-in-frage-gestellt-1277653/video#omrss",
+    "https://www.kyivpost.com/analysis/92179",
+    "https://www.channelnewsasia.com/world/israeli-military-says-chief-hamas-armed-wing-killed-in-gaza-strike-6607651",
+    "https://www.kyivpost.com/post/92184",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSnJLYmdtZ2FnYktoMkdQQk8wMUxIZUpvLU0wZ2VlQ2F3cnFfYWVweVlBSDN1Yk5jT1kxLXd0Q1pzVU5iT2NsTTVQQmZxYXc5aE0zZ1ZWTTU3UXg2azNYT3lSRHFsQXZraUQxOTZGdzczZ0MzTHE1NzhhUWhzM0FkaVRRQzh1b1ZROW9qN3k4d20zOEF2Rm9GT3RxRVlyb3NWTTZLUFFwOA?oc=5",
+    "https://www.straitstimes.com/world/middle-east/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike",
+    "https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzFBa29VcEJvUC1pUHR5M2tYU2Uxd1RpcGllYzl4S3hpUmpseUZPaXhqMHZCQ21JazZNSUN1Z1BSbFozaGVpWmd2Skk2RFhmSFVpT3JWRmxkVWlWOG1ET2VWV1FaelVwdVdFQ09mVmp2OWQ2ZFZCZGtxeWY3NXR0bVpacjV1NEdObDF6RktreFd0dnBJNUV6UEpUcUpEWmo1anNScEU1VlU?oc=5",
+    "https://www.kyivpost.com/post/92183",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGYwQ085UFoyeVptQnZkMldMSzRTN0d1c3NOazQ0djVWa2ZBME14VWdQYTk3WVNOZU5WSF9zdlJlLVpXVlFsZUlEc0trM0ctOWFuRUFiQ09OWXppNVRrV09OTXdYMHRoZmpVRG11UzRqc2Vnb0Vnc3UtTUFqM0gtWW1zVkdybEtlN0ZiUEFzUTQ0WjFzWHRfMnJFMkRyMloyeUpOWFNfUVNjbVJXNHfSAa4BQVVfeXFMUGhmMENPOVBaMnlabUJ2ZDJXTEs0UzdHdXNzTms0NHY1VmtmQTBNeFVnUGE5N1lTTmVOVkhfc3ZSZS1aV1ZRbGVJRHNLazNHLTlhbkVBYkNPTll6aTVUa1dPTk13WDB0aGZqVURtdVM0anNlZ29FZ3N1LU1BajNILVltc1ZHcmxLZTdGYlBBc1E0NFoxc1h0XzJyRTJEcjJaMnlKTlhTX1FTY21SVzR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hWTm1lOVA2bnZKbUdFbXFCRmw0ZEFKX0pZTXNCbU5OWEFna0RoM2dQYVVBN2JYcW0wdmdodmx4V3VLcWVlUUdvNjNfbjZIWEtobzUxY21odzhxWmMzRHlTcHhpclRSdnBiSFVFMmhLMHljdnp4WEVjdGRCVVFLVzhqZnI3clRnVE1ld2VfT2tscVI1aXZnQ0lCRy1PRWdydW9R?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX1R1eDRFaG9lNk5rOHRicDNMVkI3UExwQjhVX25WWTUxSWE0akFRRV91enZIWFlxMVlTSVpocFN0TjB5MmwwZ1lqZ3ZwdGdjN3ZiUzZQbzBPbWdEQkRYUnF3VHctWEtRUi1scG9yYTJHaGRfM1JjSXBJWFpQSHhvbUVZcmZBOE5iUXFMeFRrT3FmMjNZcEpKNHI1RzNlMWFqYjEzR2R4LUFieFdLTEE?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFVTNkM2YTlXbFdQcDBqeDVsS1VRRnRjMkdISHFaTkFzZnJIVEZoVGFIQ0RjYk5tS0pEWGt5RFZnNFdiQnVjUTMyUERMZ09KWXR5Z2ZwMGxzTHFfTFJNMlBkRGcwZjFrVXNYRTRsd2d0eUJGYWhaTVlZUVNYZHBkaUdVdlNWUEthRllkYVR3N3pNYXhXYkZlanZoaEVNQ2VKcFM2WllTbVpBdmJySk5j?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTdZTUhxeXU1Qk12eDhBemtvYnpjcTF2cEd5Mk93cHowak5Ua1pZWlFDdkcwSGJkNXg4V1ZmME5adlNUSkhxSGJyRnlPWGtDTVVnNkZhNFhPQzVUMWxJS2MzbzNTaXlmVGRSOUptdzdhY09YYkxwNkctR0ZCdmNpclJ6R2NrXzM1V1dySjdBLUJEWEVjNHZnc0pyYm5qRmdoLVFka1dQTThja2lidzVqSGZ2RDc5RUZ5VjZEWEx0dWZMV1ZjT2FJ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTmtmS21MdklrVWdZSlJBMEFLOWNPcmE1aHpjNHVETG13UWw5bFBZMTBQbHVtWWdZYmRWMkdVek93TUk0TkQwWFZFLVB6aE1UNUs4d2JRejhLMmdJY1l6cE1XZjBlT214ZDVtQVdOOC1acURGRGpHZGxTSUVWZ21xTk5PUV9JYno5b1FQRGhrMnBhb0tFRzVHdEJUNDV5ZUJhanA2VTBkNzVoVnZ6cW5GV2dQbzRaSGdleEJnREs1SXlZYW04Q1VIS3Z1VExTUkJDbjJKU3dTV20wZjZhWEhibXVxdFlfX3ZKRXZWSXdoYzdMd19ya1lQSzVPa0pIcGx6dm80ekkxV0gya3g0?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlR6R2oxNi1ELXp6N1dVXzF3cDVYMGQ5ZmR5SHQ3R2Q3UGhOaUxhT0NrdUVBdzJNc1k3UU1rNTFUSVlLUVpPODdjNUplUkl0MEVOcjlPUTh0enpNeHhzRWV1SmIwZWlMZ2xlRmhFTl9JTkR6SFA2U1ZXZ2lSOFNEeEhPVFNESnpTVG1RaHY5R2RqRS11M1gwS2tTNTg0dGswZjMzbk10QzlwV1R6?oc=5"
   ],
   "startedAt": "2026-12-04T07:59:22.550Z",
-  "updatedAt": "2026-12-06T06:48:14.557Z",
+  "updatedAt": "2026-12-06T10:26:12.473Z",
   "importance": 5,
   "wantsStats": false,
   "articleSlug": "russia-ukraine-conflict",
-  "sourceCount": 21,
+  "sourceCount": 27,
   "seenHeadlines": [
+    "Ukraine to receive Swedish Gripen fighter jets",
     "Russian missile attack damages infrastructure in Kaniv",
     "At least 12 people killed in Russian attacks across Ukraine",
     "Russia and Belarus issue joint statement on NATO",
