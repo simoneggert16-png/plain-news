@@ -8,7 +8,7 @@
       "The Kyiv Post"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
   },
   "slug": "russia-ukraine-conflict",
   "topic": "Russia-Ukraine conflict",
@@ -543,62 +543,120 @@
   },
   "updates": [
     {
-      "id": "u-1796538201000-ktzs",
-      "at": "2026-12-06T06:23:21.000Z",
-      "kind": "result",
+      "id": "u-1796540520000-jb69",
+      "at": "2026-12-06T07:02:00.000Z",
+      "kind": "statement",
       "importance": 3,
       "locales": {
         "en": {
-          "headline": "Europe, NATO, Ukraine urge Russia to agree date for peace talks",
-          "body": "European allies and Ukraine are urging Russia to agree on a date for peace talks, with NATO supporting the initiative. The Defense Post reports Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks. France 24 reports French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances."
-        },
-        "fr": {
-          "headline": "Europe, OTAN, Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix",
-          "body": "Les alliés européens et l'Ukraine pressent la Russie d'accorder une date aux pourparlers de paix, l'OTAN soutenant l'initiative. Le Defence Post rapporte que l'Europe, l'OTAN et l'Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix. France 24 rapporte que la candidate d'extrême droite présidentielle française Marine Le Pen doit s'adresser à une réunion annuelle du parti italien Frères d'Italie de la Première ministre Giorgia Meloni à Rome dimanche, dans le but de construire de futurs alliances."
-        },
-        "es": {
-          "headline": "Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz",
-          "body": "Aliados europeos y Ucrania instan a Rusia a acordar una fecha para conversaciones de paz, con la OTAN apoyando la iniciativa. El Defense Post informa que Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz. France 24 informa que la candidata francesa a la presidencia, Marine Le Pen, está prevista para abordar una reunión anual del Partido Hermanos de Italia de la primera ministra Giorgia Meloni en Roma el domingo, con el objetivo de construir alianzas futuras."
+          "headline": "CIA Director John Ratcliffe says Russia unlikely to negotiate before spring",
+          "body": "CIA Director John Ratcliffe stated that Russia is unlikely to consider a deal to end the war in Ukraine until the spring. According to reports from Der Spiegel and Reuters, the Kremlin is prepared to continue fighting throughout the winter."
         },
         "it": {
-          "headline": "Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace",
-          "body": "Alleati europei e l'Ucraina chiedono a Mosca di concordare una data per i negoziati di pace, con il sostegno della NATO. Il Defense Post riporta: Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace. France 24 riporta che Marine Le Pen, candidata di estrema destra alle presidenziali francesi, è attesa a Roma domenica per un incontro annuale del partito di Fratelli d'Italia di Giorgia Meloni, al fine di costruire alleanze future."
+          "headline": "Il direttore della CIA John Ratcliffe dice che la Russia improbabile negoziare prima della primavera",
+          "body": "Il direttore della CIA John Ratcliffe ha dichiarato che è improbabile che la Russia consideri un accordo per porre fine alla guerra in Ucraina prima della primavera. Secondo rapporti di Der Spiegel e Reuters, il Cremlino è pronto a continuare i combattimenti durante tutto l'inverno."
         },
-        "zh": {
-          "headline": "欧洲、北约、乌克兰敦促俄罗斯商定和谈日期",
-          "body": "欧洲盟友和乌克兰正敦促俄罗斯商定和谈日期，北约对此表示支持。《防务邮报》报道称，欧洲、北约、乌克兰敦促俄罗斯商定和谈日期。法国24报道，法国极右翼总统候选人玛丽娜·勒庞将于周日在罗马出席意大利总理焦尔吉娅·梅洛尼领导的执政党意大利兄弟党年度集会并发表讲话，意在建立未来联盟。"
+        "fr": {
+          "headline": "Le directeur de la CIA John Ratcliffe estime que la Russie ne négociera probablement pas avant le printemps",
+          "body": "Le directeur de la CIA John Ratcliffe a déclaré que la Russie ne considérerait probablement pas un accord pour mettre fin à la guerre en Ukraine avant le printemps. Selon des rapports du Der Spiegel et de Reuters, le Kremlin est prêt à continuer les combats tout au long de l'hiver."
         },
-        "ja": {
-          "headline": "欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す",
-          "body": "欧州の同盟国とウクライナはロシアに対し、和平協議の日程に合意するよう促しており、NATOがこの動きを支持している。The Defense Postは「欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す」と報じた。France 24によると、フランスの極右大統領候補マリーヌ・ルペンは日曜日にローマで、イタリアのジョルジャ・メローニ首相が率いる与党「イタリアの同胞」の年次集会で演説する予定で、将来の連携構築を目指している。"
+        "es": {
+          "headline": "El director de la CIA, John Ratcliffe, dice que es poco probable que Rusia negocie antes de la primavera",
+          "body": "El director de la CIA, John Ratcliffe, declaró que es poco probable que Rusia considere un acuerdo para poner fin a la guerra en Ucrania hasta la primavera. Según informes de Der Spiegel y Reuters, el Kremlin está preparado para continuar luchando durante todo el invierno."
         },
         "de": {
-          "headline": "Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche",
-          "body": "Europäische Verbündete und die Ukraine drängen Russland, sich auf ein Datum für Friedensgespräche zu einigen, wobei die NATO die Initiative unterstützt. The Defense Post berichtet: Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche. France 24 berichtet, dass die rechtspopulistische französische Präsidentschaftskandidatin Marine Le Pen am Sonntag auf dem Jahrestreffen der regierenden Partei Brüder Italiens der italienischen Ministerpräsidentin Giorgia Meloni in Rom sprechen wird, um künftige Allianzen aufzubauen."
+          "headline": "CIA-Direktor John Ratcliffe: Russland wird vor dem Frühling wahrscheinlich nicht verhandeln",
+          "body": "CIA-Direktor John Ratcliffe erklärte, dass Russland wahrscheinlich nicht bis zum Frühling bereit sein wird, ein Abkommen zum Ende des Krieges in der Ukraine in Betracht zu ziehen. Berichten von Der Spiegel und Reuters zufolge ist der Kreml bereit, den Kampf den gesamten Winter fortzusetzen."
+        },
+        "ja": {
+          "headline": "CIA長官ジョン・ラトクリフ「ロシアは春までウクライナ戦争の交渉をしない可能性」",
+          "body": "CIA長官のジョン・ラトクリフは、ロシアが冬季まで戦闘を続ける用意があるとの報道がある中、ウクライナ戦争の終結に向けた交渉は春まで行われない可能性が高いと述べた。デア・スピーゲルとロイターの報道によれば、クリミアは冬季を通じて戦闘を継続する準備ができているという。"
+        },
+        "zh": {
+          "headline": "中情局局长拉特克利夫称：俄罗斯在春季前不太可能谈判",
+          "body": "中情局局长拉特克利夫表示，俄罗斯在春季前不太可能考虑结束乌克兰战争的协议。据《德意志周报》和路透社报道，克里姆林宫准备在冬季继续作战。"
         },
         "pt": {
-          "headline": "Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz",
-          "body": "Aliados europeus e Ucrânia instam a Rússia a acordar uma data para negociações de paz, com o apoio da NATO à iniciativa. O Defense Post reporta: Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz. A France 24 reporta que a candidata presidencial de extrema-direita francesa, Marine Le Pen, deve dirigir-se a um encontro anual do partido governante italianos, Brothers of Italy, da Primeira-Ministra Giorgia Meloni, em Roma, no domingo, procurando construir futuras alianças."
+          "headline": "Diretor da CIA John Ratcliffe diz que a Rússia dificilmente negociará antes da primavera",
+          "body": "O diretor da CIA, John Ratcliffe, afirmou que a Rússia dificilmente considerará um acordo para pôr fim à guerra na Ucrânia antes da primavera. Segundo notícias da Der Spiegel e da Reuters, o Kremlin está preparado para continuar a combater durante todo o inverno."
         },
         "ko": {
-          "headline": "유럽, NATO, 우크라이나, 러시아에 평화 회담 날짜 합의 촉구",
-          "body": "유럽 동맹국과 우크라이나는 NATO의 지지를 받으며 러시아에 평화 회담 날짜 합의를 촉구하고 있다. 디펜스 포스트는 유럽, NATO, 우크라이나가 러시아에 평화 회담 날짜 합의를 촉구한다고 보도했다. 프랑스 24는 프랑스 극우 대통령 후보 마린 르펜이 일요일 로마에서 이탈리아 총리 조르자 멜로니가 이끄는 '이탈리아의 형제들'당 연례 모임에서 연설하며 향후 동맹 구축을 모색할 것이라고 보도했다."
+          "headline": "존 래틀리프 CIA 국장, 러시아가 봄 이전에 협상에 나설 가능성 낮다고 밝혀",
+          "body": "존 래틀리프 CIA 국장은 러시아가 봄이 되어서야 우크라이나 전쟁 종식을 위한 합의를 고려할 가능성이 높다고 말했다. 데어 슈피겔과 로이터 보도에 따르면, 크렘린은 겨울 내내 전투를 계속할 준비가 되어 있다."
         }
       },
       "sources": [
         {
-          "outlet": "The Defense Post",
-          "title": "Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks",
+          "outlet": "Der Spiegel",
+          "title": "Russland-Ukraine-Krieg: John Ratcliffe glaubt offenbar nicht an baldigen Friedenswillen Putins",
+          "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
+          "publishedAt": "2026-12-06T07:02:00.000Z"
+        },
+        {
+          "outlet": "Reuters",
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+          "publishedAt": "2026-12-06T02:08:10.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T06:23:21.000Z",
+      "id": "u-1796538201000-ktzs",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Europäische Verbündete und die Ukraine drängen Russland, sich auf ein Datum für Friedensgespräche zu einigen, wobei die NATO die Initiative unterstützt. The Defense Post berichtet: Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche. France 24 berichtet, dass die rechtspopulistische französische Präsidentschaftskandidatin Marine Le Pen am Sonntag auf dem Jahrestreffen der regierenden Partei Brüder Italiens der italienischen Ministerpräsidentin Giorgia Meloni in Rom sprechen wird, um künftige Allianzen aufzubauen.",
+          "headline": "Europa, NATO und Ukraine drängen Russland zur Vereinbarung eines Datums für Friedensgespräche"
+        },
+        "en": {
+          "body": "European allies and Ukraine are urging Russia to agree on a date for peace talks, with NATO supporting the initiative. The Defense Post reports Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks. France 24 reports French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances.",
+          "headline": "Europe, NATO, Ukraine urge Russia to agree date for peace talks"
+        },
+        "es": {
+          "body": "Aliados europeos y Ucrania instan a Rusia a acordar una fecha para conversaciones de paz, con la OTAN apoyando la iniciativa. El Defense Post informa que Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz. France 24 informa que la candidata francesa a la presidencia, Marine Le Pen, está prevista para abordar una reunión anual del Partido Hermanos de Italia de la primera ministra Giorgia Meloni en Roma el domingo, con el objetivo de construir alianzas futuras.",
+          "headline": "Europa, OTAN y Ucrania instan a Rusia a acordar fecha para conversaciones de paz"
+        },
+        "fr": {
+          "body": "Les alliés européens et l'Ukraine pressent la Russie d'accorder une date aux pourparlers de paix, l'OTAN soutenant l'initiative. Le Defence Post rapporte que l'Europe, l'OTAN et l'Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix. France 24 rapporte que la candidate d'extrême droite présidentielle française Marine Le Pen doit s'adresser à une réunion annuelle du parti italien Frères d'Italie de la Première ministre Giorgia Meloni à Rome dimanche, dans le but de construire de futurs alliances.",
+          "headline": "Europe, OTAN, Ukraine demandent à la Russie d'accorder une date aux pourparlers de paix"
+        },
+        "it": {
+          "body": "Alleati europei e l'Ucraina chiedono a Mosca di concordare una data per i negoziati di pace, con il sostegno della NATO. Il Defense Post riporta: Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace. France 24 riporta che Marine Le Pen, candidata di estrema destra alle presidenziali francesi, è attesa a Roma domenica per un incontro annuale del partito di Fratelli d'Italia di Giorgia Meloni, al fine di costruire alleanze future.",
+          "headline": "Europa, NATO, Ucraina chiedono a Mosca di concordare una data per i negoziati di pace"
+        },
+        "ja": {
+          "body": "欧州の同盟国とウクライナはロシアに対し、和平協議の日程に合意するよう促しており、NATOがこの動きを支持している。The Defense Postは「欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す」と報じた。France 24によると、フランスの極右大統領候補マリーヌ・ルペンは日曜日にローマで、イタリアのジョルジャ・メローニ首相が率いる与党「イタリアの同胞」の年次集会で演説する予定で、将来の連携構築を目指している。",
+          "headline": "欧州・NATO・ウクライナ、ロシアに和平協議の日程合意を促す"
+        },
+        "ko": {
+          "body": "유럽 동맹국과 우크라이나는 NATO의 지지를 받으며 러시아에 평화 회담 날짜 합의를 촉구하고 있다. 디펜스 포스트는 유럽, NATO, 우크라이나가 러시아에 평화 회담 날짜 합의를 촉구한다고 보도했다. 프랑스 24는 프랑스 극우 대통령 후보 마린 르펜이 일요일 로마에서 이탈리아 총리 조르자 멜로니가 이끄는 '이탈리아의 형제들'당 연례 모임에서 연설하며 향후 동맹 구축을 모색할 것이라고 보도했다.",
+          "headline": "유럽, NATO, 우크라이나, 러시아에 평화 회담 날짜 합의 촉구"
+        },
+        "pt": {
+          "body": "Aliados europeus e Ucrânia instam a Rússia a acordar uma data para negociações de paz, com o apoio da NATO à iniciativa. O Defense Post reporta: Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz. A France 24 reporta que a candidata presidencial de extrema-direita francesa, Marine Le Pen, deve dirigir-se a um encontro anual do partido governante italianos, Brothers of Italy, da Primeira-Ministra Giorgia Meloni, em Roma, no domingo, procurando construir futuras alianças.",
+          "headline": "Europa, NATO e Ucrânia instam a Rússia a acordar data para negociações de paz"
+        },
+        "zh": {
+          "body": "欧洲盟友和乌克兰正敦促俄罗斯商定和谈日期，北约对此表示支持。《防务邮报》报道称，欧洲、北约、乌克兰敦促俄罗斯商定和谈日期。法国24报道，法国极右翼总统候选人玛丽娜·勒庞将于周日在罗马出席意大利总理焦尔吉娅·梅洛尼领导的执政党意大利兄弟党年度集会并发表讲话，意在建立未来联盟。",
+          "headline": "欧洲、北约、乌克兰敦促俄罗斯商定和谈日期"
+        }
+      },
+      "sources": [
+        {
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4c9IBpwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4cw?oc=5",
+          "title": "Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks",
+          "outlet": "The Defense Post",
           "publishedAt": "2026-12-06T05:18:58.000Z"
         },
         {
-          "outlet": "France 24",
-          "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
           "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+          "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+          "outlet": "France 24",
           "publishedAt": "2026-12-06T06:23:21.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-12-06T03:59:19.000Z",
@@ -1843,14 +1901,17 @@
     "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
     "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4c9IBpwFBVV95cUxPeGhsSi0yQ2c3QVB2a1kwYU9vc2dtTEhoZ09jVy1PbmUyUDM5RkYzOE91SFlCQ200MkFndTZyNndFU05aaFdSOGljQk9RWThsZjlZZ2RNRmpJbTlldEk2T2U1N0Zyc3IwUG1zTTVQMWdaSEtDekhIYkxUc3lCWDFTemJ3NjYzMko1a2Y1SkRxcTExZzluVUlmWGxYdFVuVUtsQUdBWEw4cw?oc=5",
-    "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeXBSa0s3UlQ3cjNzODNmWUhIYzV6TW1MLVkxOXVCQ1d1WWItOFlrQ2YwUFViWWJDSUZqbHpsX1hWUkp0cUVONUNuTlV5S1c0Szc1VjFhd1hEQURlY0xwUnB6ZzJRaVNZa2hIWm5rQWM5R3cwUTY0VWdETjE4bUhnaVhuT3RpT0FPWWFwNmNHSEIzNjBxeGc0c0JxRjk1Q1N2aVZXUHN3c2VjamJrcERIZXJtQUFjY1J2S19YSElLUWlhQ0M2aFFjbFdnVlRsY19NSTV6WGdNeHQ4dnhpd21Bcl9wVzgxYVktZ3phMm51cFlQUjFlWExMUW1lT2dFZ09VdGpEbFAwNEZ4VE9nMDVB?oc=5"
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeXBSa0s3UlQ3cjNzODNmWUhIYzV6TW1MLVkxOXVCQ1d1WWItOFlrQ2YwUFViWWJDSUZqbHpsX1hWUkp0cUVONUNuTlV5S1c0Szc1VjFhd1hEQURlY0xwUnB6ZzJRaVNZa2hIWm5rQWM5R3cwUTY0VWdETjE4bUhnaVhuT3RpT0FPWWFwNmNHSEIzNjBxeGc0c0JxRjk1Q1N2aVZXUHN3c2VjamJrcERIZXJtQUFjY1J2S19YSElLUWlhQ0M2aFFjbFdnVlRsY19NSTV6WGdNeHQ4dnhpd21Bcl9wVzgxYVktZ3phMm51cFlQUjFlWExMUW1lT2dFZ09VdGpEbFAwNEZ4VE9nMDVB?oc=5",
+    "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
+    "https://www.kyivpost.com/post/92177",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5"
   ],
   "startedAt": "2026-12-04T07:59:22.550Z",
-  "updatedAt": "2026-12-06T06:58:46.271Z",
+  "updatedAt": "2026-12-06T07:07:16.869Z",
   "importance": 5,
   "wantsStats": false,
   "articleSlug": "russia-ukraine-conflict",
-  "sourceCount": 22,
+  "sourceCount": 23,
   "seenHeadlines": [
     "Russian missile attack damages infrastructure in Kaniv",
     "At least 12 people killed in Russian attacks across Ukraine",
