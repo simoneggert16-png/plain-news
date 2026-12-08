@@ -1,0 +1,68 @@
+{
+  "slug": "magnitude-3-7-earthquake-in-south-bay-area-of-20261208-dkiv",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-08T00:11:27.045Z",
+  "updatedAt": "2026-12-08T00:11:27.045Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Los Angeles Times",
+      "title": "Magnitude 3.7 jars South Bay as aftershocks continue to pile up",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2Ezd0Jrb0JiUXNuZ0ljLVpnYnljVGQzaDdCSzdkU3NkV3NSUENLcG9iX3pjTGRaLXloaEpmdUZfWXh0Vm0wdFBXd05obXVuVGZ3cEg4Um5DYjRqMjhMV05LMkg2bGhVQk1SeFpDUXNUekg2c1pyVnBpRVpyZGIwTXQxeGYwNXdycHpHYnR3VGk2MFdSLU1kaDhxTV9RWmd1MU9nZVFGUi0yR1habE5fQTdJMnBzdw?oc=5",
+      "publishedAt": "2026-12-07T23:23:23.000Z"
+    },
+    {
+      "outlet": "The New York Times",
+      "title": "Map: 3.7-Magnitude Earthquake Shakes Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmcyTTZfbGpkcXVST09ZRktpTXYydUxiVFl4R3BTTlp5bUhtY3RvYVZsb3N4c3F1dXZWNTRTMDZfa3NYSUlLRlpBZFZ5RXBEOGQ5bExvRTNPYTZERlVCdUtOMXRFekRxd3BWVnVSdGN6dUFqaFJwbUI0aTJySGtVdkprbw?oc=5",
+      "publishedAt": "2026-12-07T23:24:17.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Magnitude 3.7 earthquake in South Bay area of Los Angeles",
+      "dek": "A 3.7-magnitude earthquake shook the South Bay region on December 7, 2026.",
+      "facts": [
+        "A magnitude 3.7 earthquake struck the South Bay area of Los Angeles on December 7, 2026.",
+        "The Los Angeles Times reported aftershocks continued following the main event.",
+        "The New York Times published a map documenting the earthquake's impact on Los Angeles.",
+        "No specific details on damage, injuries, or depth were provided in the source texts."
+      ],
+      "body": [
+        "A magnitude 3.7 earthquake struck the South Bay area of Los Angeles on December 7, 2026. The Los Angeles Times reported that aftershocks continued following the main event.",
+        "The New York Times published a map documenting the earthquake's impact on Los Angeles, providing visual context for the shaking. Both outlets confirmed the magnitude and location of the event."
+      ],
+      "context": "The earthquake occurred in the South Bay area of Los Angeles on December 7, 2026.",
+      "imageCaption": ""
+    },
+    "de": {
+      "title": "Erdbeben der Stärke 3,7 im Südteil von Los Angeles",
+      "dek": "Ein Erdbeben der Stärke 3,7 erschütterte am 7. Dezember 2026 den Südteil von Los Angeles.",
+      "facts": [
+        "Erdbeben der Stärke 3,7 im Südteil von Los Angeles am 7. Dezember 2026",
+        "Nachbeben hielten nach dem Hauptereignis an, wie die Los Angeles Times berichtete",
+        "Die New York Times veröffentlichte eine Karte zur Dokumentation des Erdbebenauswirkens in Los Angeles",
+        "Keine spezifischen Details zu Schäden, Verletzungen oder Tiefe wurden in den Quelltexten genannt."
+      ],
+      "body": [
+        "Ein Erdbeben der Stärke 3,7 hat am 7. Dezember 2026 den Südteil von Los Angeles erschüttert. Die Los Angeles Times berichtete, dass Nachbeben nach dem Hauptereignis fortgesetzt wurden.",
+        "Die New York Times veröffentlichte eine Karte, die die Auswirkungen des Erdbebens auf Los Angeles dokumentiert und visuelle Kontext für die Erschütterungen bietet. Beide Medien bestätigten Magnitude und Ort des Ereignisses."
+      ],
+      "context": "Erdbeben im Südteil von Los Angeles am 7. Dezember 2026.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline uses verb 'jolts' which is evaluative and not in sources; dek references 'aftershocks continuing' without confirming continuation from sources; body paragraph 1 repeats the lead sentence; context contains vague claim 'Earthquakes are a regular occurrence' not supported by provided sources; four short declarative sentences in paragraph 2 violate rhythm rule; final sentence in body is an evaluative summary; sources provide only two brief reports, no depth on damage, depth, or geographic specifics beyond 'South Bay' and 'Los Angeles'"
+    ]
+  }
+}
