@@ -1,197 +1,75 @@
 {
-  "meta": {
-    "outlets": [
-      "New York Times",
-      "The New York Times",
-      "The Motley Fool",
-      "The Globe and Mail",
-      "The Business Times"
-    ],
-    "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "gemini/gemini-3.1-flash-lite"
-  },
   "slug": "federal-reserve-interest-rate-decision",
-  "topic": "Federal Reserve Interest Rate Decision",
-  "status": "ended",
-  "article": {
-    "slug": "federal-reserve-interest-rate-decision",
-    "reason": "1 new update(s)",
-    "locales": {
-      "de": {
-        "dek": "Marktdaten deuten auf eine hohe Wahrscheinlichkeit einer bevorstehenden Zinserhöhung hin, während die Federal Reserve auf ihre geldpolitische Sitzung zum Jahresende zusteuert.",
-        "body": [
-          "Die Federal Reserve bereitet sich darauf vor, vor Jahresende eine Reihe von Zinserhöhungen einzuleiten, wie The Business Times und The Globe and Mail berichten. Finanzmarktdaten beziffern die Wahrscheinlichkeit einer Zinserhöhung derzeit auf über 95 Prozent.",
-          "Präsident Trump hat die Federal Reserve dazu aufgefordert, eine deutliche Zinssenkung vorzunehmen, wie JournalArta berichtete. Diese Forderung steht im Widerspruch zu den aktuellen Markterwartungen einer Erhöhung.",
-          "Die Federal Reserve steuert die Zinssätze, um die Kreditkosten für Verbraucher und Unternehmen zu beeinflussen. Änderungen dieser Sätze wirken sich in der Regel auf die Kosten für Hypotheken, Kreditkarten und Unternehmenskredite aus.",
-          "Marktteilnehmer beobachten die Ankündigungen der Federal Reserve, um ihre Anlagestrategien anzupassen. Diese Entscheidungen basieren auf der Einschätzung der wirtschaftlichen Lage durch die Zentralbank.",
-          "The Business Times gab an, dass auch von der Bank of Canada eine Reihe von Zinserhöhungen erwartet wird. Beide Zentralbanken koordinieren ihre geldpolitischen Anpassungen zum Jahresende.",
-          "JournalArta merkte an, dass der Wert von 95 Prozent aus aktuellen Marktdaten abgeleitet ist. Diese Daten spiegeln die kollektiven Erwartungen der Händler hinsichtlich des nächsten Schritts der Federal Reserve wider."
-        ],
-        "facts": [
-          "Es wird erwartet, dass die Federal Reserve eine Reihe von Zinserhöhungen einleitet.",
-          "Marktdaten zeigen, dass die Wahrscheinlichkeit einer Zinserhöhung bei über 95 Prozent liegt.",
-          "The Business Times und The Globe and Mail berichteten über die bevorstehenden Zinsanpassungen.",
-          "JournalArta berichtete, dass Präsident Trump eine deutliche Zinssenkung gefordert hat."
-        ],
-        "title": "Federal Reserve bereitet Zinserhöhung zum Jahresende vor",
-        "context": "Die Federal Reserve ist das Zentralbanksystem der Vereinigten Staaten. Sie passt die Zinssätze an, um die Inflation zu steuern und das Wirtschaftswachstum zu unterstützen."
-      },
-      "en": {
-        "dek": "Market data indicates a high probability of an upcoming interest rate hike as the Federal Reserve approaches its year-end policy meeting.",
-        "body": [
-          "The Federal Reserve is preparing to initiate a series of interest rate increases before the end of the year, according to The Business Times and The Globe and Mail. Financial market data currently places the probability of a rate hike at over 95 percent.",
-          "President Trump has requested that the Federal Reserve implement a large interest rate cut, as reported by JournalArta. This request contrasts with the current market expectations for an increase.",
-          "The Federal Reserve manages interest rates to influence the cost of borrowing for consumers and businesses. Changes to these rates typically affect mortgage, credit card, and business loan costs.",
-          "Market participants monitor Federal Reserve announcements to adjust investment strategies. These decisions are based on the central bank's assessment of economic conditions.",
-          "The Business Times stated that the Bank of Canada is also expected to begin a round of rate hikes. Both central banks are coordinating their year-end policy adjustments.",
-          "JournalArta noted that the 95 percent probability figure is derived from current market data. This data reflects the collective expectations of traders regarding the Federal Reserve's next move."
-        ],
-        "facts": [
-          "The Federal Reserve is expected to begin a round of interest rate hikes.",
-          "Market data shows the probability of a rate increase is above 95 percent.",
-          "The Business Times and The Globe and Mail reported the upcoming rate adjustments.",
-          "JournalArta reported that President Trump has requested a large rate cut."
-        ],
-        "title": "Federal Reserve prepares for year-end interest rate increase",
-        "context": "The Federal Reserve is the central banking system of the United States. It adjusts interest rates to manage inflation and support economic growth.",
-        "imageCaption": ""
-      }
-    },
-    "versions": [],
-    "updatedAt": "2026-12-07T10:16:47.002Z"
-  },
-  "endedAt": "2026-12-07T10:16:40.776Z",
-  "locales": {
-    "de": {
-      "dek": "Es wird erwartet, dass die Federal Reserve eine neue Runde von Zinserhöhungen ankündigt, während die Märkte den Ausblick der Zentralbank für das Jahr 2027 beobachten.",
-      "title": "Zinsentscheidung der Federal Reserve"
-    },
-    "en": {
-      "dek": "The Federal Reserve is expected to announce a new round of interest rate hikes as markets monitor the central bank's outlook for 2027.",
-      "title": "Federal Reserve Interest Rate Decision"
-    },
-    "es": {
-      "dek": "Se espera que la Reserva Federal anuncie una nueva ronda de subidas de los tipos de interés mientras los mercados observan las perspectivas del banco central para 2027.",
-      "title": "Decisión sobre los tipos de interés de la Reserva Federal"
-    },
-    "fr": {
-      "dek": "La Réserve fédérale devrait annoncer une nouvelle série de hausses des taux d'intérêt alors que les marchés surveillent les perspectives de la banque centrale pour 2027.",
-      "title": "Décision de la Réserve fédérale sur les taux d'intérêt"
-    },
-    "it": {
-      "dek": "Si prevede che la Federal Reserve annuncerà un nuovo ciclo di rialzi dei tassi di interesse, mentre i mercati monitorano le prospettive della banca centrale per il 2027.",
-      "title": "Decisione sui tassi di interesse della Federal Reserve"
-    },
-    "ja": {
-      "dek": "米連邦準備制度理事会（FRB）は新たな利上げを発表するとみられており、市場は2027年に向けた同中央銀行の展望を注視している。",
-      "title": "米連邦準備制度理事会（FRB）の金利決定"
-    },
-    "ko": {
-      "dek": "연방준비제도가 새로운 금리 인상을 발표할 것으로 예상되는 가운데, 시장은 2027년 중앙은행의 전망을 주시하고 있다.",
-      "title": "연방준비제도 금리 결정"
-    },
-    "pt": {
-      "dek": "Espera-se que a Reserva Federal anuncie uma nova ronda de subidas das taxas de juro, enquanto os mercados acompanham as perspetivas do banco central para 2027.",
-      "title": "Decisão da Reserva Federal sobre as taxas de juro"
-    },
-    "zh": {
-      "dek": "市场正密切关注美联储对2027年的展望，预计该行将宣布新一轮加息。",
-      "title": "美联储利率决议"
-    }
-  },
-  "updates": [
-    {
-      "at": "2026-12-07T08:23:00.000Z",
-      "id": "u-1796631780000-4ljg",
-      "kind": "result",
-      "locales": {
-        "de": {
-          "body": "Die Federal Reserve wird voraussichtlich eine Runde von Zinserhöhungen zum Jahresende einleiten, wie The Business Times und The Globe and Mail berichten. Marktdaten deuten darauf hin, dass die Wahrscheinlichkeit einer Zinserhöhung derzeit bei über 95 Prozent liegt, wie JournalArta und The Business Times melden.",
-          "headline": "Federal Reserve bereitet Zinserhöhung zum Jahresende vor"
-        },
-        "en": {
-          "body": "The Federal Reserve is expected to begin a round of year-end interest rate hikes, according to The Business Times and The Globe and Mail. Market data indicates that the probability of a rate increase is currently above 95 percent, as reported by JournalArta and The Business Times.",
-          "headline": "Federal Reserve prepares for year-end interest rate increase"
-        },
-        "es": {
-          "body": "Se espera que la Reserva Federal inicie una ronda de subidas de tipos de interés a final de año, según The Business Times y The Globe and Mail. Los datos del mercado indican que la probabilidad de un aumento de los tipos supera actualmente el 95 por ciento, tal y como informan JournalArta y The Business Times.",
-          "headline": "La Reserva Federal se prepara para una subida de tipos de interés a final de año"
-        },
-        "fr": {
-          "body": "La Réserve fédérale devrait entamer une série de hausses des taux d'intérêt en fin d'année, selon The Business Times et The Globe and Mail. Les données du marché indiquent que la probabilité d'une hausse des taux est actuellement supérieure à 95 %, comme le rapportent JournalArta et The Business Times.",
-          "headline": "La Réserve fédérale se prépare à une hausse des taux d'intérêt en fin d'année"
-        },
-        "it": {
-          "body": "La Federal Reserve dovrebbe avviare una serie di rialzi dei tassi di interesse entro la fine dell'anno, secondo quanto riportato da The Business Times e The Globe and Mail. I dati di mercato indicano che la probabilità di un aumento dei tassi è attualmente superiore al 95 percento, come riferito da JournalArta e The Business Times.",
-          "headline": "La Federal Reserve si prepara a un aumento dei tassi di interesse entro fine anno"
-        },
-        "ja": {
-          "body": "ビジネス・タイムズ紙およびグローブ・アンド・メール紙によると、米連邦準備制度理事会（FRB）は年末に向けた一連の利上げを開始する見通しである。ジャーナルアルタ紙およびビジネス・タイムズ紙の報道によれば、市場データは現在、利上げの確率が95％を超えていることを示している。",
-          "headline": "米連邦準備制度理事会、年末の利上げに向け準備"
-        },
-        "ko": {
-          "body": "비즈니스 타임스와 글로브 앤 메일 보도에 따르면, 미 연방준비제도(Fed)가 연말 금리 인상에 착수할 것으로 예상된다. 저널아르타와 비즈니스 타임스는 시장 데이터를 인용해 현재 금리 인상 확률이 95%를 상회하고 있다고 전했다.",
-          "headline": "미 연준, 연말 금리 인상 준비"
-        },
-        "pt": {
-          "body": "A Reserva Federal deverá iniciar uma ronda de subidas das taxas de juro no final do ano, segundo o The Business Times e o The Globe and Mail. Os dados de mercado indicam que a probabilidade de um aumento das taxas é atualmente superior a 95 por cento, conforme noticiado pelo JournalArta e pelo The Business Times.",
-          "headline": "Reserva Federal prepara aumento das taxas de juro para o final do ano"
-        },
-        "zh": {
-          "body": "据《商业时报》和《环球邮报》报道，美联储预计将开启新一轮年底加息。据《JournalArta》和《商业时报》报道，市场数据显示，目前加息的可能性已超过95%。",
-          "headline": "美联储准备在年底加息"
-        }
-      },
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmNsMkZxS2NNb3U3c0laMzFfcjd0LVU3ZVo0S1dLM2FrNGY0a3QwczFaMkU1MVJzVVFKaTFEQlFUam1WUnB4UFRMUGFqOVZCcHRhdUdfcGZOYmNUMnJEeHgzNzlpU1NkbXBHb212ZmtmVFd4b3ZIMk9iWEQzYnRxM0ZvM01ieVVxcFNTLWZRaE1WUmg4bmc1aExNMG04R2FPdG5CaVRVSDF0OEYya2xQUTRzWjVNZw?oc=5",
-          "title": "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes",
-          "outlet": "The Business Times",
-          "publishedAt": "2026-12-07T08:23:00.000Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzN1SWZXU3pZcExZV3dPQ2tudURCWF9TUXU2SVYyeDUtWWRnTzBhSnpLcnhwZ1BEN0NGTkVmeWc1QWxpWnA0ejAzOEp4UzZOeGxGZk5RcTc3Nm9wR3JoTndjR0VfbGVGeEFHeTAyejUzcjU4UmpkbHBlY1JjeTZjUEZYQjAxUHhpVkVZYTg3Wlh3S1pZTVJGRmFIT2VISzFFMnFWWHZwenJmams?oc=5",
-          "title": "Trump presses Federal Reserve for giant rate cut as hike odds top 95%",
-          "outlet": "JournalArta",
-          "publishedAt": "2026-12-07T08:05:39.000Z"
-        }
-      ],
-      "importance": 3
-    }
-  ],
+  "status": "live",
   "category": "business",
+  "importance": 4,
+  "topic": "Federal Reserve interest rate decision",
   "keywords": [
     "federal reserve",
-    "jerome powell",
     "interest rates",
-    "monetary policy",
-    "inflation",
-    "economy",
-    "fed",
-    "fomc"
+    "federal reserve chair",
+    "wars",
+    "markets",
+    "gold",
+    "stocks",
+    "economic projections"
   ],
-  "seenUrls": [
-    "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNjVMVXk4alpZa3hrWTdIbXdUVTlpNW5kd3FRdGZoWDdCRGtMSkFZRVhRRXpHZ1JRazViV0FtQ2F2NVA5SVQ2VkR6alkxOUFqXzNzdDBTb3dwcjIyZkpJSnp6M3BxdXd4OTNraG1SdmhwYTJCSFNOZzhZTE9UdVJ3bTZHMzBIaUxOOTJycXhjSXVLRGphamhKUFRkcThObklVMWdkMDVLRFJGVXR2V3g4RWN2TnQ5VVNaVG53WkYzRTV6VE1TSVlqTVBEVXNJTVlWak93TXQ0TlBJMjkwQThPTkQ4cTkyblFi?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VyYW56VVZCVmQzNFlsaVF1eW5DX1FWeDRLcWRXRGFuaFp1aXlzc3gzZVdZc1huOGhkMWFrSkgxX2E2ZHNmbWVSM0YweDVzUk40b1NSSXJ2aE14NmM5V1MwcFpraWdQRTVnYXN3UWlVSHl6WnFHZ0VMQWpCUEhtMjhjaGRrdnlHd1Etd29LS0lQOXdKUmdqenV5enZDN0tfcEYxUld3MGV1WWJQVm1rbnZjMGlVMTQ?oc=5",
-    "https://timesofindia.indiatimes.com/business/india-business/will-rbi-raise-repo-rates-again-in-february-hsbc-economist-answers/articleshow/136520772.cms",
-    "https://www.lemonde.fr/en/sports/article/2026/12/07/france-s-diallo-promises-change-in-bid-to-replace-infantino-as-head-of-fifa_6797188_9.html",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmNsMkZxS2NNb3U3c0laMzFfcjd0LVU3ZVo0S1dLM2FrNGY0a3QwczFaMkU1MVJzVVFKaTFEQlFUam1WUnB4UFRMUGFqOVZCcHRhdUdfcGZOYmNUMnJEeHgzNzlpU1NkbXBHb212ZmtmVFd4b3ZIMk9iWEQzYnRxM0ZvM01ieVVxcFNTLWZRaE1WUmg4bmc1aExNMG04R2FPdG5CaVRVSDF0OEYya2xQUTRzWjVNZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dVNJY0tCTDNhNDFPQTkxbElCeWlaOHJ1UW5naWdoRUZVaFFnV2FRdU45WnhKUlZrUzlHSWdDeV85NDB5RkFvRG8wbkF3bTFmSDctLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzN1SWZXU3pZcExZV3dPQ2tudURCWF9TUXU2SVYyeDUtWWRnTzBhSnpLcnhwZ1BEN0NGTkVmeWc1QWxpWnA0ejAzOEp4UzZOeGxGZk5RcTc3Nm9wR3JoTndjR0VfbGVGeEFHeTAyejUzcjU4UmpkbHBlY1JjeTZjUEZYQjAxUHhpVkVZYTg3Wlh3S1pZTVJGRmFIT2VISzFFMnFWWHZwenJmams?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-    "https://www.scmp.com/week-asia/politics/article/3377109/thai-pm-faces-no-confidence-debate-over-corruption-and-economy",
-    "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-    "https://www.straitstimes.com/world/un-raises-2027-aid-appeal-to-37-billion-as-ebola-el-nino-fuel-needs",
-    "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy"
-  ],
-  "startedAt": "2026-12-07T10:16:33.177Z",
-  "updatedAt": "2026-12-08T01:39:38.539Z",
-  "importance": 4,
+  "startedAt": "2026-12-08T22:36:45.208Z",
+  "endedAt": null,
+  "updatedAt": "2026-12-08T22:36:45.208Z",
+  "articleSlug": null,
+  "sourceCount": 5,
   "wantsStats": true,
-  "articleSlug": "federal-reserve-interest-rate-decision",
-  "sourceCount": 2,
-  "seenHeadlines": []
+  "updates": [],
+  "seenUrls": [],
+  "seenHeadlines": [],
+  "locales": {
+    "en": {
+      "title": "Federal Reserve interest rate decision",
+      "dek": "Investors await the Fed's policy announcement and accompanying economic projections."
+    },
+    "de": {
+      "title": "Zinsentscheidung der Federal Reserve",
+      "dek": "Investoren warten auf die Politikankündigung der Fed und die dazugehörigen Wirtschaftsprognosen."
+    },
+    "fr": {
+      "title": "Décision sur les taux d'intérêt de la Réserve fédérale",
+      "dek": "Les investisseurs attendent l'annonce de politique de la Fed ainsi que les projections économiques associées."
+    },
+    "es": {
+      "title": "Decisión sobre la tasa de interés de la Reserva Federal",
+      "dek": "Los inversores esperan el anuncio de política de la Fed y las proyecciones económicas adjuntas."
+    },
+    "it": {
+      "title": "Decisione sui tassi di interesse della Federal Reserve",
+      "dek": "Gli investitori attendono l'annuncio di politica della Fed e le relative proiezioni economiche."
+    },
+    "zh": {
+      "title": "美联储利率决策",
+      "dek": "投资者正等待美联储的政策声明及伴随的经济预测。"
+    },
+    "pt": {
+      "title": "Decisão da taxa de juro do Federal Reserve",
+      "dek": "Investidores aguardam o anúncio de política da Fed e as projeções económicas associadas."
+    },
+    "ja": {
+      "title": "連邦準備制度理事会（FRB）の金利決定",
+      "dek": "投資家はFRBの政策発表と付随する経済予測を待っている。"
+    },
+    "ko": {
+      "title": "연방준비제도 이자율 결정",
+      "dek": "투자자들은 연준의 정책 발표와 동반되는 경제 전망을 기다리고 있다."
+    }
+  },
+  "article": null,
+  "meta": {
+    "createdBy": "bots/live.mjs",
+    "outlets": [
+      "MarketWatch",
+      "PBS",
+      "Anadolu Ajansı",
+      "Moomoo",
+      "Bloomberg.com"
+    ]
+  }
 }
