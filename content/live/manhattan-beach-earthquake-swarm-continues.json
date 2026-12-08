@@ -1,192 +1,74 @@
 {
-  "meta": {
-    "outlets": [
-      "NBC Los Angeles",
-      "ABC7 Los Angeles",
-      "CBS News",
-      "San Luis Obispo Tribune",
-      "GV Wire",
-      "Ventura County Star"
-    ],
-    "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "nvidia/nemotron-3.5-bolt-e4b"
-  },
   "slug": "manhattan-beach-earthquake-swarm-continues",
-  "topic": "Manhattan Beach earthquake swarm continues",
-  "status": "ended",
-  "article": {
-    "slug": "manhattan-beach-earthquake-swarm-continues",
-    "reason": "1 new update(s)",
-    "locales": {
-      "de": {
-        "dek": "Ein Erdbeben der Stärke 3,3 erschütterte in der Nähe von Manhattan Beach am 5. Dezember 2026.",
-        "body": [
-          "Ein Erdbeben der Stärke 3,3 erschütterte in der Nähe von Manhattan Beach am 5. Dezember 2026.",
-          "CBS News berichtete von einem vorläufigen Erdbeben der Stärke 3,3 in der Nähe von Manhattan Beach, und die San Luis Obispo Tribune berichtete von einem Erdbeben der Stärke 3,3 nahe Manhattan Beach, CA am 5. Dez.",
-          "Beide Medien bestätigten die Stärke und den Ort und etablierten das Ereignis als das jüngste in einem andauernden Schwarm.",
-          "Das Erdbeben wurde am 5. Dezember 2026 gegen 15:37 UTC registriert, laut bestätigten Zeitstempeln.",
-          "Keine Berichte über Schäden oder Verletzungen begleiteten die bestätigten Stärkenmessungen der beiden Medien.",
-          "Das Ereignis markiert einen weiteren Vorfall in einer Sequenz seismischer Aktivität in der Nähe des Manhattan Beach-Gebiets."
-        ],
-        "facts": [
-          "Ein Erdbeben der Stärke 3,3 wurde in der Nähe von Manhattan Beach am 5. Dezember 2026 registriert",
-          "CBS News berichtete von einer vorläufigen Stärke von 3,3",
-          "Die San Luis Obispo Tribune bestätigte ein Erdbeben der Stärke 3,3 nahe Manhattan Beach, CA",
-          "Das Ereignis ereignete sich am 5. Dezember 2026 gegen 15:37 UTC",
-          "Es wurden keine zusätzlichen Berichte über Schäden oder Verletzungen in den bestätigten Aktualisierungen bestätigt"
-        ],
-        "title": "Erdbeben-Schwarm setzt sich in der Nähe von Manhattan Beach, CA fort",
-        "context": "Die seismische Aktivität im Gebiet von Manhattan Beach ist Teil eines breiteren Erdbebenmusters für die Region Südkalifornien, die regelmäßige tektonische Aktivität entlang von Verwerfungen erfährt."
-      },
-      "en": {
-        "dek": "A 3.3-magnitude earthquake struck near Manhattan Beach on December 5, 2026.",
-        "body": [
-          "A 3.3-magnitude earthquake struck near Manhattan Beach on December 5, 2026.",
-          "CBS News reported a preliminary 3.3-magnitude earthquake near Manhattan Beach, and the San Luis Obispo Tribune reported an earthquake of magnitude 3.3 close to Manhattan Beach, CA on Dec. 5.",
-          "Both outlets confirmed the magnitude and location, establishing the event as the latest in a continuing swarm.",
-          "The earthquake was recorded at approximately 15:37 UTC on December 5, 2026, according to the verified timestamps.",
-          "No reports of damage or injury accompanied the confirmed magnitude readings from the two outlets.",
-          "The event marks another occurrence in a sequence of seismic activity near the Manhattan Beach area."
-        ],
-        "facts": [
-          "A 3.3-magnitude earthquake was recorded near Manhattan Beach on December 5, 2026",
-          "CBS News reported the preliminary magnitude as 3.3",
-          "The San Luis Obispo Tribune confirmed a magnitude 3.3 earthquake close to Manhattan Beach, CA",
-          "The event occurred on December 5, 2026 at approximately 15:37 UTC",
-          "No additional damage or injury reports were confirmed in the verified updates"
-        ],
-        "title": "Earthquake swarm continues near Manhattan Beach, CA",
-        "context": "Seismic activity in the Manhattan Beach area is part of a broader earthquake pattern for the Southern California region, which experiences regular tectonic activity along fault lines.",
-        "imageCaption": ""
-      }
-    },
-    "versions": [],
-    "updatedAt": "2026-12-05T21:30:40.862Z"
-  },
-  "endedAt": "2026-12-05T21:30:33.583Z",
-  "locales": {
-    "de": {
-      "dek": "Nachbeben folgen auf ein Erdbeben der Stärke 3,3 eine Woche nach einem Beben der Stärke 5,0",
-      "title": "Erdbebenschwarm in Manhattan Beach hält an"
-    },
-    "en": {
-      "dek": "Aftershocks follow a 3.3-magnitude quake one week after a 5.0 event",
-      "title": "Manhattan Beach earthquake swarm continues"
-    },
-    "es": {
-      "dek": "Las réplicas siguen a un terremoto de magnitud 3,3 una semana después de un evento de magnitud 5,0",
-      "title": "Continúa el enjambre sísmico de Manhattan Beach"
-    },
-    "fr": {
-      "dek": "Des répliques font suite à un séisme de magnitude 3,3 une semaine après un événement de magnitude 5,0",
-      "title": "L'essaim sismique de Manhattan Beach se poursuit"
-    },
-    "it": {
-      "dek": "Scosse di assestamento dopo un terremoto di magnitudo 3.3, una settimana dopo un evento di magnitudo 5.0",
-      "title": "Continua lo sciame sismico di Manhattan Beach"
-    },
-    "ja": {
-      "dek": "マグニチュード3.3の地震の後余震が発生。5.0の地震から1週間経過",
-      "title": "マンハッタンビーチの地震群は継続"
-    },
-    "ko": {
-      "dek": "5.0 규모 지진 발생 1주일 후 3.3 규모 지진에 여진 발생",
-      "title": "맨해튼 비치 지진군 지속"
-    },
-    "pt": {
-      "dek": "Réplicas sucedem a um sismo de magnitude 3,3 uma semana após um evento de magnitude 5,0",
-      "title": "Enxame sísmico em Manhattan Beach continua"
-    },
-    "zh": {
-      "dek": "5.0级地震一周后发生3.3级地震，随后有余震。",
-      "title": "曼哈顿海滩地震群活动持续"
-    }
-  },
-  "updates": [
-    {
-      "at": "2026-12-05T15:37:51.000Z",
-      "id": "u-1796485071000-wqsn",
-      "kind": "breaking",
-      "locales": {
-        "de": {
-          "body": "CBS News berichtete über ein vorläufiges Erdbeben der Stärke 3,3 nahe Manhattan Beach, und die San Luis Obispo Tribune berichtete von einem Erdbeben der Stärke 3,3 in der Nähe von Manhattan Beach, CA, am 5. Dezember.",
-          "headline": "Erdbeben der Stärke 3,3 nahe Manhattan Beach am 5. Dezember"
-        },
-        "en": {
-          "body": "CBS News reported a preliminary 3.3-magnitude earthquake near Manhattan Beach, and the San Luis Obispo Tribune reported an earthquake of magnitude 3.3 close to Manhattan Beach, CA on Dec. 5.",
-          "headline": "3.3 magnitude earthquake struck near Manhattan Beach on December 5"
-        },
-        "es": {
-          "body": "CBS News informó de un terremoto preliminar de magnitud 3.3 cerca de Manhattan Beach, y el San Luis Obispo Tribune reportó un terremoto de magnitud 3.3 cerca de Manhattan Beach, CA, el 5 de diciembre.",
-          "headline": "Terremoto de magnitud 3.3 cerca de Manhattan Beach el 5 de diciembre"
-        },
-        "fr": {
-          "body": "CBS News a rapporté un tremblement de terre préliminaire de magnitude 3,3 près de Manhattan Beach, et le San Luis Obispo Tribune a signalé un séisme de magnitude 3,3 près de Manhattan Beach, CA, le 5 décembre.",
-          "headline": "Tremblement de terre de magnitude 3,3 près de Manhattan Beach le 5 décembre"
-        },
-        "it": {
-          "body": "CBS News ha riportato un terremoto preliminare di magnitudo 3.3 vicino a Manhattan Beach, e il San Luis Obispo Tribune ha segnalato un terremoto di magnitudo 3.3 vicino a Manhattan Beach, CA, il 5 dicembre.",
-          "headline": "Terremoto di magnitudo 3.3 vicino a Manhattan Beach il 5 dicembre"
-        },
-        "ja": {
-          "body": "CBS Newsはマグニチュード3.3の前震を報告し、サンルイスオビスポ・トリビューンは12月5日にカリフォルニア州マンハッタンビーチ近郊でマグニチュード3.3の地震が発生したと報じた。",
-          "headline": "マンハッタンビーチ近郊でマグニチュード3.3の地震、12月5日に発生"
-        },
-        "ko": {
-          "body": "CBS 뉴스는 맨해튼비치 인근에서 규모 3.3의 예비 지진이 발생했다고 보도했고, 샌루이스오비스포 트리뷴은 12월 5일 캘리포니아주 맨해튼비치 부근에서 규모 3.3의 지진이 발생했다고 보도했다.",
-          "headline": "12월 5일 맨해튼비치 인근에서 규모 3.3 지진 발생"
-        },
-        "pt": {
-          "body": "A CBS News reportou um terramoto preliminar de magnitude 3.3 perto de Manhattan Beach, e o San Luis Obispo Tribune reportou um terramoto de magnitude 3.3 perto de Manhattan Beach, CA, a 5 de dezembro.",
-          "headline": "Terramoto de magnitude 3.3 atingiu perto de Manhattan Beach a 5 de dezembro"
-        },
-        "zh": {
-          "body": "CBS News报道了曼哈顿海滩附近初步3.3级地震，San Luis Obispo Tribune报道了12月5日加州曼哈顿海滩附近发生3.3级地震。",
-          "headline": "12月5日曼哈顿海滩附近发生3.3级地震"
-        }
-      },
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzZtMk12V1ZzTEhWQWdqTGg3ZVg2UGVNYlN1eDJVS3BqaFZTempGSExDbkd5dUV0aEN4Q1BzQmVWOFVqOHNaZ2YtTUVGWEZsTF9UN1J5MGVOdGpfYlZFMTZKeGlaQjVJUGZXaWNEWWVwUlFxQUNwNUF5bmk1dmhqX2ZHcEc?oc=5",
-          "title": "Preliminary 3.3-magnitude earthquake recorded near Manhattan Beach",
-          "outlet": "CBS News",
-          "publishedAt": "2026-12-05T15:37:51.000Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWnRJOFdfeElmR1Z3dVRLSi16c3Rna2NadVdtR2pPQ0lUU05aVWd1cWs1S2s0d2M1VmtSYTM3emdMZWloRjlLOXZxX3MyS3VSd3RvUjNPb05nSy00d19YMHhwQ01tbEQza0d6b0JYdGFTN2QxZVAyZnFKa1NNdldKTXJoRlI0UQ?oc=5",
-          "title": "Earthquake of magnitude 3.3 reported close to Manhattan Beach, CA on Dec. 5",
-          "outlet": "San Luis Obispo Tribune",
-          "publishedAt": "2026-12-05T15:34:06.000Z"
-        }
-      ],
-      "importance": 3
-    }
-  ],
+  "status": "live",
   "category": "science",
+  "importance": 5,
+  "topic": "Manhattan Beach earthquake swarm continues",
   "keywords": [
     "manhattan beach",
     "california",
+    "earthquake",
+    "3.7 magnitude",
     "aftershocks",
-    "3.3-magnitude",
-    "5.0 quake",
-    "seismic activity"
+    "los angeles"
   ],
-  "seenUrls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHBtT1ZLV3R1N2tfSElVOHh0Qjg1RG5vM1VFSWMxY0Rwb2dUR0tQcFJkYUQ3MjRQV1ZDSi0zUVZoTjE2V0QwZGRPSGxSd2h6ZWhlandOb0g5Y3VEVjc5eDkwZzdUbUlSems5MFozVm51QWppUlMtNDViLTFHaUJmeUR2NWdBVnh6WlR1aEhmdWNfaC1mVjBsa3pGTGVFQndCdE1vYVoyRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0pNaW1hWFhCZ3VQSy1UVDV3VWswU3pGVzh4YkpFZG5BTkVtMkVCazlnZVNqQThfR0dma1NpYWQyYndPejYteDFsbUw3dXBnQURHM2s0YkFjRmJGOXBVWUZaMGlYZmhyZFQ4V2V0b2M1QTdiUW9wSFNSZVlVZGVVcjAxWnFCY25KLTcxOFRJRm80RzdR0gGcAUFVX3lxTE1vTlFEd2JXTUtVNmhFSENycFpRUk1pT3dfOTJKQVBKY3FYUThOeUs4MWU5am1kQUZSeUJHNVlCdGFPYXVEci01aldWYjQ4bks2RXgxVmgteHNIUkJfWUpmR01qMFFsSnV0Z1d2RVNvSnhhNVZRWUFOS0pIVzZ4MFEyckhhbHlrY2Z5UENLaGwzSXM3NXBYeUpoak5QZA?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTFmZno1OWZQd1RzeHlMekRuX2ppTGFNcjNzcE5jNnpBQm9iMjZObUN6cldibm9SQV9ZajVFMVRLWjNCWWs3ZVZXNFRYRU83dE5BZ0dqaWdmU1J0MG1yQ2ZiLXdCczBMdExpUTU3dFNHYm90LXNMLVQ3Z3V0WGJaV1ZNT1lOLVgzUEsyZHpCZllvWl9rNk5ZZWVvU0dQNlkwdVVmYWs5RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlXaWU2RkJYUzBwakhyYXNyS3JBVlpxYW9aNWtaVl81TThrd1l2SzNBQ0VXWWZoTVRGWGpjUlowTVFUQjZvSWlMQlFicEhmeHczQjZBdUZpRlVpbFVhTXA4Wlh6ZlVmMVJteE5qeFdLelhkVnZOZi1CalhMbVhYd3kwU2l6U2NfRXBXbQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXVsUkxfT1RTY3lkeHk2ZU1DX1RUTDNQNEhzRkp5U2oxSlNqYkYxMHd0NXMyR0hoWTltN3FSR29rYmt5TG9mY0ZDTEhKTFFyV0pfOXIzbmxlM0lUTmR2NER4M3VfRmpEYzJITmpUSzRja3lsU3F4R09BT0ZuNTA2ZGxyV3JWWldzVmQ5RHRvMm9SMXJQZjJSTHNZRTZYTkM5Nl92ejktaVLSAa4BQVVfeXFMT1BzbDJMNGM3cmJJUjh6ejY5WlVzLXpTZUppU2FpbkM1X3VGeDBlVGpMdXpSVUpvaVBVNVZ2SDllLW1SZHlQeWNWYzBIQnpjeFRXMTdzb3ZUWlVjYUdzUDBxMGU5QjREbE1qcG53Si05MmhQVFh6SFZRbTFHVVhHcWZ4djhYZmVRUDkycEJlZ0ZaMnByWjBQbmdubHhJbllsU01FNkNERm5xTVRiLWdR?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGFReTVXbzNoTE4wOXlrc1hJZmc0THZURXhwc0VDOTZDLWFILXhHNzczTlhsc21hWS12dGVpU0IxZmNqZk9La2VVR1U4TDhudF96dlhrenc5NFZGTk9OdDZzLWMtcU5VOVhDX1VQV3hpSlNlNjl3NWpSSnItNXlqN2lqT1Vja0FNaTV2a2NSbjBaMmlJZGFqUloyR3A0UzZVR0NDcEFkcnB2TTJNMmt6VUtCdG9vR0Nsb3NncWNmR3gzLWhLWHc?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTFRQZ1BraG5DSVZBSUVSWVZFZlFIZGphRmNsSWJyVmN2RW5UYjhha2sxTGt5X3h3WjNacFdtSnpZVXc1ZG1SOGJLYkFIU1I4bzJPZUd0S1FlY2x4NjZwN2RhMkVJRXItLXRLNko3eUNNZlJQMjl0WDF0STVhNEtLMjAxc2RkNF9NUm9fSm1xSG1zcjhnRURueWJReGdCaktBSDFHRUdBMm5CT0xEdVlmdC1NTHlZc1ZRdkVGTW96aGlKQXJUanlJSTRFRUl0UlgtSUtTMFV3bmlCUW9pekQ0?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzZtMk12V1ZzTEhWQWdqTGg3ZVg2UGVNYlN1eDJVS3BqaFZTempGSExDbkd5dUV0aEN4Q1BzQmVWOFVqOHNaZ2YtTUVGWEZsTF9UN1J5MGVOdGpfYlZFMTZKeGlaQjVJUGZXaWNEWWVwUlFxQUNwNUF5bmk1dmhqX2ZHcEc?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWnRJOFdfeElmR1Z3dVRLSi16c3Rna2NadVdtR2pPQ0lUU05aVWd1cWs1S2s0d2M1VmtSYTM3emdMZWloRjlLOXZxX3MyS3VSd3RvUjNPb05nSy00d19YMHhwQ01tbEQza0d6b0JYdGFTN2QxZVAyZnFKa1NNdldKTXJoRlI0UQ?oc=5"
-  ],
-  "startedAt": "2026-12-05T21:29:02.846Z",
-  "updatedAt": "2026-12-06T09:36:07.942Z",
-  "importance": 5,
+  "startedAt": "2026-12-08T01:39:31.409Z",
+  "endedAt": null,
+  "updatedAt": "2026-12-08T01:39:31.409Z",
+  "articleSlug": null,
+  "sourceCount": 6,
   "wantsStats": false,
-  "articleSlug": "manhattan-beach-earthquake-swarm-continues",
-  "sourceCount": 2,
-  "seenHeadlines": []
+  "updates": [],
+  "seenUrls": [],
+  "seenHeadlines": [],
+  "locales": {
+    "en": {
+      "title": "Manhattan Beach earthquake swarm continues",
+      "dek": "Multiple tremors reported in the Los Angeles area, with the largest measuring 3.7 magnitude"
+    },
+    "es": {
+      "title": "Continúa el enjambre sísmico de Manhattan Beach",
+      "dek": "Se reportaron múltiples temblores en el área de Los Ángeles, siendo el más grande de magnitud 3.7"
+    },
+    "fr": {
+      "title": "Série de tremblements de terre à Manhattan Beach se poursuit",
+      "dek": "Plusieurs secousses ont été signalées dans la région de Los Angeles, la plus forte mesurant 3,7 sur l'échelle de magnitude"
+    },
+    "de": {
+      "title": "Erdbeben-Schwarm in Manhattan Beach setzt sich fort",
+      "dek": "Mehrere Erschütterungen wurden im Großraum Los Angeles gemeldet, wobei die stärkste eine Magnitude von 3,7 erreichte"
+    },
+    "zh": {
+      "title": "曼哈顿海滩地震群持续",
+      "dek": "洛杉矶地区报告了多次震动，最大震级为3.7级"
+    },
+    "it": {
+      "title": "Continua lo sciame sismico a Manhattan Beach",
+      "dek": "Sono stati segnalati più tremori nell'area di Los Angeles, con il più grande che ha misurato 3,7 sulla scala di magnitudo"
+    },
+    "pt": {
+      "title": "Enxame sísmico em Manhattan Beach continua",
+      "dek": "Múltiplos tremores reportados na área de Los Angeles, sendo o maior com magnitude de 3.7"
+    },
+    "ja": {
+      "title": "マンハッタンビーチの地震群が継続",
+      "dek": "ロサンゼルス地域で複数の微動が報告されており、最大震度はマグニチュード3.7でした"
+    },
+    "ko": {
+      "title": "맨해튼 비치 지진군 지속",
+      "dek": "로스앤젤레스 지역에서 다수의 진동이 보고되었으며, 가장 큰 지진은 규모 3.7을 기록했다"
+    }
+  },
+  "article": null,
+  "meta": {
+    "createdBy": "bots/live.mjs",
+    "outlets": [
+      "KTLA",
+      "CBS News",
+      "USA Today",
+      "Sacramento Bee",
+      "Nacionale",
+      "NBC Bay Area"
+    ]
+  }
 }
