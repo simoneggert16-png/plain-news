@@ -1,9 +1,131 @@
 {
+  "meta": {
+    "outlets": [
+      "MarketWatch",
+      "PBS",
+      "Anadolu Ajansı",
+      "Moomoo",
+      "Bloomberg.com"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-bolt-e4b"
+  },
   "slug": "federal-reserve-interest-rate-decision",
-  "status": "live",
-  "category": "business",
-  "importance": 4,
   "topic": "Federal Reserve interest rate decision",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Investoren warten auf die Politikankündigung der Fed und die dazugehörigen Wirtschaftsprognosen.",
+      "title": "Zinsentscheidung der Federal Reserve"
+    },
+    "en": {
+      "dek": "Investors await the Fed's policy announcement and accompanying economic projections.",
+      "title": "Federal Reserve interest rate decision"
+    },
+    "es": {
+      "dek": "Los inversores esperan el anuncio de política de la Fed y las proyecciones económicas adjuntas.",
+      "title": "Decisión sobre la tasa de interés de la Reserva Federal"
+    },
+    "fr": {
+      "dek": "Les investisseurs attendent l'annonce de politique de la Fed ainsi que les projections économiques associées.",
+      "title": "Décision sur les taux d'intérêt de la Réserve fédérale"
+    },
+    "it": {
+      "dek": "Gli investitori attendono l'annuncio di politica della Fed e le relative proiezioni economiche.",
+      "title": "Decisione sui tassi di interesse della Federal Reserve"
+    },
+    "ja": {
+      "dek": "投資家はFRBの政策発表と付随する経済予測を待っている。",
+      "title": "連邦準備制度理事会（FRB）の金利決定"
+    },
+    "ko": {
+      "dek": "투자자들은 연준의 정책 발표와 동반되는 경제 전망을 기다리고 있다.",
+      "title": "연방준비제도 이자율 결정"
+    },
+    "pt": {
+      "dek": "Investidores aguardam o anúncio de política da Fed e as projeções económicas associadas.",
+      "title": "Decisão da taxa de juro do Federal Reserve"
+    },
+    "zh": {
+      "dek": "投资者正等待美联储的政策声明及伴随的经济预测。",
+      "title": "美联储利率决策"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1796846720000-05in",
+      "at": "2026-12-09T20:05:20.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Federal Reserve raised rates to 4.00-4.25 percent range",
+          "body": "The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4% to 4.25% according to 1."
+        },
+        "es": {
+          "headline": "La Reserva Federal subió los tipos al rango del 4,00% al 4,25%",
+          "body": "El Comité Federal de Mercado Abierto (FOMC) de 12 miembros votó unánimemente por subir los tipos a un rango objetivo entre el 4% y el 4,25% según 1."
+        },
+        "fr": {
+          "headline": "La Réserve fédérale a relevé les taux à la fourchette de 4,00 à 4,25 pour cent",
+          "body": "Le Comité fédéral de marché ouvert (FOMC) de 12 membres a voté à l'unanimité pour relever les taux à une fourchette cible comprise entre 4 % et 4,25 % selon la source 1."
+        },
+        "it": {
+          "headline": "La Federal Reserve ha aumentato i tassi al range 4,00-4,25 percento",
+          "body": "Il Comitato di Mercato Aperto Federale (FOMC) di 12 membri ha votato all'unanimità per aumentare i tassi a un intervallo target tra il 4% e il 4,25% secondo la fonte 1."
+        },
+        "zh": {
+          "headline": "美联储将利率提高至4.00-4.25百分点区间",
+          "body": "根据1的报道，由12名成员组成的联邦公开市场委员会（FOMC）一致投票决定将利率提高至4%至4.25%的目标区间。"
+        },
+        "ja": {
+          "headline": "連邦準備制度理事会、金利を4.00～4.25パーセントの範囲に引き上げ",
+          "body": "12名の連邦公開市場委員会（FOMC）は、1によれば、金利を4%から4.25%の目標範囲に引き上げることで満場一致で投票した。"
+        },
+        "pt": {
+          "headline": "A Reserva Federal aumentou as taxas para a faixa de 4,00-4,25 por cento",
+          "body": "O Comité de Mercado Aberto Federal (FOMC), composto por 12 membros, votou unanimemente pelo aumento das taxas para uma faixa alvo entre 4% e 4,25% de acordo com 1."
+        },
+        "de": {
+          "headline": "Federal Reserve erhöht Zinsen auf 4,00-4,25 Prozentbereich",
+          "body": "Das 12-köpfige Federal Open Market Committee (FOMC) stimmte einstimmig für eine Erhöhung der Zinsen auf einen Zielbereich zwischen 4 % und 4,25 % gemäß 1."
+        },
+        "ko": {
+          "headline": "연준, 금리 4.00-4.25% 범위로 인상",
+          "body": "12명으로 구성된 연방공개시장위원회(FOMC)는 만장일치로 목표 범위를 4%에서 4.25%로 인상하기로 결정했다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "El PaÃ­s",
+          "title": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
+          "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
+          "publishedAt": "2026-12-09T20:05:20.000Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+          "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+          "publishedAt": "2026-12-09T20:05:12.000Z"
+        },
+        {
+          "outlet": "CNA",
+          "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+          "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
+          "publishedAt": "2026-12-09T19:25:00.000Z"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "US Federal Reserve raises rates and signals more hikes in 2027 despite Trump's call for cuts",
+          "url": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+          "publishedAt": "2026-12-09T19:18:48.000Z"
+        }
+      ]
+    }
+  ],
+  "category": "business",
   "keywords": [
     "federal reserve",
     "interest rates",
@@ -14,62 +136,49 @@
     "stocks",
     "economic projections"
   ],
+  "seenUrls": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
+    "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+    "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+    "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
+    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3VydDVZZ2Vja1ZjQ0RDRThNU3QyckozRXpUZW54S0h6NmhPMjVzRzE2YjhKZUtlN0N3YkxuTWFEY05NcjZGckNXMzdYa3pvQkVibmpwTUN5Z2JyRzBkTy0xemZXS1BnQXlWU2FGLXhiLVVCWS1JaldzSE5zb3FjeFlfdTh1Q2tGcmJGUFZxTzdpOEhudVlZekZYYi1MQ3dwa0h0YWRLd0dubDlzd25Ca0NQcVRqMmN5T3JDX09aQ3FFd0x1Z2c?oc=5",
+    "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+    "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
+    "https://en.yna.co.kr/view/AEN20261210000551315",
+    "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans",
+    "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+    "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+    "https://thehill.com/business/6269530-watch-live-kevin-warsh-federal-reserve-rate-increase-press-conference/",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVZWYURqTlY5cGlJYlRFRkNCamVpY2NoZHFWT1RSUl9Xd3FaaWlrU2pBX3dWMF9mOXMwOWZvMUgyY0JRZ0tfWC0ydkZiX1k2dkN0MmdpTHM0dGJZYXY2ajNIeUdUUnJtQm1IbDNxdzhLamJqNDVjM1NrLUlRMVhBamFJZzJIU2FBbFc5XzNneF8zVS1YYkFsR2txM3oxN0ZPVTZKd3drdFhTcDFlWFExYUlRZzZDdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3lEWTAzYkFRUDZHckVhQzZzYmRwOV9jcWZkb3A0Tnc5QmoxQXFOZlpFYUZNM1Vqb1pnbEc4aTNDWEZ2dnNXelRsNVNQN3Y4ZDlBQXVVRV9fRGhlWFljTUJGVDdZdFhUZEhaQ1JmY01vN2RoLUlUeEpCQzRPTHJLMXFPU0lBRkhQZFhTajFWVXJXV0hBMFAxY1JPbWN3cVdKWFpJZXdPQ19Ha3PSAbABQVVfeXFMTjhsT0hYQ2JCV2x5X1BDNjdLRWtwekxxWFV0ZkxEUHpaeHd0X3ZuTGQyUnA0NDhyVENvOThqMWtvT080MXV1NjJVamxwdUc5R2FFeHhJR1l0Z3ktOURLUEZXYW9ocm9acXoxTk5MNmlJa0p3MDVNUzVkbGRUVDcwUmJpQXM2MnFfUmxaYl9jTzVRV1Z3VDE1RElDcjlHbm16bi1rQW5tWFlVdUJCN19pV24?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1BvNUpyQktCRTJFUG5QSEZneGlUSHdEQ2s5aG5ZMXFyNVBpS1pyYk9CUmVrcU1ReExtMUJYSXFNTWlGeFBaVVFFRE90dVpYZjdCUDZHbVdWcEZIUUFBV1BBVHdJUWx6NExIcEJnUHpOQkhueGJQRmdpcy0zU3J3OFVfemI3QzB6ZndDZEtzZ09sUlV5c0dLYXE0bEZqOXg2TFRNTTJUT0Z0d0JRSWZWQ9IBtgFBVV95cUxPRHM3ZUdYS2ZfYzdZV2hLajdfRkxmZEJ4dnptNUJHWEY0WTR6bG9EVHh2REhHZkRoTnFXcWZ0Nl90Wk1lV0MwZG84ajhBYUpZQlFjZVc2SDczdG1EQzBOWXViekNxMjN1ZWUzRTJoT1pvczJOZGQ0S2tRMC15MHpXdENxaWNJa3oweDM3WFRtT2NKTU93bWRaWUVOaDE3Zk96ZmptZnJqT18xY01DclZtMVhBYVlkZw?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+    "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+    "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/",
+    "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+    "https://timesofindia.indiatimes.com/business/international-business/us-federal-reserve-chair-kevin-warsh-led-fomc-raises-interest-rate-to-4-4-25-range/articleshow/136602565.cms",
+    "https://en.yna.co.kr/view/AEN20261210000500315",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
+    "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+    "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm00a2lDWXBtMUZuaUQ0QlRqOUVZb0pxbk5mLUtQWmpEdzBvaDRJZDFfaEEzT255V1BwN1p1M3pyaGp2RUdJZFNyTEJJRjdsZlFKM0J5aFhRQ1hZRGtLcmFJUkZBTG8zLXBvR1k4UHlNX0VQZFVHZmNpY0RqMkY1OUFaaFdjbFN5Y21jQzdJS2hVOFBwdE9ZZUVTOUpILS1UTWfSAacBQVVfeXFMTnhScUxkWjU4YkkyQ0dWZGxFSW53WmNSS2ptbTVRWHhLM0hwSUpFelRNTlRHcVJ3WEk3VkJnQmFlVlI4aXVBd0pBc05ITzBYNmtkTXdSa1k1RWp5REhsOG1pM0Q0STNKei10MDQ5OWRiRzRXZEw4TktpcENpdWlGS2pJMGpMblBpSkhxSjA4YWVoSExVOTJWTlE2ZmppaXR5ZzhUdzlOZ00?oc=5",
+    "https://news.google.com/rss/articles/CBMivAhBVV95cUxQN2R3dnB0a3JseFhRdXFCV2dBdjdGYTVmcUtzaDc1MktKMGtHb3dYWG1hUVhTelY2aDVpcjBLdEhsRjhhMnBZc1kyWVpCMkNzLTZTOXoyWlFHeEJqY2FmQmkwUFRwZ09wbjdscFY4YXZzaTNzaW1DeDBJSVlvM19kNEFzb2FsdldiS0VVMzdIeWNXMHF4VmhJMVFWNTI0dXJ3Q1R5NzJlaVp0ZjVDN2p2SlJGVjNQNWR5aXREOFVwcWpUTDV0cXpURHBOdnkzYW9pSnd1UU1vU1ZrNHozVFBLRE94T0N5T1Z6dWRxbl9vYXdyeHlBTU5YbWw1Ukd2WG5jdkEwdGM3OV81TWotenUxUXdFZEhwVU9MZUxBRG01SGRHMml4WWtkX3FJa2ZTZjQwTm54ZUlWTDdnRWJGd1FXRGVoeWRhY1Z2NEUzck50TWZYUjVaWkJzSVNoZ2lPZXp3WjNJOENLVDZJeHJ2YldrclBDbmdvTTQwNnBlYUlGM2MwSVhmNW5mSWJfOWYzMVk1N3Rlc29waGRvSWVBUTdDRWxPNGY2VzJKa0pwQlVXR1hEdHpfaldIbmg5Mmt0bE9aM21hRUdMMUs1MzZTdTdNaWhGRUJ2ZERmSUJIa1VIZ1JnMWZDeWtZSTZ2aXFDaDJteG5NcDdFYy0zcWd5Z19jTVNrU1BCUXVGWWwxWEFBc1pjNUhhR09VSGRFOXNURzdhZUppeklPakdpRGc4V3ZCOEowdHdGYmFTTFY2SkJuYWJQaVc0OUdoUWxWeWJKQWh2ZzVXeDRESE9RSkNHMWo3aElMMldfYU1vX25IblpNX2pJSFk2U0UxM0wxZnlaWldvWjhGbHo4VV9VRGd4cW5Bd0pqdkFWX2otLWhvY0FOWnlSd2k1RjdwVTFVSEdYR3VRMDBnaklZQU10UmpoOVpTUE9MVG83a2E3b0VXS2N3SC1CZzFrMndaQ09YdGZ0NzBqTkxrTUtJbk1LTExUOWVpN2cxdnV2cGllWllqbWtwS3FDM3phdEJrOFN5aVU4MGVLSHEtZ20xSFFFRl9QeWRreFBNdUJWV1ZTZTYwTThLWmZocmlyR2cwcE9FX1JsY25CM2VqYjF4cTU2UWlxaXN4RFlzSlJ4WFRsQjdOMEZUb0p2cm9jd1d1bUxFRnl6UVlTSDdZS05kZUlLZXRRaGgtU25sQWRmQ2dnZjZucHR4LXpRZ0toT3A3WDRmSzR5ZkFWdHBvN2FsUWZPM3BTMFQyYjFCanROdk80ZXU1aGZYaDNrWWRnYWIyUUZacFhSQ1lyTkZTUTJkb0g0Z1NBMmVISjhKRllFR09yRElXeEdnVUhkTjRQOVRCQmoyQzk3ak1naERJOVRtRjNpY2NLcV9MUDZsaXU5N3BaYUF0WmFrUUY1X2FuYl9BTGVLQld6eklsRWs5WmJpYWEzeVBs?oc=5",
+    "https://www.kyivpost.com/post/92503"
+  ],
   "startedAt": "2026-12-08T22:36:45.208Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-08T22:36:45.208Z",
-  "articleSlug": null,
-  "sourceCount": 5,
+  "updatedAt": "2026-12-09T20:20:47.857Z",
+  "importance": 4,
   "wantsStats": true,
-  "updates": [],
-  "seenUrls": [],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Federal Reserve interest rate decision",
-      "dek": "Investors await the Fed's policy announcement and accompanying economic projections."
-    },
-    "de": {
-      "title": "Zinsentscheidung der Federal Reserve",
-      "dek": "Investoren warten auf die Politikankündigung der Fed und die dazugehörigen Wirtschaftsprognosen."
-    },
-    "fr": {
-      "title": "Décision sur les taux d'intérêt de la Réserve fédérale",
-      "dek": "Les investisseurs attendent l'annonce de politique de la Fed ainsi que les projections économiques associées."
-    },
-    "es": {
-      "title": "Decisión sobre la tasa de interés de la Reserva Federal",
-      "dek": "Los inversores esperan el anuncio de política de la Fed y las proyecciones económicas adjuntas."
-    },
-    "it": {
-      "title": "Decisione sui tassi di interesse della Federal Reserve",
-      "dek": "Gli investitori attendono l'annuncio di politica della Fed e le relative proiezioni economiche."
-    },
-    "zh": {
-      "title": "美联储利率决策",
-      "dek": "投资者正等待美联储的政策声明及伴随的经济预测。"
-    },
-    "pt": {
-      "title": "Decisão da taxa de juro do Federal Reserve",
-      "dek": "Investidores aguardam o anúncio de política da Fed e as projeções económicas associadas."
-    },
-    "ja": {
-      "title": "連邦準備制度理事会（FRB）の金利決定",
-      "dek": "投資家はFRBの政策発表と付随する経済予測を待っている。"
-    },
-    "ko": {
-      "title": "연방준비제도 이자율 결정",
-      "dek": "투자자들은 연준의 정책 발표와 동반되는 경제 전망을 기다리고 있다."
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "MarketWatch",
-      "PBS",
-      "Anadolu Ajansı",
-      "Moomoo",
-      "Bloomberg.com"
-    ]
-  }
+  "articleSlug": null,
+  "sourceCount": 4,
+  "seenHeadlines": []
 }
