@@ -1,9 +1,118 @@
 {
+  "meta": {
+    "outlets": [
+      "Bloomberg",
+      "WSJ",
+      "Reuters",
+      "Yahoo Finance"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-bolt-e4b"
+  },
   "slug": "fed-interest-rate-decision-market-reaction",
-  "status": "live",
-  "category": "business",
-  "importance": 4,
   "topic": "Fed interest-rate decision market reaction",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Märkte erwarten das Ergebnis des geldpolitischen Treffens der US-Federal Reserve",
+      "title": "Marktreaktion auf Zinsentscheidung der Fed"
+    },
+    "en": {
+      "dek": "Markets await outcome of U.S. Federal Reserve policy meeting",
+      "title": "Fed interest-rate decision market reaction"
+    },
+    "es": {
+      "dek": "Los mercados esperan el resultado de la reunión de política de la Reserva Federal de EE. UU.",
+      "title": "Reacción del mercado a la decisión de tipos de interés de la Fed"
+    },
+    "fr": {
+      "dek": "Les marchés attendent le résultat de la réunion de politique de la Réserve fédérale américaine",
+      "title": "Décision des taux d'intérêt de la Fed, réaction du marché"
+    },
+    "it": {
+      "dek": "I mercati attendono l'esito della riunione di politica della Federal Reserve statunitense",
+      "title": "Reazione di mercato alla decisione sui tassi della Fed"
+    },
+    "ja": {
+      "dek": "市場は米連邦準備制度理事会の金融政策決定会合の結果を待っている",
+      "title": "FRBの金利決定に対する市場の反応"
+    },
+    "ko": {
+      "dek": "시장은 미국 연방준비제도 정책 회의 결과를 기다리고 있다",
+      "title": "연준 금리 결정 시장 반응"
+    },
+    "pt": {
+      "dek": "Mercados aguardam o resultado da reunião de política do Federal Reserve dos EUA",
+      "title": "Decisão da taxa de juro do Fed, reação do mercado"
+    },
+    "zh": {
+      "dek": "市场正等待美国联邦储备委员会政策会议结果",
+      "title": "美联储利率决策市场反应"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1796846712000-uqmk",
+      "at": "2026-12-09T20:05:12.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "FOMC voted unanimously to raise rates to 4.00-4.25%",
+          "body": "The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, according to The Hindu. This decision cited \"elevated\" inflation, The Hindu said."
+        },
+        "de": {
+          "headline": "FOMC stimmte einstimmig zur Zinserhöhung auf 4,00-4,25%",
+          "body": "Dem 12-köpfigen Federal Open Market Committee (FOMC) zufolge stimmte einstimmig für eine Erhöhung der Zinsen auf einen Zielbereich zwischen 4,00 und 4,25 %, wie The Hindu berichtete. Diese Entscheidung beruhte auf einer „erhöhten“ Inflation, so The Hindu."
+        },
+        "fr": {
+          "headline": "Le FOMC a voté à l'unanimité pour augmenter les taux à 4,00-4,25%",
+          "body": "Le Comité fédéral de marché ouvert (FOMC) de 12 membres a voté à l'unanimité pour porter les taux à une fourchette cible comprise entre 4,00 et 4,25 %, selon The Hindu. Cette décision a cité une inflation « élevée », a indiqué The Hindu."
+        },
+        "es": {
+          "headline": "El FOMC votó unánimemente por subir las tasas al 4,00-4,25%",
+          "body": "El Comité Federal de Mercado Abierto (FOMC) de 12 miembros votó unánimemente por elevar las tasas a un rango objetivo entre el 4,00 y el 4,25%, según The Hindu. Esta decisión citó una inflación \"elevada\", según The Hindu."
+        },
+        "zh": {
+          "headline": "FOMC一致投票将利率升至4.00-4.25%",
+          "body": "据《印度时报》报道，由12名成员组成的联邦公开市场委员会（FOMC）一致投票决定将利率提高至4.00至4.25%的目标区间。《印度时报》称，此决定是基于“高企的”通货膨胀率。"
+        },
+        "pt": {
+          "headline": "FOMC votou unanimemente para aumentar as taxas para 4,00-4,25%",
+          "body": "O Comité Federal de Mercado Aberto (FOMC), composto por 12 membros, votou unanimemente para aumentar as taxas para uma faixa alvo entre 4,00 e 4,25%, segundo The Hindu. Esta decisão citou a inflação \"elevada\", afirmou The Hindu."
+        },
+        "ja": {
+          "headline": "FOMCは満場一致で金利を4.00～4.25%に引き上げ",
+          "body": "ヒンドゥー紙によると、12名の連邦公開市場委員会（FOMC）は、金利を4.00%から4.25%の目標範囲に引き上げることを満場一致で決定した。ヒンドゥー紙は、この決定は「高まった」インフレを理由としたと報じている。"
+        },
+        "it": {
+          "headline": "Il FOMC ha votato all'unanimità l'aumento dei tassi al 4,00-4,25%",
+          "body": "Il Comitato Aperto di Mercato Federale (FOMC) di 12 membri ha votato all'unanimità l'aumento dei tassi a un intervallo target tra 4,00 e 4,25%, secondo The Hindu. Questa decisione ha citato un'inflazione \"elevata\", ha dichiarato The Hindu."
+        },
+        "ko": {
+          "headline": "FOMC, 금리 4.00-4.25%로 만장일치 인상 결정",
+          "body": "힌두 신문에 따르면, 12명으로 구성된 연방공개시장위원회(FOMC)는 금리를 4.00%에서 4.25% 사이의 목표 범위로 만장일치 인상하기로 결정했다. 힌두 신문은 이번 결정의 근거로 '높은' 인플레이션을 들었다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+          "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+          "publishedAt": "2026-12-09T20:05:12.000Z"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Federal Reserve raises interest rates by quarter point to combat inflation",
+          "url": "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+          "publishedAt": "2026-12-09T19:04:27.000Z"
+        }
+      ]
+    }
+  ],
+  "category": "business",
   "keywords": [
     "federal-reserve",
     "interest-rate",
@@ -17,61 +126,29 @@
     "inflation",
     "december-meeting"
   ],
+  "seenUrls": [
+    "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+    "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
+    "https://en.yna.co.kr/view/AEN20261210000551315",
+    "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans",
+    "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+    "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+    "https://timesofindia.indiatimes.com/business/international-business/us-federal-reserve-chair-kevin-warsh-led-fomc-raises-interest-rate-to-4-4-25-range/articleshow/136602565.cms",
+    "https://en.yna.co.kr/view/AEN20261210000500315",
+    "https://en.yna.co.kr/view/AEN20261210000400315",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhYM2RORUxRQXN1SHotZUF0MndpQWZ1bGU5MWtWOE5JaVFpN0VWOF96bmxsOWpzTzBYN2NkTl9IVjJZUnFVc29ZRUNYWXIxczhHdjl4YjBMZkFIVDBuQ2pINmdKSE5QNnNRQXBRVGlQVjdDclg4M2dyc1FuQzdhZ1JyTWNUc25DSno3WUdqWmdwTzJ0QkhUZndQUTY3ODdQWTVSM0p3Q2tLcVR4OWtrQg?oc=5",
+    "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+    "https://news.google.com/rss/articles/CBMivAhBVV95cUxQN2R3dnB0a3JseFhRdXFCV2dBdjdGYTVmcUtzaDc1MktKMGtHb3dYWG1hUVhTelY2aDVpcjBLdEhsRjhhMnBZc1kyWVpCMkNzLTZTOXoyWlFHeEJqY2FmQmkwUFRwZ09wbjdscFY4YXZzaTNzaW1DeDBJSVlvM19kNEFzb2FsdldiS0VVMzdIeWNXMHF4VmhJMVFWNTI0dXJ3Q1R5NzJlaVp0ZjVDN2p2SlJGVjNQNWR5aXREOFVwcWpUTDV0cXpURHBOdnkzYW9pSnd1UU1vU1ZrNHozVFBLRE94T0N5T1Z6dWRxbl9vYXdyeHlBTU5YbWw1Ukd2WG5jdkEwdGM3OV81TWotenUxUXdFZEhwVU9MZUxBRG01SGRHMml4WWtkX3FJa2ZTZjQwTm54ZUlWTDdnRWJGd1FXRGVoeWRhY1Z2NEUzck50TWZYUjVaWkJzSVNoZ2lPZXp3WjNJOENLVDZJeHJ2YldrclBDbmdvTTQwNnBlYUlGM2MwSVhmNW5mSWJfOWYzMVk1N3Rlc29waGRvSWVBUTdDRWxPNGY2VzJKa0pwQlVXR1hEdHpfaldIbmg5Mmt0bE9aM21hRUdMMUs1MzZTdTdNaWhGRUJ2ZERmSUJIa1VIZ1JnMWZDeWtZSTZ2aXFDaDJteG5NcDdFYy0zcWd5Z19jTVNrU1BCUXVGWWwxWEFBc1pjNUhhR09VSGRFOXNURzdhZUppeklPakdpRGc4V3ZCOEowdHdGYmFTTFY2SkJuYWJQaVc0OUdoUWxWeWJKQWh2ZzVXeDRESE9RSkNHMWo3aElMMldfYU1vX25IblpNX2pJSFk2U0UxM0wxZnlaWldvWjhGbHo4VV9VRGd4cW5Bd0pqdkFWX2otLWhvY0FOWnlSd2k1RjdwVTFVSEdYR3VRMDBnaklZQU10UmpoOVpTUE9MVG83a2E3b0VXS2N3SC1CZzFrMndaQ09YdGZ0NzBqTkxrTUtJbk1LTExUOWVpN2cxdnV2cGllWllqbWtwS3FDM3phdEJrOFN5aVU4MGVLSHEtZ20xSFFFRl9QeWRreFBNdUJWV1ZTZTYwTThLWmZocmlyR2cwcE9FX1JsY25CM2VqYjF4cTU2UWlxaXN4RFlzSlJ4WFRsQjdOMEZUb0p2cm9jd1d1bUxFRnl6UVlTSDdZS05kZUlLZXRRaGgtU25sQWRmQ2dnZjZucHR4LXpRZ0toT3A3WDRmSzR5ZkFWdHBvN2FsUWZPM3BTMFQyYjFCanROdk80ZXU1aGZYaDNrWWRnYWIyUUZacFhSQ1lyTkZTUTJkb0g0Z1NBMmVISjhKRllFR09yRElXeEdnVUhkTjRQOVRCQmoyQzk3ak1naERJOVRtRjNpY2NLcV9MUDZsaXU5N3BaYUF0WmFrUUY1X2FuYl9BTGVLQld6eklsRWs5WmJpYWEzeVBs?oc=5"
+  ],
   "startedAt": "2026-12-09T07:33:57.379Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-09T07:33:57.379Z",
-  "articleSlug": null,
-  "sourceCount": 4,
+  "updatedAt": "2026-12-09T20:19:58.286Z",
+  "importance": 4,
   "wantsStats": true,
-  "updates": [],
-  "seenUrls": [],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Fed interest-rate decision market reaction",
-      "dek": "Markets await outcome of U.S. Federal Reserve policy meeting"
-    },
-    "fr": {
-      "title": "Décision des taux d'intérêt de la Fed, réaction du marché",
-      "dek": "Les marchés attendent le résultat de la réunion de politique de la Réserve fédérale américaine"
-    },
-    "es": {
-      "title": "Reacción del mercado a la decisión de tipos de interés de la Fed",
-      "dek": "Los mercados esperan el resultado de la reunión de política de la Reserva Federal de EE. UU."
-    },
-    "it": {
-      "title": "Reazione di mercato alla decisione sui tassi della Fed",
-      "dek": "I mercati attendono l'esito della riunione di politica della Federal Reserve statunitense"
-    },
-    "pt": {
-      "title": "Decisão da taxa de juro do Fed, reação do mercado",
-      "dek": "Mercados aguardam o resultado da reunião de política do Federal Reserve dos EUA"
-    },
-    "zh": {
-      "title": "美联储利率决策市场反应",
-      "dek": "市场正等待美国联邦储备委员会政策会议结果"
-    },
-    "ko": {
-      "title": "연준 금리 결정 시장 반응",
-      "dek": "시장은 미국 연방준비제도 정책 회의 결과를 기다리고 있다"
-    },
-    "ja": {
-      "title": "FRBの金利決定に対する市場の反応",
-      "dek": "市場は米連邦準備制度理事会の金融政策決定会合の結果を待っている"
-    },
-    "de": {
-      "title": "Marktreaktion auf Zinsentscheidung der Fed",
-      "dek": "Märkte erwarten das Ergebnis des geldpolitischen Treffens der US-Federal Reserve"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "Bloomberg",
-      "WSJ",
-      "Reuters",
-      "Yahoo Finance"
-    ]
-  }
+  "articleSlug": null,
+  "sourceCount": 2,
+  "seenHeadlines": []
 }
