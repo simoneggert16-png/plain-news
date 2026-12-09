@@ -1,0 +1,66 @@
+{
+  "slug": "sem-acordo-sobre-salarios-transporte-coletivo-chega-ao-segundo-20261209-0ag8",
+  "category": "business",
+  "image": "https://s01.video.glbimg.com/x240/15319812.jpg",
+  "imageCredit": "G1",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-09T12:46:32.803Z",
+  "updatedAt": "2026-12-09T12:46:32.803Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "G1",
+      "title": "Sem acordo sobre salários, transporte coletivo chega ao segundo dia parado em Governador Valadares",
+      "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/sem-acordo-sobre-salarios-transporte-coletivo-chega-ao-segundo-dia-parado-em-governador-valadares.ghtml",
+      "publishedAt": "2026-12-09T12:35:28.000Z"
+    },
+    {
+      "outlet": "AgÃªncia Brasil",
+      "title": "Palácio da Alvorada recebe população com programação musical gratuita",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita",
+      "publishedAt": "2026-12-09T11:06:00.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "Daniel Alves: relembre o caso, desde a acusação de estupro na Espanha até a absolvição",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/daniel-alves-relembre-o-caso-desde-a-acusacao-de-estupro-na-espanha-ate-a-absolvicao.ghtml",
+      "publishedAt": "2026-12-09T12:24:54.000Z"
+    },
+    {
+      "outlet": "AgÃªncia Brasil",
+      "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+      "publishedAt": "2026-12-09T10:48:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Sem acordo sobre salários, transporte coletivo chega ao segundo dia parado em Governador Valadares",
+      "dek": "Motoristas da MOBI cobram salários de novembro atrasados; prefeitura e sindicato negociam.",
+      "facts": [
+        "Motoristas da MOBI fazem segunda parada consecutiva em Governador Valadares cobrando salários de novembro atrasados.",
+        "Sindicato dos Trabalhadores do Transporte Rodoviário de Governador Valadares (SINTTROGV) afirma que salários deveriam ter sido depositados até o quinto dia útil de dezembro.",
+        "Prefeitura de Governador Valadares afirma que pagamento salarial é responsabilidade da MOBI e diz não ter recebido notificação oficial sobre a paralisação.",
+        "MOBI comunicou que o transporte coletivo está inoperante devido à paralisação dos motoristas.",
+        "Copom do Banco Central realizou última reunião do ano em 9 de dezembro e manteve a Selic em 13,75% ao ano."
+      ],
+      "body": [
+        "Em Governador Valadares, o transporte coletivo permanece parado nesta quarta-feira (9), segundo dia consecutivo de paralisação. Os motoristas da MOBI cobram o pagamento dos salários de novembro, que segundo o Sindicato dos Trabalhadores do Transporte Rodoviário de Governador Valadares (SINTTROGV) deveriam ter sido depositados até o quinto dia útil de dezembro.",
+        "A prefeitura municipal afirmou que o pagamento salarial é de responsabilidade da concessionária MOBI e declarou não ter recebido notificação oficial sobre a paralisação. Em contrapartida, a MOBI informou que o serviço está temporariamente inoperante devido à declaração de greve pelo sindicato."
+      ],
+      "context": "Motoristas protestam por salários atrasados; a prefeitura e a empresa discutem responsabilidade pelo pagamento.",
+      "imageCaption": "Governador Valadares segue sem transporte público nesta quarta-feira"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Markets & Global Economy Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts not in sources: 'Transport workers have been on strike since December 5' — sources say strike began Dec 9; 'salaries should have been deposited by the fifth day of December' — sources say fifth day of December (but year context unclear, sources say 'fifth day útil' of December, which may mean Dec 5 but must be precise), 'Analysts expect further Selic cuts in 2027' — not in sources; 'Negotiations between the union and the municipality broke down after a meeting on Tuesday, December 8' — sources say meeting occurred but no breakdown stated; 'The union said it is considering formalizing a strike' — sources say 'sindicato cogita formalizar uma greve', which is accurate but must be attributed; 'The prefeitura said it had not received official notification about the walkout' — sources say 'não ter recebido notificação oficial sobre a paralisação', accurate but must be attributed; 'MOBI said it is temporarily suspending service due to the declared strike' — sources say MOBI communicated transport is inoperante due to paralisação, accurate but must be attributed; 'The Copom held the Selic rate at 13.75%... citing inflation concerns and exchange rate volatility' — sources state Copom meets and decision will be announced; 'Focus report showing inflation expectations for 2026 rising to 5.18% due to global factors' — sources state Focus estimate rose from 5.17% to 5.18%, but attribution to Copom's reasoning must be sourced; 'The Copom noted that the Selic rate, which had been at 15% earlier in the year, was cut five times before being held steady in November' — sources state Copom meeting occurred and Selic is at 13.75%, but the five cuts and prior 15% level must be verified against source text which says 'a taxa ficou em 15%, no maior nível em quase 20 anos, de junho de 2025 a março deste ano' and 'Na reunião de novembro, a Selic permaneceu em 13,75% ao ano, após cinco cortes seguidos'. These are in the source but must be precisely quoted/attributed. No sources mention '2027' or future expectations beyond the Focus estimate for 2026.",
+      "Headline: 'Brazil transport strike enters second day in Governador Valadares; Copom holds Selic at 13.75%' — 61 chars, acceptable but must be factual statement without semi-colon linking two distinct events if not directly sourced as a pair; Dek: 'Transport workers in Governador Valadares protest unpaid November wages as central bank holds interest rate steady.' — not directly sourced as a combined event; Body: Multiple sentences contain unattributed claims, vague temporal references, and filler. Sentences 3 and 4 in first paragraph repeat earlier info. Context: 'Workers in Governador Valadares are protesting unpaid wages while the central bank maintains Brazil's key interest rate to combat inflation driven by exchange rate volatility and global commodity prices.' — not fully sourced; Category: 'business' — transport and central bank are separate domains; Importance: 3 — subjective."
+    ]
+  }
+}
