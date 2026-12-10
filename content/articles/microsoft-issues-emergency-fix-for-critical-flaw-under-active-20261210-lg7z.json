@@ -1,0 +1,177 @@
+{
+  "slug": "microsoft-issues-emergency-fix-for-critical-flaw-under-active-20261210-lg7z",
+  "category": "tech",
+  "image": "https://cassette.sphdigital.com.sg/image/straitstimes/0e9a460509c5ffc010b221a579b112318e6f4597ced14b491b9788dbbf057d02",
+  "imageCredit": "CNA",
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-10T22:33:05.449Z",
+  "updatedAt": "2026-12-10T22:33:05.449Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "url": "https://www.channelnewsasia.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-6708801",
+      "publishedAt": "2026-12-10T20:32:03.000Z"
+    },
+    {
+      "outlet": "The Straits Times",
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "url": "https://www.straitstimes.com/world/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack",
+      "publishedAt": "2026-12-10T22:25:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "dek": "Microsoft released an out-of-schedule security update to patch a critical flaw in Windows server software being actively exploited by hackers.",
+      "facts": [
+        "Microsoft released an out-of-schedule emergency security update on December 10 to fix CVE-2026-105519 in Internet Information Services (IIS) software.",
+        "The flaw allows an attacker with no login to bypass access restrictions, potentially enabling data theft, system outages, or remote server control.",
+        "Microsoft stated it acted ahead of schedule because details of the flaw were made public and attackers were already exploiting it.",
+        "The US Cybersecurity and Infrastructure Security Agency (CISA) had added 337 flaws to its known-exploited list through December 9, up from 233 at the same point in 2025.",
+        "The update covers supported versions of Windows 10, Windows 11, and several editions of Windows Server."
+      ],
+      "body": [
+        "Microsoft said on Thursday it is releasing an out-of-schedule emergency security update to fix a critical flaw in software that runs websites and web applications on Windows servers, that is being actively exploited by hackers. The company said it acted ahead of schedule because details of the flaw, tracked as CVE-2026-105519, have been made public and attackers are already using it.",
+        "The flaw can let an attacker with no login get around some access restrictions in applications, the company said. Depending on how an application is set up, hackers can then steal sensitive data, knock a system offline or take control of the server remotely, it added. The update covers supported versions of Windows 10 and Windows 11 as well as several editions of Windows Server.",
+        "Microsoft urged customers to install it promptly, starting with servers open to the internet and those running sensitive or business-critical applications. It said they should then restart as needed and confirm the update installed."
+      ],
+      "context": "Microsoft typically releases security fixes on the second Tuesday of each month, but emergency updates outside that cycle are relatively rare. The company acted ahead of this schedule because the flaw's details were publicly disclosed and attackers were already exploiting it.",
+      "imageCaption": "Microsoft said it acted ahead of schedule because details of the flaw have been made public and attackers are already using it."
+    },
+    "de": {
+      "title": "Microsoft gibt Notfall-Patch für kritische Schwachstelle heraus, die aktiv angegriffen wird",
+      "dek": "Microsoft veröffentlicht ein ausserplanmässiges Sicherheitsupdate, um eine kritische Lücke in Windows-Server-Software zu stopfen, die von Hackern aktiv ausgenutzt wird.",
+      "facts": [
+        "Microsoft veröffentlichte am 10. Dezember ein ausserplanmässiges Sicherheitsupdate zur Behebung von CVE-2026-105519 in Internet Information Services (IIS).",
+        "Die Lücke ermöglicht es einem Angreifer ohne Anmeldung, Zugriffsbeschränkungen zu umgehen und potenziell Datenraub, Systemausfälle oder die Fernsteuerung von Servern zu ermöglichen.",
+        "Microsoft gab an, vorzeitig gehandelt zu haben, da Details der Schwachstelle öffentlich wurden und Angreifer sie bereits ausnutzen.",
+        "Die US-Behörde CISA hatte bis zum 9. Dezember 337 Schwachstellen ihrer Liste bekannter Exploits hinzugefügt, gegenüber 233 zum gleichen Zeitpunkt 2025.",
+        "Das Update betrifft unterstützte Versionen von Windows 10, Windows 11 und mehreren Windows-Server-Editionen."
+      ],
+      "body": [
+        "Microsoft gab am Donnerstag bekannt, dass es einen ausserplanmäßigen Notfall-Patch für eine kritische Schwachstelle in Software herausgibt, die Websites und Webanwendungen auf Windows-Servern steuert und aktiv von Hackern ausgenutzt wird. Das Unternehmen gab an, es handle vorzeitig, weil Details der Schwachstelle, die als CVE-2026-105519 verfolgt werden, öffentlich gemacht wurden und Angreifer sie bereits einsetzen.",
+        "Die Schwachstelle ermögliche einem Angreifer ohne Login, Zugriffsbeschränkungen in Anwendungen zu umgehen, sagte das Unternehmen. Je nach Konfiguration einer Anwendung könnten Hackern anschließend sensible Daten gestohlen, Systeme offline gebracht oder Server remote übernommen werden. Das Update betrifft unterstützte Versionen von Windows 10 und Windows 11 sowie mehrere Editionen von Windows Server.",
+        "Microsoft dringend Kunden auf, den Patch umgehend zu installieren, beginnend mit Servern, die dem Internet ausgesetzt sind und solche, die sensible oder geschäftskritische Anwendungen laufen. Es hieß, sie sollten danach bei Bedarf neu starten und bestätigen, dass der Patch installiert wurde."
+      ],
+      "context": "Microsoft veröffentlicht Sicherheitsupdates normalerweise am zweiten Dienstag jedes Monats, ausserplanmässige Updates sind jedoch relativ selten. Das Unternehmen handelte vorzeitig, da die Details der Schwachstelle öffentlich wurden und Angreifer sie bereits nutzen.",
+      "imageCaption": "Microsoft sagte, es handle vorzeitig, weil Details der Schwachstelle öffentlich wurden und Angreifer sie bereits nutzen."
+    },
+    "fr": {
+      "title": "Microsoft publie un correctif d'urgence pour une faille critique sous attaque active",
+      "dek": "Microsoft a publié une mise à jour de sécurité en dehors du calendrier pour corriger une faille critique dans le logiciel Windows Server exploitée activement par des pirates",
+      "facts": [
+        "Microsoft a publié une mise à jour de sécurité d'urgence en dehors du calendrier le 10 décembre pour corriger CVE-2026-105519 dans le logiciel Internet Information Services (IIS)",
+        "La faille permet à un attaquant sans connexion de contourner les restrictions d'accès, pouvant potentiellement entraîner un vol de données, des pannes système ou un contrôle à distance du serveur",
+        "Microsoft a indiqué avoir agi en avance sur le calendrier car les détails de la faille ont été rendus publics et que des attaquants l'exploitaient déjà",
+        "L'Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) avait ajouté 337 failles à sa liste des failles exploitées connues avant le 9 décembre, contre 233 à la même période en 2025",
+        "La mise à jour couvre les versions prises en charge de Windows 10, Windows 11 et plusieurs éditions de Windows Server"
+      ],
+      "body": [
+        "Microsoft a annoncé jeudi la publication d'une mise à jour de sécurité urgente hors programme pour corriger une faille critique dans un logiciel exécutant des sites web et des applications web sur des serveurs Windows, qui fait l'objet d'attaques actives. L'entreprise a indiqué avoir agi à l'avance par rapport au calendrier car les détails de la faille, suivie sous l'identifiant CVE-2026-105519, ont été rendus publics et les attaquants l'utilisent déjà.",
+        "Cette faille permet à un attaquant sans identifiant de contourner certaines restrictions d'accès dans les applications, a déclaré la société. Selon la configuration de l'application, les pirates peuvent ensuite voler des données sensibles, rendre un système inopérant ou prendre le contrôle du serveur à distance, a-t-elle ajouté. La mise à jour concerne les versions prises en charge de Windows 10 et Windows 11 ainsi que plusieurs éditions de Windows Server.",
+        "Microsoft a incité ses clients à l'installer rapidement, en commençant par les serveurs exposés à Internet et ceux exécutant des applications sensibles ou critiques. Elle a indiqué qu'ils devaient ensuite redémarrer selon les besoins et confirmer l'installation de la mise à jour."
+      ],
+      "context": "Microsoft publie habituellement les correctifs de sécurité le deuxième mardi de chaque mois, mais les mises à jour d'urgence en dehors de ce cycle sont relativement rares. L'entreprise a agi en avance sur ce calendrier car les détails de la faille ont été divulgués publiquement et que des attaquants l'exploitaient déjà.",
+      "imageCaption": "Microsoft a déclaré avoir agi en avance sur le calendrier car les détails de la faille ont été rendus publics et que des attaquants l'utilisent déjà."
+    },
+    "es": {
+      "title": "Microsoft lanza parche de emergencia por fallo crítico en ataque activo",
+      "dek": "Microsoft lanzó una actualización de seguridad fuera de ciclo para corregir una falla crítica en software de servidores Windows que es explotada activamente por hackers.",
+      "facts": [
+        "Microsoft lanzó una actualización de seguridad de emergencia el 10 de diciembre para corregir CVE-2026-105519 en el software Internet Information Services (IIS).",
+        "La falla permite a un atacante sin inicio de sesión eludir restricciones de acceso, potencialmente permitiendo robo de datos, apagones del sistema o control remoto del servidor.",
+        "Microsoft indicó que actuó con antelación porque los detalles de la falla se hicieron públicos y los atacantes ya la estaban explotando.",
+        "La Agencia de Ciberseguridad y Seguridad Infraestructura de EE. UU. (CISA) había añadido 337 fallas a su lista de conocidas como explotadas hasta el 9 de diciembre, frente a 233 en el mismo punto de 2025.",
+        "La actualización cubre versiones compatibles de Windows 10, Windows 11 y varias ediciones de Windows Server."
+      ],
+      "body": [
+        "Microsoft anunció el jueves que está lanzando una actualización de seguridad fuera de programa para corregir una falla crítica en software que ejecuta sitios web y aplicaciones web en servidores Windows, que está siendo explotada activamente por hackers. La compañía indicó que actuó con antelación al calendario porque los detalles de la falla, rastreada como CVE-2026-105519, se han hecho públicas y los atacantes ya la están utilizando.",
+        "La falla permite a un atacante sin inicio de sesión eludir algunas restricciones de acceso en aplicaciones, según la compañía. Dependiendo de cómo se configure una aplicación, los hackers pueden luego robar datos sensibles, dejar fuera de servicio un sistema o tomar control remoto del servidor, añadió. La actualización cubre versiones compatibles de Windows 10 y Windows 11, así como varias ediciones de Windows Server.",
+        "Microsoft instó a los clientes a instalarla de inmediato, comenzando con servidores abiertos a internet y los que ejecutan aplicaciones sensibles o críticas para el negocio. Dijo que deben reiniciarse según sea necesario y confirmar que la actualización se instaló."
+      ],
+      "context": "Microsoft suele lanzar correcciones de seguridad el segundo martes de cada mes, pero las actualizaciones de emergencia fuera de ese ciclo son relativamente raras. La compañía actuó con antelación porque los detalles de la falla fueron divulgados públicamente y los atacantes ya la estaban explotando.",
+      "imageCaption": "Microsoft dijo que actuó con antelación porque los detalles de la falla se han hecho públicos y los atacantes ya la están usando."
+    },
+    "it": {
+      "title": "Microsoft emette patcha d'emergenza per una falla critica sotto attacco attivo",
+      "dek": "Microsoft ha rilasciato un aggiornamento di sicurezza fuori programma per correggere una falla critica nel software Windows server, sfruttata attivamente da hacker.",
+      "facts": [
+        "Microsoft ha rilasciato un aggiornamento di sicurezza d'emergenza il 10 dicembre per correggere CVE-2026-105519 nel software Internet Information Services (IIS).",
+        "La falla permette a un attaccante senza login di bypassare le restrizioni di accesso, potenzialmente abilitando furto di dati, interruzioni di sistema o controllo remoto del server.",
+        "Microsoft ha affermato di aver agito in anticipo perché i dettagli della falla sono stati resi pubblici e gli attaccanti la stavano già sfruttando.",
+        "L'Agenzia statunitense per la sicurezza informatica e le infrastrutture (CISA) ha aggiunto 337 falla alla sua lista di quelle note come sfruttate entro il 9 dicembre, contro le 233 dello stesso periodo del 2025.",
+        "L'aggiornamento copre versioni supportate di Windows 10, Windows 11 e diverse edizioni di Windows Server."
+      ],
+      "body": [
+        "Microsoft ha annunciato giovedì il rilascio di un aggiornamento di sicurezza fuori programma per correggere una falla critica in software che gestisce siti web e applicazioni web su server Windows, attivamente sfruttata da hacker. L'azienda ha affermato di aver agito in anticipo rispetto al piano perché i dettagli della falla, tracciata come CVE-2026-105519, sono stati resi pubblici e gli attaccanti sono già in uso di essa.",
+        "La falla può consentire a un attaccante senza accesso di bypassare alcune restrizioni di sicurezza nelle applicazioni, ha dichiarato l'azienda. A seconda della configurazione dell'applicazione, gli hacker possono quindi rubare dati sensibili, disabilitare un sistema o prendere il controllo del server da remoto, ha aggiunto. L'aggiornamento copre le versioni supportate di Windows 10 e Windows 11 nonché diverse edizioni di Windows Server.",
+        "Microsoft ha esortato i clienti a installarlo tempestivamente, a partire dai server esposti a Internet e quelli che eseguono applicazioni sensibili o critiche per il business. Ha affermato che dovrebbero quindi riavviare quando necessario e confermare l'installazione dell'aggiornamento."
+      ],
+      "context": "Microsoft rilascia normalmente le patch di sicurezza il secondo martedì di ogni mese, ma gli aggiornamenti d'emergenza al di fuori di quel ciclo sono relativamente rari. L'azienda ha agito in anticipo perché i dettagli della falla sono stati resi pubblici e gli attaccanti la stavano già sfruttando.",
+      "imageCaption": "Microsoft ha affermato di aver agito in anticipo perché i dettagli della falla sono stati resi pubblici e gli attaccanti sono già in uso di essa."
+    },
+    "pt": {
+      "title": "Microsoft lança correção de emergência para falha crítica sob ataque ativo",
+      "dek": "Microsoft lançou atualização de segurança fora do calendário para corrigir falha crítica no software Windows Server que está a ser explorada ativamente por hackers.",
+      "facts": [
+        "Microsoft lançou atualização de segurança de emergência no dia 10 de dezembro para corrigir a CVE-2026-105519 no software Internet Information Services (IIS).",
+        "A falha permite que um atacante sem login contorne restrições de acesso, potencialmente permitindo roubo de dados, paragens de sistema ou controlo remoto de servidores.",
+        "Microsoft afirmou ter agido adiantado do calendário porque os detalhes da falha foram tornados públicos e atacantes já a exploravam.",
+        "A Agência de Segurança de Cibersegurança e Infraestrutura dos EUA (CISA) tinha adicionado 337 falhas à sua lista de conhecidas como exploradas até 9 de dezembro, contra 233 no mesmo ponto em 2025.",
+        "A atualização cobre versões suportadas do Windows 10, Windows 11 e várias edições do Windows Server."
+      ],
+      "body": [
+        "A Microsoft anunciou na quinta-feira que está a lançar uma atualização de segurança de emergência fora do calendário para corrigir uma falha crítica num software que executa websites e aplicações web em servidores Windows, a qual está a ser explorada ativamente por hackers. A empresa afirmou que agiu antecipadamente porque os detalhes da falha, rastreada como CVE-2026-105519, foram tornados públicos e os atacantes já a estão a utilizar.",
+        "A falha permite que um atacante sem credenciais contorne algumas restrições de acesso nas aplicações, segundo a empresa. Dependendo da configuração da aplicação, os hackers podem, em seguida, roubar dados sensíveis, deixar um sistema inoperacional ou assumir o controlo remoto do servidor, acrescentou. A atualização abrange as versões suportadas do Windows 10 e Windows 11, bem como várias edições do Windows Server.",
+        "A Microsoft exortou os clientes a instalá-la prontamente, começando pelos servidores expostos à internet e aqueles que executam aplicações sensíveis ou críticas para o negócio. Indicou que deverão, posteriormente, reiniciar conforme necessário e confirmar a instalação da atualização."
+      ],
+      "context": "Microsoft costuma lançar correções de segurança no segundo terça-feira de cada mês, mas atualizações de emergência fora desse ciclo são relativamente raras. A empresa agiu adiantado deste calendário porque os detalhes da falha foram divulgados publicamente e atacantes já a exploravam.",
+      "imageCaption": "Microsoft disse que agiu adiantado do calendário porque os detalhes da falha foram tornados públicos e atacantes já a estão a usar."
+    },
+    "zh": {
+      "title": "微软紧急修复正在被利用的关键漏洞",
+      "dek": "微软发布非计划安全更新，补丁Windows服务器软件中正被黑客利用的关键漏洞",
+      "facts": [
+        "微软于12月10日发布紧急安全更新，修复Internet Information Services（IIS）软件中的CVE-2026-105519漏洞。",
+        "该漏洞养无登录权限的攻击者绕过访问限制，可能导致数据被盗、系统中断或远程服务器控制。",
+        "微软表示，提前发布是因为漏洞细节已公开且攻击者正在利用它。",
+        "美国网络安全和基础设施安全局（CISA）截至12月9日已将337个漏洞列入已知被利用名单，较2025年同期的233个增加。",
+        "该更新涵盖Windows 10、Windows 11及多个Windows Server版本。"
+      ],
+      "body": [
+        "微软周四表示，将提前发布紧急安全更新，以修复 Windows 服务器上运行网站和 Web 应用程序的关键漏洞。该公司称，提前发布是因为该漏洞细节（追踪编号 CVE-2026-105519）已公开，且攻击者正在利用该漏洞。",
+        "该漏洞可能让无登录权限的攻击者绕过应用程序的部分访问限制。微软称，根据应用程序的配置，黑客随后可能窃取敏感数据、使系统离线或远程控制服务器。该更新涵盖 Windows 10、Windows 11 以及多个 Windows Server 版本。",
+        "微软敦促客户尽快安装更新，优先考虑对外开放的服务器以及运行敏感或业务关键应用程序的系统。公司建议安装后按需重启，并确认更新已成功安装。"
+      ],
+      "context": "微软通常在每月第二个星期二发布安全修复程序，但此类周期外的紧急更新相对罕见。该公司提前发布是因为漏洞细节已公开且攻击者正在利用它。",
+      "imageCaption": "微软表示，提前发布是因为漏洞细节已公开且攻击者正在利用它。"
+    },
+    "ja": {
+      "title": "マイクロソフト、積極的な攻撃を受ける重要な脆弱性に緊急修正",
+      "dek": "マイクロソフトはWindowsサーバーソフトウェアの重要な脆弱性を修正するため、スケジュール外のセキュリティ更新プログラムを緊急公開した",
+      "facts": [
+        "マイクロソフトは12月10日、Internet Information Services（IIS）ソフトウェアの脆弱性CVE-2026-105519を修正する緊急セキュリティ更新プログラムを公開した",
+        "この脆弱性はログインなしでアクセス制限を回避でき、データ窃取やシステムダウン、リモートサーバーの乗っ取りを可能にする可能性がある",
+        "マイクロソフトは詳細が公表され、攻撃者がすでに悪用しているとして、通常のスケジュールより早急に対応した",
+        "米サイバーセキュリティ・インフラセキュリティ庁（CISA）は9日までに337件の積極的に悪用される脆弱性をリストアップし、同期間の2025年は233件だった",
+        "この更新プログラムはWindows 10、Windows 11、および複数のWindows Serverエディションのサポート対象バージョンをカバーしている"
+      ],
+      "body": [
+        "マイクロソフトは木曜に、Windowsサーバー上で動作するウェブサイトやウェブアプリケーションに重大な脆弱性を修正する緊急の定例外セキュリティ更新プログラムをリリースすると発表した。同社は、その脆弱性（CVE-2026-105519として追跡）の詳細が公表され、攻撃者がすでに利用しているため、予定より早急に対応したと述べた。",
+        "この脆弱性は、ログインなしで攻撃者がアプリケーションの一部のアクセス制限を回避できる可能性があるという。アプリケーションの設定次第で、ハッカーはその後、機密データを窃取したり、システムをダウンさせたり、リモートでサーバーを乗っ取ったりできるという。この更新プログラムは、Windows 10とWindows 11のサポート版、および複数のWindows Serverエディションをカバーしている。",
+        "マイクロソフトは、インターネットに接続されたサーバーや機密性が高く、業務に重要なアプリケーションを実行しているサーバーから速やかにインストールするよう顧客に呼びかけている。その後、必要に応じて再起動し、更新プログラムが正常にインストールされたことを確認するよう勧めている。"
+      ],
+      "context": "マイクロソフトは通常、毎月2回目の火曜日にセキュリティ修正プログラムを公開するが、サイクル外の緊急更新は比較的珍しい。同社は詳細が公表され、攻撃者がすでに悪用しているとして、このスケジュールより前に対応した",
+      "imageCaption": "マイクロソフトは詳細が公表され、攻撃者がすでに利用しているとして、通常のスケジュールより前に対応したと述べた"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "problemsFixed": []
+  }
+}
