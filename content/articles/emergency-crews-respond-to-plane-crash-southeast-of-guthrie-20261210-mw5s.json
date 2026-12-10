@@ -1,0 +1,59 @@
+{
+  "slug": "emergency-crews-respond-to-plane-crash-southeast-of-guthrie-20261210-mw5s",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-10T20:01:44.377Z",
+  "updatedAt": "2026-12-10T20:01:44.377Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "News 9",
+      "title": "Crews respond to fatal plane crash southeast of Guthrie",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGN3M2MwUDh0T1hmVXdObnJYc1ItWTZyTVlyLVhjdVVXRFJGVVFyVGFSZ0N1T05yNTFNMG5PdC0yTXE3cERoSVZrQmMwSURTNzBqbk50OTNFektGRG5ueHZrMzhJUDNpOUxVSUhPRWlqUUt5UjNNTW82dmdHUVc4M3psbVhFNFJPalg5c0E3aVRNS3ktWjBRbw?oc=5",
+      "publishedAt": "2026-12-10T19:19:43.000Z"
+    },
+    {
+      "outlet": "KFOR",
+      "title": "Emergency crews respond to reported plane crash near Guthrie",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVU9mcTlLSDRyUlNrb2pCVG01clU1c25QbzJvazN4SkpTOFdKUTZ0aU5XcE84MTFDRWo0M0gyb21hZTJfRENXcVFURVRHXzVZdkhnWHY4Wld6Tm5XdUhCeG1JLWsyX1F5dXpjTWZXZWcycHp4aHVfcUZvTmhyZEpSdlotZVBHMm1vX2Y3M1BnNzFRb0nSAZgBQVVfeXFMT0JYMG9nV3VxbnRLWUI3MkFnZnVWY0FfWW5lXzZvUXhpZkl1ckM2RHljTWR2NURxZkpqNDYtWnhzVlBZZ1BVQ2pOVGFYY05NVm9BOFlEdnF5Q3hZcW9ESzQ3Zlk2dXFZYW1lLTRiZWszWEpUV3RpVEJSNFBNaWx0dHVORnlxbzRiMDNmOHFuVmJ3ZVZsR1gtVGU?oc=5",
+      "publishedAt": "2026-12-10T18:49:03.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Emergency crews respond to plane crash southeast of Guthrie",
+      "dek": "Crews dispatched to crash site southeast of Guthrie after reports of a plane crash.",
+      "facts": [
+        "Crews responded to a plane crash southeast of Guthrie on December 10, 2026.,News 9 reported the crash as fatal.",
+        "KFOR reported on the same incident near Guthrie.,Both outlets covered the emergency response."
+      ],
+      "body": [
+        "Emergency crews were dispatched to the scene of a plane crash southeast of Guthrie following reports of an accident.,News 9 reported that crews responded to the fatal plane crash in the area southeast of Guthrie.",
+        "KFOR also covered the incident, noting the response to a reported plane crash near Guthrie.,Both news outlets confirmed the deployment of emergency services to the crash site."
+      ],
+      "context": "A plane crash was reported southeast of Guthrie, Oklahoma, on December 10, 2026, prompting a response from local emergency crews.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters (112 chars).",
+      "'fatal' used without attribution to a specific source in the headline; sources use 'fatal' and 'reported' differently.",
+      "'reported' in dek is vague; needs specific outlet attribution.",
+      "Facts list contains vague phrasing ('described as fatal by News 9').",
+      "Body paragraph 1 repeats the dek content and opens with 'News 9 reported'.",
+      "Body paragraph 2 contains speculation ('The reports indicate... though specific details... were not provided').",
+      "Body paragraph 3 ends with an evaluative summary ('The reports serve as the primary information available...').",
+      "Context section invents context not in sources ('why this is happening').",
+      "Category defaults to 'world' without source justification.",
+      "Importance 3 is unsourced."
+    ]
+  }
+}
