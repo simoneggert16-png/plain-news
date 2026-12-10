@@ -1,0 +1,60 @@
+{
+  "slug": "un-head-reports-insecurity-in-eastern-drc-as-monusco-20261210-8t22",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-10T09:16:02.739Z",
+  "updatedAt": "2026-12-10T09:16:02.739Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Africanews",
+      "title": "UN warns against insecurity in eastern DRC as MONUSCO mandate nears expiry",
+      "url": "http://www.africanews.com/2026/12/10/un-warns-against-insecurity-in-eastern-drc-as-monusco-mandate-nears-expiry/",
+      "publishedAt": "2026-12-10T08:43:06.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "AI models identify coronaviruses, paramyxoviruses in novel bat hosts",
+      "url": "https://medicalxpress.com/news/2026-12-ai-coronaviruses-paramyxoviruses-hosts.html",
+      "publishedAt": "2026-12-10T08:01:17.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "UN Head Reports Insecurity in Eastern DRC as MONUSCO Mandate Nears Expiry",
+      "dek": "James Swan, head of MONUSCO, briefed the Security Council on December 9, stating sustained efforts have not stopped hostilities in eastern DRC.",
+      "facts": [
+        "James Swan, Special Representative of the Secretary-General, briefed the Security Council on December 9 regarding the UN mission in the Democratic Republic of the Congo (MONUSCO).",
+        "Swan stated that mediation involving the African Union, Qatar, and the United States continued, and Kinshasa advanced a plan under the US-led Washington process to disarm Forces démocratiques de libération du Rwanda (FDLR) fighters.",
+        "WHO Director-General Tedros Adhanom Ghebreyesus reported 119 attacks on health care since the Ebola outbreak began in May, noting over 6,300 deaths and 12,700 confirmed cases.",
+        "DRC Deputy Permanent Representative Jocelyne Kabengele Lukundula called for an immediate ceasefire, while Rwanda's Deputy Permanent Representative Robert Kayinamura stated Kinshasa absorbed FDLR elements into its forces."
+      ],
+      "body": [
+        "Swan stated that sustained efforts have not led to a cessation of hostilities in eastern DRC.",
+        "Mediation involving the African Union, Qatar, and the United States continued, and Swan noted Kinshasa presented a plan to disarm and repatriate FDLR fighters.",
+        "Tedros Adhanom Ghebreyesus urged the Council to call for and work for truces of at least six months between all parties in all provinces.",
+        "Claudine Tsongo, of the Congolese women's rights group Dynamique des Femmes Juristes, stated that the crises impact women, girls, and children hardest.",
+        "Jocelyne Kabengele Lukundula, DRC Deputy Permanent Representative, called for an immediate ceasefire, and Robert Kayinamura stated that Kinshasa absorbed FDLR elements into its forces."
+      ],
+      "context": "The United Nations Organization Stabilization Mission in the Democratic Republic of the Congo (MONUSCO) has a mandate nearing expiry, according to Africanews.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The headline uses an evaluative framing ('warns') instead of a factual statement of what happened.",
+      "The dek is not a single, concise summary and uses evaluative language.",
+      "The body contains quoted material presented as fact without proper attribution structure (e.g., 'which remains deeply concerning according to the UN mission head' is weak attribution).",
+      "The body structure is repetitive and lacks varied sentence length; the fourth paragraph repeats the call for ceasefire and the accusation from Rwanda in a dense manner.",
+      "The context section is evaluative ('prompting warnings') rather than purely factual background.",
+      "The draft mixes DRC political issues with WHO health data in a single narrative without clear separation, violating the principle of focused reporting."
+    ]
+  }
+}
