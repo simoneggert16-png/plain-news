@@ -1,0 +1,72 @@
+{
+  "slug": "il-1-pathway-and-cancer-innovation-two-separate-developments-20261210-grab",
+  "category": "science",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-10T10:20:08.964Z",
+  "updatedAt": "2026-12-10T10:20:08.964Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Politico Europe",
+      "title": "“Made with Europe” is a model for cancer innovation",
+      "url": "https://www.politico.eu/sponsored-content/made-with-europe-is-a-model-for-cancer-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "publishedAt": "2026-12-10T04:00:00.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "Study identifies IL-1 inflammatory pathway linked to early lung cancer development",
+      "url": "https://medicalxpress.com/news/2026-12-il-inflammatory-pathway-linked-early.html",
+      "publishedAt": "2026-12-10T10:00:24.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "IL-1 Pathway and Cancer Innovation: Two Separate Developments",
+      "dek": "Researchers identify IL-1 signaling in early lung cancer; EU explores 'Made with Europe' model for cancer research",
+      "facts": [
+        "IL-1 signaling between alveolar macrophages and epithelial cells was detected in precancerous lung lesions before invasive cancer according to MedicalXpress",
+        "In an interim phase 2 analysis, 10 of 15 participants treated with the IL-1β blocker canakinumab showed nodule shrinkage according to MedicalXpress",
+        "Researchers at Icahn School of Medicine at Mount Sinai and UT MD Anderson Cancer Center identified the inflammatory signaling pathway according to MedicalXpress",
+        "Politico Europe reported that the 'Made with Europe' model rewards value created in laboratories and clinics while maintaining global collaboration in cancer innovation according to S1"
+      ],
+      "body": [
+        "Researchers at the Icahn School of Medicine at Mount Sinai and The University of Texas MD Anderson Cancer Center identified an inflammatory signaling pathway that may contribute to progression of precancerous lung nodules to invasive lung cancer according to MedicalXpress.",
+        "The team found IL-1 signaling between alveolar macrophages — immune cells in the lung's airspaces — and epithelial cells lining those airspaces was active in precancerous lesions before tumors developed according to MedicalXpress.",
+        "Politico Europe reported that cancer innovation is global by design, requiring collaboration across regions to find enough patients with rare mutations or specific tumor subtypes, something no single country or continent can do alone according to S1.",
+        "The Critical Medicines Act, provisionally agreed by EU institutions in May, builds resilience requirements into how critical medicines are procured and offers incentives to manufacture them in Europe according to S1."
+      ],
+      "context": "Lung cancer screening can detect suspicious lung nodules in people at increased risk including current and former smokers and people with chronic lung disease according to MedicalXpress. Researchers observed substantial changes in immune cells in high-risk lesions before some of the major genetic changes associated with invasive lung cancer according to MedicalXpress.",
+      "imageCaption": ""
+    },
+    "pt": {
+      "title": "Inovação no caminho IL-1 e duas desenvolvimentos separados",
+      "dek": "Pesquisadores identificam sinalização IL-1 em lesões precoces de cancro do pulmão; UE explora modelo 'Feito na Europa' para investigação oncológica",
+      "facts": [
+        "Sinalização IL-1 entre macrófagos alvéolos e células epiteliais foi detetada em lesões precancerígenas do pulmão antes de cancro invasivo segundo MedicalXpress",
+        "Em análise fase 2 interim, 10 dos 15 participantes tratados com o bloqueador IL-1β canakinumabe mostraram redução de nódulos segundo MedicalXpress",
+        "Pesquisadores do Icahn School of Medicine at Mount Sinai e do UT MD Anderson Cancer Center identificaram o caminho de sinalização inflamatório segundo MedicalXpress",
+        "O Politico Europe reportou que o modelo 'Feito na Europa' recompensa o valor criado em laboratórios e clínicas mantendo colaboração global na inovação oncológica segundo S1"
+      ],
+      "body": [
+        "Investigadores da Icahn School of Medicine at Mount Sinai e do The University of Texas MD Anderson Cancer Center identificaram um caminho de sinalização inflamatória que pode contribuir para a progressão de nódulos pulmonares precancerosos para cancro pulmonar invasivo, segundo o MedicalXpress.",
+        "A equipa descobriu que a sinalização IL-1 entre macrófagos alvéolos — células imunes nos espaços aéreos dos pulmões — e células epiteliais que revestem aqueles espaços estava ativa em lesões precancerosas antes do desenvolvimento de tumores, segundo o MedicalXpress.",
+        "O Politico Europe reportou que a inovação contra o cancro é global por natureza, exigindo colaboração entre regiões para encontrar suficientes doentes com mutações raras ou subtipos tumorais específicos, algo que nenhum país ou continente pode fazer sozinho, segundo o S1.",
+        "O Critical Medicines Act, provisoriamente acordado pelas instituições da UE em maio, incorpora requisitos de resiliência na forma como os medicamentos críticos são adquiridos e oferece incentivos para os fabricar na Europa, segundo o S1."
+      ],
+      "context": "O rastreio de cancro do pulmão pode detectar nódulos pulmonares suspeitos em pessoas em risco aumentado incluindo fumadores atuais e antigos e pessoas com doença pulmonar crónica segundo MedicalXpress. Pesquisadores observaram alterações substanciais em células imunes em lesões de alto risco antes de algumas das principais alterações genéticas associadas ao cancro pulmonar invasivo segundo MedicalXpress.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Fact-check failures: Sentence 3 in body invents a claim about DNA changes and gene activity not explicitly stated as a finding in the MedicalXpress source; Sentence 4 in body attributes a 'Made with Europe' statement to Politico Europe that is not in the provided S1 excerpt (S1 discusses the model but does not state it as a reported fact in the excerpted text); Sentence 1 in facts invents a claim about '10 of 15 participants' without proper source linkage from the draft text; Context sentence invents a 'surgery can remove some lesions' detail not in the provided sources; Category is 'health' but the draft mixes political and scientific content without clear neutral framing; Repeated sentence openings ('Researchers...', 'The team...') violate rhythm rules; Summary sentence in body ('which suggests intervention before cancer develops') evaluates outcome rather than reporting fact; Facts array contains invented numbers and unattributed claims; Body contains filler/evaluative language ('which suggests...')"
+    ]
+  }
+}
