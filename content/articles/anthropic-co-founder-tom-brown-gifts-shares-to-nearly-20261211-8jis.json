@@ -1,0 +1,70 @@
+{
+  "slug": "anthropic-co-founder-tom-brown-gifts-shares-to-nearly-20261211-8jis",
+  "category": "tech",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-11T19:51:48.842Z",
+  "updatedAt": "2026-12-11T19:51:48.842Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Axios",
+      "title": "Anthropic co-founder gifts shares to U.S. children",
+      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+      "publishedAt": "2026-12-11T15:47:28.000Z"
+    },
+    {
+      "outlet": "CNBC",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "publishedAt": "2026-12-11T17:05:55.000Z"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "publishedAt": "2026-12-11T18:35:40.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Anthropic co-founder Tom Brown gifts shares to nearly 20 million children",
+      "dek": "Tom Brown and his wife will gift personal Anthropic shares to nearly 20 million American children via Trump Accounts according to Axios and CNBC.",
+      "facts": [
+        "Tom Brown, Anthropic co-founder and Chief Compute Officer, announced the share donation on Friday according to CNBC.",
+        "The gift targets nearly 20 million American children born between 2022 and 2026 according to CNBC and TechCrunch.",
+        "Brown's gift is valued at about $2.4 billion at Friday’s price, representing about 8% of the roughly 241 million shares he held after the IPO according to TechCrunch.",
+        "Trump Accounts, also known as 530A accounts, are tax-advantaged investment accounts for children under age 18 according to CNBC."
+      ],
+      "body": [
+        "Brown stated in an X post that he and his wife Michelle would gift their personal Anthropic shares to nearly 20 million American children around the country.",
+        "U.S. Treasury Secretary Scott Bessent announced an Anthropic co-founder would make a Trump Accounts gift on November 20 in an interview with CNBC's \"Squawk on the Street\" according to CNBC.",
+        "The Treasury rolled out temporary regulations at the end of September allowing Trump Accounts to hold stock donations, and shares must be held for at least five years according to CNBC.",
+        "SpaceX CEO Elon Musk pledged one share of the company for every account, while SpaceX COO Gwynne Shotwell previously pledged 2 million shares to kids aged 11 to 17 in lower-income ZIP codes according to CNBC."
+      ],
+      "context": "Trump Accounts function as tax-advantaged investment accounts for people under 18 according to TechCrunch. Eligible U.S. citizens born between 2025 and 2028 can receive a one-time $1,000 deposit from the U.S. Department of the Treasury according to CNBC.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The headline uses a declarative statement but is not strictly factual enough as it omits the source attribution required by PLAIN standards for claims.",
+      "The dek attributes the claim to Axios and CNBC, but the sources show the announcement was made by Tom Brown via an X post, and Bessent announced it previously.",
+      "The first fact attributes the announcement to CNBC, but S2 states Brown said this in an X post.",
+      "The second fact uses a combined date range (2022-2026) which S2 attributes to Brown's X post, while S3 attributes the range to the idea, and S2 specifies 'Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.'",
+      "The third fact correctly attributes the value and percentage to TechCrunch.",
+      "The fourth fact correctly defines the accounts according to CNBC.",
+      "The body paragraph 1 uses a direct quote attribution ('Brown said in an X post'), which is acceptable, but the structure needs refinement.",
+      "The body paragraph 2 attributes Bessent's announcement date (Nov 20) to CNBC, which is correct.",
+      "The body paragraph 3 correctly attributes the temporary regulations and five-year holding period to CNBC.",
+      "The body paragraph 4 mixes claims: Musk pledged one share per account (S1, S2), but S3 states SpaceX committed one share to every active Trump Account, and Musk pledged to match it. The phrasing needs precision.",
+      "The structure violates PLAIN rules regarding paragraph openings (must open with actor, number, document, or date, not the same noun as the previous paragraph) and sentence rhythm (must vary length, no four short declarative sentences in a row)."
+    ]
+  }
+}
