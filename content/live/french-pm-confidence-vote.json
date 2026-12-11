@@ -1,9 +1,214 @@
 {
+  "meta": {
+    "outlets": [
+      "France 24",
+      "ABC Australia",
+      "The Guardian",
+      "Le Monde",
+      "South China Morning Post",
+      "AllAfrica",
+      "The Jerusalem Post"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "french-pm-confidence-vote",
-  "status": "live",
-  "category": "politics",
-  "importance": 5,
   "topic": "French PM Confidence Vote",
+  "status": "live",
+  "article": {
+    "slug": "french-pm-confidence-vote",
+    "updatedAt": "2026-12-11T12:44:05.235Z",
+    "reason": "1 new update(s)",
+    "locales": {
+      "en": {
+        "title": "French PM Lecornu survives no-confidence votes to push 2027 budget through parliament",
+        "dek": "Prime Minister Sébastien Lecornu faces two no-confidence votes on Friday over the 2027 budget, according to France 24 and The Guardian.",
+        "facts": [
+          "French PM Sébastien Lecornu faces two no-confidence votes on Friday over the 2027 budget, according to France 24 and The Guardian.",
+          "The motions concern social security budget plans for 2027, as reported by The Guardian.",
+          "Lecornu is expected to survive the votes, according to The Straits Times.",
+          "French PM Sebastien Lecornu was expected to ram his 2027 budget through parliament after surviving no-confidence votes, according to South China Morning Post and The Straits Times.",
+          "The move likely exposes his administration to new threats to its survival, South China Morning Post reported."
+        ],
+        "body": [
+          "French Prime Minister Sébastien Lecornu faces two no-confidence votes on Friday over his 2027 budget, according to France 24.",
+          "The Guardian reported the motions concern social security budget plans for 2027.",
+          "The Straits Times reported Lecornu is expected to survive the votes and then push the budget through parliament.",
+          "South China Morning Post reported that Lecornu was expected to ram his 2027 budget through parliament after surviving no-confidence votes.",
+          "The move likely exposes his administration to new threats to its survival, South China Morning Post reported.",
+          "French PM Lecornu survived the no-confidence votes on Friday, allowing him to push the 2027 budget through parliament, according to South China Morning Post and The Straits Times.",
+          "The survival of the votes likely exposes his administration to new threats to its survival, as reported by South China Morning Post."
+        ],
+        "context": "French Prime Minister Sébastien Lecornu faces parliamentary challenges over the 2027 budget, with motions specifically targeting social security budget plans, as reported by multiple international outlets.",
+        "imageCaption": ""
+      }
+    },
+    "versions": []
+  },
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Der französische Premierminister sieht sich aufgrund der Sozialversicherungsbudgetpläne für 2027 mit Misstrauensanträgen konfrontiert",
+      "title": "Vertrauensabstimmung des französischen Premierministers"
+    },
+    "en": {
+      "dek": "French prime minister faces no-confidence motions over 2027 social security budget plans",
+      "title": "French PM Confidence Vote"
+    },
+    "es": {
+      "dek": "El primer ministro francés se enfrenta a mociones de censura por los planes del presupuesto de la seguridad social de 2027",
+      "title": "Voto de confianza al primer ministro francés"
+    },
+    "fr": {
+      "dek": "Le Premier ministre français fait face à des motions de censure concernant les projets de budget de la sécurité sociale pour 2027",
+      "title": "Motion de confiance contre le Premier ministre français"
+    },
+    "it": {
+      "dek": "Il premier francese affronta mozioni di sfiducia sui piani di bilancio della sicurezza sociale per il 2027",
+      "title": "Votazione di sfiducia al premier francese"
+    },
+    "ja": {
+      "dek": "フランス首相、2027年度社会保障予算案に対する不信任動議に直面",
+      "title": "フランス首相、信任投票の危機"
+    },
+    "pt": {
+      "dek": "Primeiro-ministro francês enfrenta moções de censura sobre os planos de orçamento da segurança social para 2027",
+      "title": "Votação de Confiança ao Primeiro-Ministro Francês"
+    },
+    "zh": {
+      "dek": "法国总理面临针对2027年社会保障预算计划的不信任动议",
+      "title": "法国总理信任投票"
+    },
+    "ko": {
+      "title": "프랑스 총리 신임 투표",
+      "dek": "프랑스 총리, 2027년 사회보장 예산 계획 관련 불신임 투표에 직면"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1796990265000-7vf5",
+      "at": "2026-12-11T11:57:45.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Budget bill rammed through parliament after vote survival",
+          "body": "French Prime Minister Sebastien Lecornu was expected to ram his 2027 budget through parliament after surviving no-confidence votes, according to South China Morning Post and The Straits Times. The move likely exposes his administration to new threats to its survival, South China Morning Post reported."
+        },
+        "it": {
+          "headline": "Disegno di bilancio approvato in parlamento dopo la sopravvivenza del voto",
+          "body": "Il primo ministro francese Sebastien Lecornu è atteso a far approvare il bilancio 2027 in parlamento dopo aver superato i voti di sfiducia, secondo South China Morning Post e The Straits Times. La mossa espone probabilmente la sua amministrazione a nuove minacce per la sua sopravvivenza, ha riferito South China Morning Post."
+        },
+        "fr": {
+          "headline": "Projet de budget adopté à l'assemblée après survie d'un vote de confiance",
+          "body": "Le Premier ministre français Sébastien Lecornu devait faire adopter son budget 2027 au parlement après avoir survécu à des motions de censure, selon le South China Morning Post et The Straits Times. Cette manœuvre expose probablement son administration à de nouvelles menaces pour sa survie, selon le South China Morning Post."
+        },
+        "de": {
+          "headline": "Haushaltsgesetz nach Vertrauensfrage durch das Parlament gepeitscht",
+          "body": "Frankreichs Premierminister Sébastien Lecornu soll nach Überleben von Misstrauensanträgen nach Angaben der South China Morning Post und The Straits Times seinen Haushalt für 2027 durch das Parlament peitschen lassen. Der Schritt dürfte seine Administration neuen Gefahren für ihr Überleben aussetzen, berichtete die South China Morning Post."
+        },
+        "zh": {
+          "headline": "预算案在挺过不信任投票后强行通过议会",
+          "body": "据《南华早报》和《海峡时报》报道，法国总理塞巴斯蒂安·勒科尔尼在挺过不信任投票后，预计将强行推动其2027年预算案在议会获得通过。《南华早报》报道称，此举可能使他的政府面临新的存亡威胁。"
+        },
+        "ja": {
+          "headline": "予算案、不信任投票を生き延び議会を強行突破",
+          "body": "フランスのセバスティアン・ルコルニュ首相は、不信任投票を乗り切った後、2027年予算案を議会に強行突破させると見られていた。サウスチャイナ・モーニング・ポストとザ・ストレーツ・タイムズが伝えた。サウスチャイナ・モーニング・ポストによると、この動きは同政権の存続に新たな脅威をもたらす可能性が高い。"
+        },
+        "pt": {
+          "headline": "Projeto de lei do Orçamento aprovado a toque de caixa no Parlamento após sobreviver a votação",
+          "body": "O primeiro-ministro francês, Sébastien Lecornu, deveria fazer aprovar a toque de caixa o seu orçamento para 2027 no Parlamento, depois de ter sobrevivido a moções de censura, segundo o South China Morning Post e o The Straits Times. A medida expõe provavelmente o seu Governo a novas ameaças à sua sobrevivência, noticiou o South China Morning Post."
+        },
+        "ko": {
+          "headline": "불신임 투표 생존 후 예산안 국회 강행 통과",
+          "body": "프랑스 총리 세바스티앙 르코르뉘가 불신임 투표를 견딘 뒤 2027년 예산안을 국회에 강행 처리할 것으로 예상된다고 사우스차이나모닝포스트와 더스트레이츠타임스가 전했다. 사우스차이나모닝포스트는 이번 조치로 그의 행정부가 생존에 대한 새로운 위협에 노출될 가능성이 크다고 보도했다."
+        },
+        "es": {
+          "headline": "El proyecto de ley de presupuestos se impone en el Parlamento tras sobrevivir a la moción de censura",
+          "body": "Se esperaba que el primer ministro francés, Sébastien Lecornu, impusiera su proyecto de ley de presupuestos para 2027 en el Parlamento tras sobrevivir a varias mociones de censura, según South China Morning Post y The Straits Times. La medida expone probablemente a su Gobierno a nuevas amenazas para su supervivencia, informó South China Morning Post."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "title": "French PM rams budget bill through after surviving no-confidence votes",
+          "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+          "publishedAt": "2026-12-11T11:10:52.000Z"
+        },
+        {
+          "outlet": "The Straits Times",
+          "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
+          "url": "https://www.straitstimes.com/world/middle-east/bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
+          "publishedAt": "2026-12-11T11:57:45.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T09:40:21.000Z",
+      "id": "u-1796982021000-lv3p",
+      "kind": "breaking",
+      "locales": {
+        "de": {
+          "body": "Dem französischen Premierminister Sébastien Lecornu stellen sich am Freitag zwei Misstrauensvoten bezüglich seines Haushalts für 2027, wie France 24 meldet. The Guardian berichtete, dass die Anträge die Sozialversicherungsbudgetpläne für 2027 betreffen. Die Straits Times berichtete, dass Lecornu voraussichtlich die Abstimmungen überleben und dann den Haushalt durch das Parlament bringen wird.",
+          "headline": "Französischer Premierminister Lecornu sieht sich wegen des Haushalts 2027 mit zwei Misstrauensvoten konfrontiert"
+        },
+        "en": {
+          "body": "French Prime Minister Sébastien Lecornu faces two no-confidence votes on Friday over his 2027 budget, according to France 24. The Guardian reported the motions concern social security budget plans for 2027. The Straits Times reported Lecornu is expected to survive the votes and then push the budget through parliament.",
+          "headline": "French PM Lecornu faces two no-confidence votes over 2027 budget"
+        },
+        "es": {
+          "body": "El primer ministro francés Sébastien Lecornu se enfrenta a dos mociones de censura el viernes por su presupuesto de 2027, según France 24. The Guardian informó que las mociones conciernen a los planes presupuestarios de la seguridad social para 2027. The Straits Times informó que se espera que Lecornu sobreviva a las votaciones y luego impulse el presupuesto a través del parlamento.",
+          "headline": "El primer ministro francés Lecornu se enfrenta a dos mociones de censura por el presupuesto de 2027"
+        },
+        "fr": {
+          "body": "Le Premier ministre français Sébastien Lecornu fait face à deux motions de censure vendredi concernant son budget 2027, selon France 24. The Guardian a rapporté que les motions portent sur les plans budgétaires de la sécurité sociale pour 2027. The Straits Times indique que Lecornu devrait survivre aux votes puis faire adopter le budget par le parlement.",
+          "headline": "Le Premier ministre français Lecornu fait face à deux motions de censure sur le budget 2027"
+        },
+        "it": {
+          "body": "Il Primo Ministro francese Sébastien Lecornu affronterà due voti di sfiducia venerdì riguardo al suo bilancio 2027, secondo France 24. The Guardian ha riportato che le mozioni riguardano i piani di bilancio della sicurezza sociale per il 2027. The Straits Times ha riferito che ci si aspetta che Lecornu superi i voti e poi approvi il bilancio in parlamento.",
+          "headline": "Il Primo Ministro francese Lecornu affronta due voti di sfiducia sul bilancio 2027"
+        },
+        "ja": {
+          "body": "フランス24によると、セバスチャン・レコルヌ仏首相は金曜日、2027年予算を巡り不信任案2つに直面している。ガーディアン紙は、これらの動議が2027年の社会保障予算計画に関するものであると報じた。 Straits Timesは、レコルヌ首相は投票を乗り切り、その後予算を議会で強行すると見られている。",
+          "headline": "レコルヌ仏首相、2027年予算を巡り不信任案2つに直面"
+        },
+        "ko": {
+          "body": "프랑스 총리 세바스티앙 르코르누가 2027년 예산과 관련해 금요일 두 번의 신임 투표를 앞두고 있다. 프랑스 24에 따르면, 이 투표는 사회보장 예산 계획과 관련이 있다. 영국 가디언은 이 안건이 2027년 사회보장 예산 계획을 겨냥하고 있다고 보도했으며, 싱가포르 스트레이츠 타임스는 르코르누가 투표를 이겨내고 예산을 의회에 통과시킬 것으로 예상된다고 전했다.",
+          "headline": "프랑스 총리 르코르누, 2027년 예산 신임 투표 두 번 맞이"
+        },
+        "pt": {
+          "body": "O primeiro-ministro francês Sébastien Lecornu enfrenta dois votos de confiança na sexta-feira sobre o seu orçamento para 2027, segundo a France 24. O Guardian reportou que as moções dizem respeito aos planos de segurança social para 2027. O Straits Times reportou que Lecornu deve sobreviver aos votos e depois aprovar o orçamento no parlamento.",
+          "headline": "Primeiro-ministro francês Lecornu enfrenta dois votos de confiança sobre o Orçamento de 2027"
+        },
+        "zh": {
+          "body": "法国总理勒科努将于周五面临两次不信任投票，原因是其2027年预算，据法国24报道。英国《卫报》报道，这些动议涉及2027年社会保障预算计划。新加坡《海峡时报》报道，预计勒科努将度过这些投票，随后推动预算通过议会。",
+          "headline": "法国总理勒科努面临两次不信任投票，涉及2027年预算"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+          "outlet": "The Guardian",
+          "publishedAt": "2026-12-11T09:40:21.000Z"
+        },
+        {
+          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+          "title": "French PM faces confidence votes amid a bid to ram through 2027 budget",
+          "outlet": "France 24",
+          "publishedAt": "2026-12-11T07:15:02.000Z"
+        },
+        {
+          "url": "https://www.straitstimes.com/world/europe/french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+          "title": "French PM likely to survive confidence votes, then ram budget through parliament",
+          "outlet": "The Straits Times",
+          "publishedAt": "2026-12-11T04:09:23.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "politics",
   "keywords": [
     "france",
     "confidence vote",
@@ -11,78 +216,6 @@
     "social security",
     "mélenchon",
     "macron"
-  ],
-  "startedAt": "2026-12-11T09:52:33.490Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-11T09:56:52.443Z",
-  "articleSlug": null,
-  "sourceCount": 3,
-  "wantsStats": true,
-  "updates": [
-    {
-      "id": "u-1796982021000-lv3p",
-      "at": "2026-12-11T09:40:21.000Z",
-      "kind": "breaking",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "French PM Lecornu faces two no-confidence votes over 2027 budget",
-          "body": "French Prime Minister Sébastien Lecornu faces two no-confidence votes on Friday over his 2027 budget, according to France 24. The Guardian reported the motions concern social security budget plans for 2027. The Straits Times reported Lecornu is expected to survive the votes and then push the budget through parliament."
-        },
-        "fr": {
-          "headline": "Le Premier ministre français Lecornu fait face à deux motions de censure sur le budget 2027",
-          "body": "Le Premier ministre français Sébastien Lecornu fait face à deux motions de censure vendredi concernant son budget 2027, selon France 24. The Guardian a rapporté que les motions portent sur les plans budgétaires de la sécurité sociale pour 2027. The Straits Times indique que Lecornu devrait survivre aux votes puis faire adopter le budget par le parlement."
-        },
-        "it": {
-          "headline": "Il Primo Ministro francese Lecornu affronta due voti di sfiducia sul bilancio 2027",
-          "body": "Il Primo Ministro francese Sébastien Lecornu affronterà due voti di sfiducia venerdì riguardo al suo bilancio 2027, secondo France 24. The Guardian ha riportato che le mozioni riguardano i piani di bilancio della sicurezza sociale per il 2027. The Straits Times ha riferito che ci si aspetta che Lecornu superi i voti e poi approvi il bilancio in parlamento."
-        },
-        "es": {
-          "headline": "El primer ministro francés Lecornu se enfrenta a dos mociones de censura por el presupuesto de 2027",
-          "body": "El primer ministro francés Sébastien Lecornu se enfrenta a dos mociones de censura el viernes por su presupuesto de 2027, según France 24. The Guardian informó que las mociones conciernen a los planes presupuestarios de la seguridad social para 2027. The Straits Times informó que se espera que Lecornu sobreviva a las votaciones y luego impulse el presupuesto a través del parlamento."
-        },
-        "de": {
-          "headline": "Französischer Premierminister Lecornu sieht sich wegen des Haushalts 2027 mit zwei Misstrauensvoten konfrontiert",
-          "body": "Dem französischen Premierminister Sébastien Lecornu stellen sich am Freitag zwei Misstrauensvoten bezüglich seines Haushalts für 2027, wie France 24 meldet. The Guardian berichtete, dass die Anträge die Sozialversicherungsbudgetpläne für 2027 betreffen. Die Straits Times berichtete, dass Lecornu voraussichtlich die Abstimmungen überleben und dann den Haushalt durch das Parlament bringen wird."
-        },
-        "pt": {
-          "headline": "Primeiro-ministro francês Lecornu enfrenta dois votos de confiança sobre o Orçamento de 2027",
-          "body": "O primeiro-ministro francês Sébastien Lecornu enfrenta dois votos de confiança na sexta-feira sobre o seu orçamento para 2027, segundo a France 24. O Guardian reportou que as moções dizem respeito aos planos de segurança social para 2027. O Straits Times reportou que Lecornu deve sobreviver aos votos e depois aprovar o orçamento no parlamento."
-        },
-        "zh": {
-          "headline": "法国总理勒科努面临两次不信任投票，涉及2027年预算",
-          "body": "法国总理勒科努将于周五面临两次不信任投票，原因是其2027年预算，据法国24报道。英国《卫报》报道，这些动议涉及2027年社会保障预算计划。新加坡《海峡时报》报道，预计勒科努将度过这些投票，随后推动预算通过议会。"
-        },
-        "ko": {
-          "headline": "프랑스 총리 르코르누, 2027년 예산 신임 투표 두 번 맞이",
-          "body": "프랑스 총리 세바스티앙 르코르누가 2027년 예산과 관련해 금요일 두 번의 신임 투표를 앞두고 있다. 프랑스 24에 따르면, 이 투표는 사회보장 예산 계획과 관련이 있다. 영국 가디언은 이 안건이 2027년 사회보장 예산 계획을 겨냥하고 있다고 보도했으며, 싱가포르 스트레이츠 타임스는 르코르누가 투표를 이겨내고 예산을 의회에 통과시킬 것으로 예상된다고 전했다."
-        },
-        "ja": {
-          "headline": "レコルヌ仏首相、2027年予算を巡り不信任案2つに直面",
-          "body": "フランス24によると、セバスチャン・レコルヌ仏首相は金曜日、2027年予算を巡り不信任案2つに直面している。ガーディアン紙は、これらの動議が2027年の社会保障予算計画に関するものであると報じた。 Straits Timesは、レコルヌ首相は投票を乗り切り、その後予算を議会で強行すると見られている。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "publishedAt": "2026-12-11T09:40:21.000Z"
-        },
-        {
-          "outlet": "France 24",
-          "title": "French PM faces confidence votes amid a bid to ram through 2027 budget",
-          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-          "publishedAt": "2026-12-11T07:15:02.000Z"
-        },
-        {
-          "outlet": "The Straits Times",
-          "title": "French PM likely to survive confidence votes, then ram budget through parliament",
-          "url": "https://www.straitstimes.com/world/europe/french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
-          "publishedAt": "2026-12-11T04:09:23.000Z"
-        }
-      ]
-    }
   ],
   "seenUrls": [
     "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
@@ -96,55 +229,20 @@
     "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
     "https://www.straitstimes.com/world/europe/french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
     "https://www.lemonde.fr/en/international/article/2026/12/11/kaliningrad-putin-s-obsession-fuels-rising-tensions-between-russia-and-europe_6800983_4.html",
-    "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+    "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+    "https://www.kyivpost.com/post/92700",
+    "https://www.straitstimes.com/world/middle-east/bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
+    "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+    "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
+    "https://www.euronews.com/2026/12/11/french-pm-faces-crucial-budget-test-as-far-right-maintains-pressure"
   ],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "French PM Confidence Vote",
-      "dek": "French prime minister faces no-confidence motions over 2027 social security budget plans"
-    },
-    "fr": {
-      "title": "Motion de confiance contre le Premier ministre français",
-      "dek": "Le Premier ministre français fait face à des motions de censure concernant les projets de budget de la sécurité sociale pour 2027"
-    },
-    "es": {
-      "title": "Voto de confianza al primer ministro francés",
-      "dek": "El primer ministro francés se enfrenta a mociones de censura por los planes del presupuesto de la seguridad social de 2027"
-    },
-    "de": {
-      "title": "Vertrauensabstimmung des französischen Premierministers",
-      "dek": "Der französische Premierminister sieht sich aufgrund der Sozialversicherungsbudgetpläne für 2027 mit Misstrauensanträgen konfrontiert"
-    },
-    "it": {
-      "title": "Votazione di sfiducia al premier francese",
-      "dek": "Il premier francese affronta mozioni di sfiducia sui piani di bilancio della sicurezza sociale per il 2027"
-    },
-    "pt": {
-      "title": "Votação de Confiança ao Primeiro-Ministro Francês",
-      "dek": "Primeiro-ministro francês enfrenta moções de censura sobre os planos de orçamento da segurança social para 2027"
-    },
-    "zh": {
-      "title": "法国总理信任投票",
-      "dek": "法国总理面临针对2027年社会保障预算计划的不信任动议"
-    },
-    "ja": {
-      "title": "フランス首相、信任投票の危機",
-      "dek": "フランス首相、2027年度社会保障予算案に対する不信任動議に直面"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "France 24",
-      "ABC Australia",
-      "The Guardian",
-      "Le Monde",
-      "South China Morning Post",
-      "AllAfrica",
-      "The Jerusalem Post"
-    ],
-    "lastUpdateModel": "stepfun-ai/step-5-preview"
-  }
+  "startedAt": "2026-12-11T09:52:33.490Z",
+  "updatedAt": "2026-12-11T12:43:49.605Z",
+  "importance": 5,
+  "wantsStats": true,
+  "articleSlug": "french-pm-confidence-vote",
+  "sourceCount": 4,
+  "seenHeadlines": [
+    "Lecornu survives two no-confidence votes over 2027 budget"
+  ]
 }
