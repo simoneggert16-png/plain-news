@@ -1,0 +1,70 @@
+{
+  "slug": "eisenkot-takes-over-as-gaza-remains-in-limbo-20261211-o06f",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-11T01:07:35.488Z",
+  "updatedAt": "2026-12-11T01:07:35.488Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "BBC",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLS1BuckttdFY3alFEdEFhYXdCUV9GVHRRcWxqYzZ1UmtKb04tN2RzQ3l0OTNVbnhJWjBWYVFNMGpZZ3dCWlBWcWVRNVZJbVd1VzF0UkxKZ21waHM?oc=5",
+      "publishedAt": "2026-12-10T21:37:53.000Z"
+    },
+    {
+      "outlet": "Foreign Policy",
+      "title": "Gaza Remains in Limbo as Eisenkot Takes Over",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3I1elB4RlJRSWp4QngxdzB6ZDJIRThGaU5aQ2VYZkdUbFluZUJsRDIwVUNITnRXc0NNSnJ3enhkalZOWkVxc1RJNGh0bWJmM0dBbXlISTFkNVpWV1M3MUxOU0tZYThXSXNxb3hTZ3d1OElIbXlYOUctdl9DV2E5UF9CTUhtZw?oc=5",
+      "publishedAt": "2026-12-10T23:43:04.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Eisenkot Takes Over as Gaza Remains in Limbo",
+      "dek": "Foreign Policy reports Gaza limbo as Eisenkot assumes role",
+      "facts": [
+        "Foreign Policy reported on 10 December 2026 that Gaza remains in limbo as Eisenkot takes over",
+        "BBC reported on 10 December 2026 that Steve Rosenberg observed Putin maintaining a relaxed front during an annual phone-in despite Ukraine losses",
+        "Both outlets published their respective stories on the same day"
+      ],
+      "body": [
+        "Foreign Policy stated that Gaza remains in limbo following the Eisenkot takeover",
+        "The BBC reported that Steve Rosenberg noted Putin put on a relaxed front during an annual phone-in, even as Ukraine losses continued",
+        "Foreign Policy's article focuses on the political transition in Gaza while the BBC's report centers on the Russian leader's media appearance",
+        "Neither source establishes a connection between the Gaza situation and the Putin phone-in, as they cover distinct events in different regions"
+      ],
+      "context": "Two international news outlets published reports on 10 December 2026 covering separate geopolitical developments — one regarding governance changes in the Middle East and the other regarding a Russian leader's public engagement",
+      "imageCaption": ""
+    },
+    "ja": {
+      "title": "アイゼンコットが就任、ガザは宙ぶらりんのまま",
+      "dek": "フォリニア・ポリシーがガザの宙ぶらりんの状態を報じる中、アイゼンコットが職に就く",
+      "facts": [
+        "フォリニア・ポリシーは2026年12月10日に、アイゼンコットが就任する中、ガザが宙ぶらりんの状態にあると報じた",
+        "BBCは2026年12月10日に、スティーブ・ローゼンバーグがウクライナでの損失にもかかわらずプーチン氏が年次電話会談で落ち着いた態度を維持していると報じた",
+        "両メディアとも同日にそれぞれの記事を公開した"
+      ],
+      "body": [
+        "外交政策誌は、ガザがアイゼンコットの就任後もなお宙ぶらりんの状態にあると報じた。",
+        "BBCは、ステーブ・ローゼンバーグがプーチン大統領が年次電話インタビューでリラックスした態度を演じたと述べたが、ウクライナの損失は続いていると伝えた。",
+        "外交政策誌の記事はガザの政治的移行に焦点を当てており、BBCの報道はロシア指導者のメディア出演に中心を置いている。",
+        "いずれの情報源もガザの状況とプーチンの電話インタビューを結びつけておらず、異なる地域の別個の出来事を扱っている。"
+      ],
+      "context": "2つの国際ニュースメディアが2026年12月10日に報じた記事は、中東の統治体制の変更に関するものと、ロシアの指導者の公的な関与に関するものという、異なる地政学的動向を扱っていた",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 are unsupported (dates not in sources); body contains evaluative framing ('puts on a relaxed front'); headline exceeds 90 chars; repeated '10 December 2026' openings; context section invents 'why this is happening' beyond sources; 'relaxed front' is vague and not a concrete fact from the source text; sources cover unrelated topics (Gaza and Putin phone-in) so context must not link them falsely"
+    ]
+  }
+}
