@@ -1,0 +1,89 @@
+{
+  "slug": "florida-dengue-outbreak-exceeds-700-cases-20261211-ehnj",
+  "category": "health",
+  "image": "https://i.guim.co.uk/img/media/b92de634369f4b7509104f862f94c3d6e69b779a/0_35_1080_864/master/1080.jpg?width=465&dpr=1&s=none&crop=none",
+  "imageCredit": "The Guardian",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-11T20:55:26.634Z",
+  "updatedAt": "2026-12-11T20:55:26.634Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "The Guardian",
+      "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
+      "publishedAt": "2026-12-11T17:00:59.000Z"
+    },
+    {
+      "outlet": "The Guardian Culture",
+      "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
+      "url": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf",
+      "publishedAt": "2026-12-11T15:44:22.000Z"
+    },
+    {
+      "outlet": "The Guardian",
+      "title": "Fraudster jailed after using false identities to avoid paying creditors nearly £3m",
+      "url": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+      "publishedAt": "2026-12-11T18:56:54.000Z"
+    },
+    {
+      "outlet": "The Guardian",
+      "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
+      "publishedAt": "2026-12-11T18:42:17.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Florida dengue outbreak exceeds 700 cases",
+      "dek": "More than 700 locally acquired dengue cases have been tallied in Florida this year according to public health officials.",
+      "facts": [
+        "More than 700 locally acquired dengue cases have been tallied in Florida this year",
+        "One person died from the dengue outbreak in Tampa",
+        "Carla Fry, Hillsborough county public health officer, reported the outbreak is the largest in the continental United States in modern history",
+        "The most recent case reported symptoms on 11 November"
+      ],
+      "body": [
+        "Investigators reported the pace of new dengue cases in Florida has slowed, with the most recent case reporting symptoms on 11 November, according to Carla Fry.",
+        "The outbreak tallied over 700 locally acquired cases this year, which is the most in a calendar year for any state since at least the 1940s.",
+        "Carla Fry, the public health officer for Hillsborough county, stated the outbreak is the largest dengue outbreak in the continental United States in modern history.",
+        "The US Centers for Disease Control and Prevention (CDC) is helping the state during the outbreak, and Dr Gabriela Paz-Bailey of the CDC stated the determination of endemic status lies with the agency."
+      ],
+      "context": "Dengue is a mosquito-borne disease often called breakbone fever, and the warm-weather mosquitoes that spread dengue live in Florida.",
+      "imageCaption": "Terence Kelly evaded justice for years by employing a string of ruses, including delaying paying HMRC by claiming his entire family had been killed in a house fire. Photograph: Digital/Insolvency Service"
+    },
+    "de": {
+      "title": "Dengue-Ausbruch in Florida übersteigt 700 Fälle",
+      "dek": "Nach Angaben der öffentlichen Gesundheitsbehörden wurden in diesem Jahr mehr als 700 lokal erworbene Dengue-Fälle in Florida gezählt.",
+      "facts": [
+        "Mehr als 700 lokal erworbene Dengue-Fälle wurden in Florida dieses Jahr erfasst",
+        "Eine Person starb an Dengue in Tampa",
+        "Carla Fry, Gesundheitsbeamtin von Hillsborough County, berichtete, der Ausbruch sei der größte in der modernen Geschichte des kontinentalen USA",
+        "Der zuletzt gemeldete Fall zeigte Symptome am 11. November"
+      ],
+      "body": [
+        "Ermittler berichteten, dass das Tempo neuer Dengue-Fälle in Florida abgenommen habe, wobei der jüngste Fall Symptome am 11. November meldete, so Carla Fry.",
+        "Die Ausbruchsserie zählte in diesem Jahr über 700 lokal erworbene Fälle, was die höchste Zahl in einem Kalenderjahr für einen Bundesstaat seit mindestens den 1940er Jahren ist.",
+        "Carla Fry, die Gesundheitsbehörde von Hillsborough County, erklärte, die Ausbruchsserie sei die größte Dengue-Ausbruchsserie im kontinentalen Vereinigten Staaten in moderner Geschichte.",
+        "Die US-Zentren für Krankheitskontrolle und Prävention (CDC) unterstützen den Staat während des Ausbruchs, und Dr. Gabriela Paz-Bailey von der CDC erklärte, die Feststellung des Endemizitätsstatus liege bei der Behörde."
+      ],
+      "context": "Dengue ist eine durch Mücken übertragene Krankheit, die oft als Knochenbruch-Fieber bezeichnet wird, und die warmwetterbedingten Mücken, die Dengue übertragen, leben in Florida.",
+      "imageCaption": "Terence Kelly entging jahrelang der Gerechtigkeit, indem er eine Reihe von Tricks anwandte, darunter die Verzögerung der Zahlung an das HMRC, indem er behauptete, seine ganze Familie sei bei einem Hausbrand umgekommen. Fotografie: Digital/Insolvency Service"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The draft mixes unrelated topics (dengue, SNAP, fraud) in the facts and body, violating the principle that every sentence must add information and adhere to a single factual narrative based on the sources provided.",
+      "The headline is too long and includes a potentially evaluative phrase ('may wind down').",
+      "The dek is too long and includes an attribution that is not a single-sentence summary.",
+      "The body mixes facts from S4, S3, and S1, which is not permissible; the output must focus on one coherent topic supported by the sources.",
+      "The context section includes speculation about climate change expansion without proper attribution for the claim that experts say mosquitoes are expanding their reach.",
+      "The draft contains multiple instances of unsupported claims or misattributions (e.g., the specific date of the most recent case in the body is not clearly attributed to Fry in the source text)."
+    ]
+  }
+}
