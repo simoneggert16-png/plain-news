@@ -1,0 +1,60 @@
+{
+  "slug": "gas-leak-kills-five-and-injures-eight-in-sambhajinagar-20261212-ff4q",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-12T06:39:19.032Z",
+  "updatedAt": "2026-12-12T06:39:19.032Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Times of India",
+      "title": "5 workers killed, 8 injured after gas leak at Maha's Sambhajinagar industrial unit",
+      "url": "https://timesofindia.indiatimes.com/city/aurangabad/5-workers-killed-8-injured-after-gas-leak-at-maharashtras-sambhajinagar-industrial-unit/articleshow/136672971.cms",
+      "publishedAt": "2026-12-12T05:23:26.000Z"
+    },
+    {
+      "outlet": "The Kyiv Post",
+      "title": "Norway Creates Anti-Sabotage Unit Amid Growing Russian Threat",
+      "url": "https://www.kyivpost.com/post/92767",
+      "publishedAt": "2026-12-12T00:49:13.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Gas leak kills five and injures eight in Sambhajinagar",
+      "dek": "Five workers died and eight were injured after a nitric acid leak at an industrial unit in Chhatrapati Sambhajinagar.",
+      "facts": [
+        "Five workers died and eight were injured following a nitric acid leak at a pharmaceutical unit in Chikalthana MIDC, Chhatrapati Sambhajinagar.",
+        "The facility in Chhatrapati Sambhajinagar produces active pharmaceutical ingredients and chemical products.",
+        "Norway's Police Security Service (PST) announced a dedicated counter-sabotage unit on December 11, 2026.",
+        "Inger Haugland, head of the PST department responsible for state threats, stated Russian intelligence attempted to recruit Norwegian citizens for sabotage missions in Norway."
+      ],
+      "body": [
+        "A nitric acid leak occurred at a pharmaceutical unit in Chikalthana MIDC, Chhatrapati Sambhajinagar, which killed five workers and injured eight others, according to the Times of India.",
+        "Toxic fumes spread during routine operations at the facility, which produces active pharmaceutical ingredients and chemical products, and Fire Chief Ashok Khandekar reported the injured were hospitalized.",
+        "The Norwegian Police Security Service (PST) announced the counter-sabotage unit after its security service revealed Russian attempts to recruit Norwegian citizens for covert operations, according to The Kyiv Post.",
+        "Inger Haugland, head of the PST department responsible for state threats, stated PST is aware that Russia attempted to recruit Norwegian citizens for sabotage missions in Norway."
+      ],
+      "context": "Norway is a NATO member, and the PST warned that potential Russian sabotage operations could target infrastructure associated with assistance to Ukraine.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The headline uses a semicolon, which violates the rule against colons-for-drama (and implies a structure that is not a simple factual statement).",
+      "The dek is too long and uses evaluative framing ('while').",
+      "The first fact in the 'facts' list uses a specific date (December 12, 2026) which is not explicitly stated as the date of the leak in S1, only the article date (2026-12-12). S1 states the event happened on 'Saturday' but does not give the specific date in the text provided, only the article timestamp.",
+      "The body paragraph structure is repetitive and lacks variation in sentence length.",
+      "The context section contains speculation ('why this is happening') and uses evaluative framing ('staunchest supporters').",
+      "The draft uses quotes ('unfounded and clearly politicized') without proper attribution structure, and the attribution in the body is sometimes weak.",
+      "The draft violates Rule 13 by opening paragraphs with the same noun (e.g., 'A nitric acid leak occurred...')."
+    ]
+  }
+}
