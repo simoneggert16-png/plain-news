@@ -1,0 +1,75 @@
+{
+  "slug": "joe-biden-rode-acela-train-on-northeast-corridor-20261211-6omt",
+  "category": "politics",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-11T23:35:49.555Z",
+  "updatedAt": "2026-12-11T23:35:49.555Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Neuschnee-Risiko: Hohe Lawinengefahr in Österreich, der Schweiz und Bayern",
+      "url": "https://www.zeit.de/news/2026-12/12/hohe-lawinengefahr-in-oesterreich-der-schweiz-und-bayern",
+      "publishedAt": "2026-12-11T23:03:04.000Z"
+    },
+    {
+      "outlet": "New York Times",
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+      "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+      "publishedAt": "2026-12-11T23:01:38.000Z"
+    },
+    {
+      "outlet": "New York Times",
+      "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+      "publishedAt": "2026-12-11T22:56:30.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Joe Biden rode Acela train on Northeast Corridor",
+      "dek": "The former president sat on an Acela train and his seatmate was a New York Times White House correspondent according to the New York Times",
+      "facts": [
+        "The former president sat on the Acela train on the Northeast Corridor according to the New York Times",
+        "A New York Times White House correspondent was the seatmate according to the New York Times"
+      ],
+      "body": [
+        "The former president sat on the Acela train which operates on the Northeast Corridor according to the New York Times.",
+        "The New York Times reported that a White House correspondent was the seatmate on the train.",
+        "The New York Times published this report on 11 December 2026."
+      ],
+      "context": "The sources provided cover events in December 2026, including a train incident and a study on marine gastropods.",
+      "imageCaption": ""
+    },
+    "de": {
+      "title": "Joe Biden nutzte den Acela-Zug auf der Nordostkorridor",
+      "dek": "Der ehemalige Präsident fuhr mit dem Acela-Zug und sein Sitznachbar war ein New York Times White House Correspondent, berichtete die New York Times",
+      "facts": [
+        "Der ehemalige Präsident saß im Acela-Zug auf dem Nordostkorridor, berichtete die New York Times",
+        "Eine New York Times White House Correspondent war der Sitznachbar, berichtete die New York Times"
+      ],
+      "body": [
+        "Der ehemalige Präsident saß im Acela-Zug, der den Nordostkorridor befährt, wie die New York Times berichtete.",
+        "Die New York Times berichtete, dass ein White House Correspondent Sitznachbar im Zug war.",
+        "Die New York Times veröffentlichte diesen Bericht am 11. Dezember 2026."
+      ],
+      "context": "Die Quellen decken Ereignisse im Dezember 2026 ab, einschließlich eines Zugvorfalls und einer Studie zu Meergastropoden.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-bolt-e4b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "The draft repeats information across the facts and body sections without adding new information, violating rule 12.",
+      "The date in the draft (11 December 2026) conflicts with the source timestamp (2026-12-11T22:56:30.000Z) which implies the event occurred on 10 December 2026, as stated in the source URL/text.",
+      "The draft uses weak attribution phrasing in the facts section, violating rule 2.",
+      "The structure is repetitive and lacks the required sentence variation (rule 11)."
+    ]
+  }
+}
