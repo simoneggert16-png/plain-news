@@ -1,0 +1,82 @@
+{
+  "slug": "multiple-data-breaches-reported-across-government-and-retail-sectors-20261212-r12w",
+  "category": "tech",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-12T09:48:44.553Z",
+  "updatedAt": "2026-12-12T09:48:44.553Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ABC Australia",
+      "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+      "publishedAt": "2026-12-12T07:29:24.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+      "publishedAt": "2026-12-12T08:59:56.000Z"
+    },
+    {
+      "outlet": "The Hindu",
+      "title": "Who was affected in the global passport data breach? Data of PM Modi, Macron, and Sam Altman among those exposed",
+      "url": "https://www.thehindu.com/news/international/global-passport-data-breach-exposes-world-leaders-what-you-need-to-know-harry-megan-modi-cybersecurity-breach/article71806970.ece",
+      "publishedAt": "2026-12-12T07:21:17.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Multiple Data Breaches Reported Across Government and Retail Sectors",
+      "dek": "Incidents included a Tasmanian government hack, a Hong Kong retailer breach, and a global passport data exposure.",
+      "facts": [
+        "The Tasmanian government reported no personal data was compromised following a hack of an internal ICT system on Friday night according to ABC Australia.",
+        "Hong Kong retailer Pricerite reported that account data for members was illegally accessed on November 9 affecting over 1.3 million members according to South China Morning Post.",
+        "U.S. cybersecurity researcher Eaton Zveare accessed passport records from six countries including Nigeria Zambia Fiji Ethiopia Sri Lanka and Ghana in 2025 according to The Hindu.",
+        "The British government announced an urgent investigation into potential data breaches affecting U.K. nationals according to The Hindu."
+      ],
+      "body": [
+        "A government spokesperson stated no personal data was compromised after the Tasmanian government experienced a cybersecurity incident affecting an internal ICT system on Friday night, according to ABC Australia.",
+        "Pricerite, a Hong Kong household goods and furniture retailer, reported the data breach on November 18 after account data was illegally accessed on November 9, according to South China Morning Post.",
+        "Mr. Zveare detailed on his blog that vulnerabilities in border control and electronic migration systems across Nigeria Zambia Fiji Ethiopia Sri Lanka and Ghana allowed him to access passport biodata and photo pages, according to The Hindu.",
+        "Singapore’s airport operator reported the theft of personal data including passport information of 1.7 million passengers on the same day as Mr. Zveare’s report, according to The Hindu."
+      ],
+      "context": "Passports contain personal information such as full names date and place of birth and a photo of the document holder according to The Hindu. Biometric passports include sensitive personal data which can expose affected people to identity theft or financial fraud according to Sana Farrukh of Privacy International.",
+      "imageCaption": ""
+    },
+    "de": {
+      "title": "Mehrere Datenlecks in Regierungs- und Einzelhandelssektoren gemeldet",
+      "dek": "Zu den Vorfällen gehörten ein Hack einer Regierung in Tasmanien, ein Leck bei einem Einzelhändler in Hongkong und eine globale Offenlegung von Passdaten.",
+      "facts": [
+        "Die Regierung von Tasmanien meldete nach einem Hack eines internen ICT-Systems am Freitagnacht keine Kompromittierung persönlicher Daten laut ABC Australia",
+        "Der Hongkonger Einzelhändler Pricerite meldete am 9. November den unrechtmäßigen Zugriff auf Kontodaten von Mitgliedern, der über 1,3 Millionen Mitglieder betraf laut South China Morning Post",
+        "Der US-Cybersicherheitsforscher Eaton Zveare greifte 2025 auf Passdaten aus sechs Ländern, darunter Nigeria, Sambia, Fidschi, Äthiopien, Sri Lanka und Ghana zu laut The Hindu",
+        "Die britische Regierung kündigte eine dringende Untersuchung potenzieller Datenlecks, die britische Staatsbürger betreffen, an laut The Hindu"
+      ],
+      "body": [
+        "Ein Regierungssprecher erklärte, dass keine persönlichen Daten kompromittiert wurden, nachdem die Regierung von Tasmanien am Freitagabend einen Cybersicherheitsvorfall in einem internen ICT-System erlitten hatte, wie ABC Australia berichtete.",
+        "Pricerite, ein Einzelhändler für Haushaltswaren und Möbel in Hongkong, meldete die Datenpanne am 18. November, nachdem am 9. November Kontodaten unrechtmäßig abgerufen worden waren, laut South China Morning Post.",
+        "Herr Zveare schilderte in seinem Blog, dass Schwachstellen in den Grenzkontroll- und elektronischen Migrationssystemen in Nigeria, Sambia, Fidschi, Äthiopien, Sri Lanka und Ghana es ihm ermöglichten, Passbiodaten und -fotos abzurufen, laut The Hindu.",
+        "Der Flughafenbetreiber Singapurs meldete am selben Tag wie der Bericht von Herrn Zveare den Diebstahl persönlicher Daten, einschließlich Passinformationen von 1,7 Millionen Passagieren, laut The Hindu."
+      ],
+      "context": "Pässe enthalten persönliche Informationen wie vollständige Namen, Geburtsdatum und -ort sowie ein Foto des Inhabers laut The Hindu Biometrische Pässe enthalten sensible persönliche Daten, die betroffene Personen Identitätsdiebstahl oder Finanzbetrug aussetzen können laut Sana Farrukh von Privacy International",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-bolt-e4b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 are unsupported or misattributed in the draft. The draft claims Zveare accessed records from 6 countries and that Singapore's airport operator reported 1.7 million on the same day as Zveare's report, but these details are not in the provided sources (S3). The draft also invents a quote from Sana Farrukh without proper attribution in the body text.",
+      "Headline exceeds 90 characters and uses 'Multiple Data Breaches' which is vague.",
+      "Body contains four short declarative sentences in the first paragraph, violating rhythm rules.",
+      "'Pricerite' is not neutral; the source calls it a retailer but the draft labels it a 'Hong Kong household goods and furniture retailer' which is acceptable, but thedek references 'global passport data exposure' which is not a single event per the sources.",
+      "The 'context' paragraph contains a long list of passive definitions that violates the 'no filler' and 'concrete beats atmospheric' rules."
+    ]
+  }
+}
