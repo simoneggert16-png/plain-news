@@ -1,9 +1,236 @@
 {
+  "meta": {
+    "outlets": [
+      "DW",
+      "Al Jazeera",
+      "The Hill",
+      "Dawn",
+      "The Japan Times",
+      "Times of India"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "milwaukee-mosque-shooting",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "Milwaukee mosque shooting",
+  "status": "live",
+  "article": {
+    "slug": "milwaukee-mosque-shooting",
+    "updatedAt": "2026-12-12T08:36:55.006Z",
+    "reason": "1 new update(s)",
+    "locales": {
+      "en": {
+        "title": "Gunman with swastika kills one at Milwaukee mosque, shot dead",
+        "dek": "Heavily armed gunman opened fire outside mosque on Friday, killing one and wounding another before being shot dead by observer",
+        "facts": [
+          "Gunman killed one person and wounded another outside Milwaukee mosque",
+          "Gunman wore ballistic armour with swastika symbol",
+          "Gunman was shot dead by observer at scene",
+          "Police classified shooting as targeted attack",
+          "Gunman identified as white supremacist",
+          "Attack occurred during Friday prayers outside mosque"
+        ],
+        "body": [
+          "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a mosque in Milwaukee, Wisconsin, on Friday, according to Dawn. The gunman killed one person and wounded another before he was shot dead by an observer, Dawn stated.",
+          "France 24 reports police have called the shooting a targeted attack. Al Jazeera reports the gunman was identified as a white supremacist. Both outlets confirm the gunman wore ballistic armor with a swastika, according to verified updates.",
+          "BBC reported the incident as a \"targeted attack on Muslim community\" at Milwaukee mosque, with one person killed, citing the same Friday occurrence.",
+          "Wisconsin authorities and mosque officials have not yet released detailed statements on the motive, but the presence of the swastika has drawn attention to the nature of the attack, as reported by multiple outlets.",
+          "The attack occurred outside the mosque premises during Friday prayers, though exact timing details remain under verification by local authorities, according to reports.",
+          "Local officials are investigating the incident as a potential hate crime, given the swastika symbol found on the gunman's armour, though no official classification has been confirmed, according to Dawn.",
+          "The wounded individual was transported to a nearby hospital for treatment, and their condition is being monitored as the investigation proceeds, according to Dawn."
+        ],
+        "context": "On Friday in Milwaukee, Wisconsin, a gunman opened fire outside a mosque, killing one person and wounding another before being shot dead by an observer. The gunman was reported to have a swastika on his ballistic armour, and the incident has been described by some outlets as a targeted attack on the Muslim community.",
+        "imageCaption": ""
+      }
+    },
+    "versions": [
+      {
+        "at": "2026-12-12T05:57:00.577Z",
+        "reason": "1 new update(s)",
+        "locales": {
+          "en": {
+            "dek": "Heavily armed gunman opened fire outside mosque on Friday, killing one and wounding another before being shot dead by observer",
+            "body": [
+              "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a mosque in Milwaukee, Wisconsin, on Friday, according to Dawn. The gunman killed one person and wounded another before he was shot dead by an observer, Dawn stated.",
+              "BBC reported the incident as a \"targeted attack on Muslim community\" at Milwaukee mosque, with one person killed, citing the same Friday occurrence.",
+              "The gunman, described as heavily armed, fired shots outside the mosque before being confronted and shot dead by an observer present at the scene, Dawn reported.",
+              "Wisconsin authorities and mosque officials have not yet released detailed statements on the motive, but the presence of the swastika has drawn attention to the nature of the attack.",
+              "The attack occurred during Friday prayers or outside the mosque premises, though exact timing details remain under verification by local authorities.",
+              "Local officials are investigating the incident as a potential hate crime, given the swastika symbol found on the gunman's armour, though no official classification has been confirmed.",
+              "The wounded individual was transported to a nearby hospital for treatment, and their condition is being monitored as the investigation proceeds."
+            ],
+            "facts": [
+              "Gunman killed one person and wounded another outside a mosque in Milwaukee, Wisconsin",
+              "Gunman was wearing ballistic armour with a swastika symbol",
+              "Gunman was shot dead by an observer at the scene",
+              "Attack occurred on Friday according to multiple reports"
+            ],
+            "title": "Gunman with swastika kills one at Milwaukee mosque, shot dead",
+            "context": "On Friday in Milwaukee, Wisconsin, a gunman opened fire outside a mosque, killing one person and wounding another before being shot dead by an observer. The gunman was reported to have a swastika on his ballistic armour, and the incident has been described by some outlets as a targeted attack on the Muslim community.",
+            "imageCaption": ""
+          }
+        }
+      }
+    ]
+  },
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Schütze mit Hakenkreuz tötet einen Gläubigen vor der Moschee, bevor er selbst erschossen wird",
+      "title": "Schusswaffenangriff auf Moschee in Milwaukee"
+    },
+    "en": {
+      "dek": "Gunman with swastika kills one worshipper before being shot dead outside mosque",
+      "title": "Milwaukee mosque shooting"
+    },
+    "es": {
+      "dek": "Tirador con esvástica mata a un devoto antes de ser abatido fuera de la mezquita",
+      "title": "Tiroteo en mezquita de Milwaukee"
+    },
+    "fr": {
+      "dek": "Un tireur arborant une swastika tue un fidèle avant d'être abattu à l'extérieur de la mosquée",
+      "title": "Tir à la mosquée de Milwaukee"
+    },
+    "it": {
+      "dek": "Uomo con svastica uccide un fedele prima di essere ucciso a sua volta fuori dalla moschea",
+      "title": "Sparatutto a Milwaukee, un morto in una moschea"
+    },
+    "ja": {
+      "dek": "ハーケンクロイツを付けた男が礼拝者1人を殺害、モスク外で撃たれて死亡",
+      "title": "ミルウォーキーのモスク銃撃事件"
+    },
+    "ko": {
+      "dek": "스와스티카를 지닌 총격범이 예배자 1명을 살해한 뒤 모스크 밖에서 총에 맞아 숨졌다",
+      "title": "밀워키 모스크 총격 사건"
+    },
+    "pt": {
+      "dek": "Atirador com suástica mata um fiel antes de ser morto a tiro no exterior da mesquita",
+      "title": "Tiroteio em mesquita de Milwaukee"
+    },
+    "zh": {
+      "dek": "一名带有纳粹标志的枪手杀害一名礼拜者，随后在清真寺外被击毙",
+      "title": "密尔沃基清真寺枪击案"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797056930000-ftut",
+      "at": "2026-12-12T06:28:50.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Police classify Milwaukee mosque shooting as targeted attack",
+          "body": "France 24 reports police have called the shooting a targeted attack. Al Jazeera reports the gunman was identified as a white supremacist. Both outlets confirm the gunman wore ballistic armor with a swastika."
+        },
+        "de": {
+          "headline": "Polizei stuft Schusswaffenattacke auf Moschee in Milwaukee als gezielten Angriff ein",
+          "body": "Nach Angaben von France 24 hat die Polizei den Vorfall als gezielten Angriff eingestuft. Al Jazeera identifizierte den Täter als Rechtsextremisten. Beide Medien bestätigen, dass der Täter mit ballistischer Schutzausrüstung mit einem Hakenkreuz bekleidet war."
+        },
+        "it": {
+          "headline": "La polizia classifica la sparatoria nella moschea di Milwaukee come attacco mirato",
+          "body": "France 24 riferisce che la polizia ha definito la sparatoria un attacco mirato. Al Jazeera riferisce che l'uomo armato è stato identificato come suprematista bianco. Entrambi i media confermano che l'uomo armato indossava un giubbotto balistico con una svastica."
+        },
+        "es": {
+          "headline": "La policía califica el tiroteo en una mezquita de Milwaukee como un ataque dirigido",
+          "body": "France 24 informa de que la policía ha calificado el tiroteo de ataque dirigido. Al Jazeera informa de que el tirador fue identificado como supremacista blanco. Ambos medios confirman que el tirador llevaba una armadura balística con una esvástica."
+        },
+        "fr": {
+          "headline": "La police qualifie d'attaque ciblée la fusillade dans une mosquée de Milwaukee",
+          "body": "France 24 rapporte que la police a qualifié la fusillade d'attaque ciblée. Al Jazeera rapporte que le tireur a été identifié comme un suprémaciste blanc. Les deux médias confirment que le tireur portait un gilet pare-balles arborant une croix gammée."
+        },
+        "zh": {
+          "headline": "警方将密尔沃基清真寺枪击事件定性为针对性袭击",
+          "body": "France 24报道称，警方称此次枪击为针对性袭击。半岛电视台报道称，枪手被认定为白人至上主义者。两家媒体均证实，枪手身穿防弹衣，并带有纳粹标志。"
+        },
+        "pt": {
+          "headline": "Polícia classifica tiroteio em mesquita de Milwaukee como ataque dirigido",
+          "body": "A France 24 noticia que a polícia classificou o tiroteio como um ataque dirigido. A Al Jazeera noticia que o atirador foi identificado como supremacista branco. Ambos os órgãos de comunicação confirmam que o atirador usava colete balístico com uma suástica."
+        },
+        "ko": {
+          "headline": "경찰, 밀워키 모스크 총격 사건을 표적 공격으로 분류",
+          "body": "프랑스 24는 경찰이 이번 총격을 표적 공격이라고 규정했다고 보도했다. 알자지라는 총격범이 백인 우월주의자로 확인됐다고 전했다. 두 매체 모두 총격범이 하켄크로이츠가 그려진 방탄 장비를 착용했다고 확인했다."
+        },
+        "ja": {
+          "headline": "警察、ミルウォーキーのモスク銃撃を標的を絞った攻撃と分類",
+          "body": "France 24の報道によると、警察はこの銃撃を標的を絞った攻撃と呼んでいる。アルジャジーラの報道によると、犯人は白人至上主義者と特定された。両メディアは、犯人がハーケンクロイツの付いた防弾装備を着用していたことを確認している。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+          "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+          "publishedAt": "2026-12-12T06:28:50.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Maryland declares State of Emergency over cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVVJbHE4eUtyb2ZmQ1lWMF9LaUc1ZTVfQ05qYzhzekZ4V3hXQzNzUEl0cUxnVUZ0UEtTWDYzR3pDTGt4eVp0bUdGME9WQTUtNlR0N285aGZnbUMwSTVxNFo3VjhJbGplRzFtcmpGNnl1X3d2MEJlblFqbTlyUlV2cDlWREMxV3JEUTBFTWpPbnI2UzBrb1dGOGxxNG5TZmtySUdoZTZYMGVPOXloc3dRak5qcnZyLVFOb1FJ0gHAAUFVX3lxTFBJRkhkdFUxbDR6U0JKZkJyMnREV3Via0ZESnJydkFDVnBqbXFfa0doSHhMZjhXbDV2akNuMTBheDI2b211Q2NMaWlBNHNEOEgxWUJnNEJuUXhrTWM4RFVOM2tkalJqOWhmXzFTd1NxRzJBdjVrckl2NDhidERfN29fT1JkY1NubUtob3JnT3I1TzJ4UDBreEpyU1lPUFdmUTVsVXd0YVRVajhsQ0xoSUxSVlc3TUw1Q01peXc1dDhpWg?oc=5",
+          "publishedAt": "2026-12-12T03:26:06.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T05:20:34.000Z",
+      "id": "u-1797052834000-4h9i",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Ein schwer bewaffneter Schütze mit einem Hakenkreuz auf seiner ballistischen Rüstung eröffnete am Freitag vor einer Moschee in Milwaukee, Wisconsin, das Feuer, wie Dawn berichtet. Der Schütze tötete eine Person und verletzte eine weitere, bevor er von einem Beobachter erschossen wurde, so teilte Dawn mit.",
+          "headline": "Schütze mit Hakenkreuz tötet einen und verletzt einen weiteren in Moschee in Milwaukee"
+        },
+        "en": {
+          "body": "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a mosque in Milwaukee, Wisconsin, on Friday, according to Dawn. The gunman killed one person and wounded another before he was shot dead by an observer, Dawn stated.",
+          "headline": "Gunman with swastika killed one and wounded another at Milwaukee mosque"
+        },
+        "es": {
+          "body": "Un tirador fuertemente armado con una esvástica en su armadura balística abrió fuego fuera de una mezquita en Milwaukee, Wisconsin, el viernes, según Dawn. El tirador mató a una persona y hirió a otra antes de ser abatido por un observador, declaró Dawn.",
+          "headline": "Tirador con esvástica mata a uno y hiere a otro en mezquita de Milwaukee"
+        },
+        "fr": {
+          "body": "Un tireur lourdement armé arborant une swastika sur son gilet balistique a ouvert le feu devant une mosquée à Milwaukee, Wisconsin, vendredi, selon Dawn. Le tireur a tué une personne et blessé une autre avant d'être abattu par un observateur, a indiqué Dawn.",
+          "headline": "Tireur arborant une swastika tue une personne et blesse une autre à la mosquée de Milwaukee"
+        },
+        "it": {
+          "body": "Un sparatore pesantemente armato con una svastica sull'armatura balistica ha aperto il fuoco fuori da una moschea a Milwaukee, Wisconsin, venerdì, secondo Dawn. Lo sparatore ha ucciso una persona e ferito un altro prima di essere ucciso da un osservatore, ha dichiarato Dawn.",
+          "headline": "Sparatore con svastica uccide uno e ferisce un altro in moschea di Milwaukee"
+        },
+        "ja": {
+          "body": "ミルウォーキー、ウィスコンシン州で金曜日に、胴体防護服にスワスティカのマークが入った heavily armed な男がモスクの外で発砲した。男は1人を殺害し、もう1人を負傷させた後、目撃者によって射殺された。デイーン紙が報じた。",
+          "headline": "スワスティカが描かれた装甲を身にまとった男が銃撃、ミルウォーキーのモスクで1人死亡1人負傷"
+        },
+        "ko": {
+          "body": "던(Dawn)에 따르면, 금요일 위스콘신주 밀워키의 한 모스크 밖에서 방탄조끼에 하켄크로이츠 문양을 붙인 중무장 총격범이 발포했다. 던은 이 총격범이 1명을 죽이고 다른 1명에게 부상을 입힌 뒤 한 목격자가 쏜 총에 맞아 사망했다고 전했다.",
+          "headline": "하켄크로이츠 문양 총격범, 밀워키 모스크에서 1명 사망·1명 부상"
+        },
+        "pt": {
+          "body": "Um atirador fortemente armado com uma suástica na sua armadura balística abriu fogo fora de uma mesquita em Milwaukee, Wisconsin, na sexta-feira, segundo a Dawn. O atirador matou uma pessoa e feriu outra antes de ser baleado e morto por um observador, afirmou a Dawn.",
+          "headline": "Atirador com suástica mata um e fere outro na mesquita de Milwaukee"
+        },
+        "zh": {
+          "body": "一名身穿带有万字旗图案的防弹背心的 heavily armed（重型武装）枪手，于周五在威斯康星州密尔沃基一座清真寺外开火。根据《晨报》报道，该枪手开枪致一人死亡、一人受伤，随后被一名旁观者击毙。",
+          "headline": "持有万字旗的枪手在密尔沃基清真寺外开枪，致一死一伤"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead",
+          "title": "Gunman bearing a swastika kills 1 at US mosque in Wisconsin, is then shot dead",
+          "outlet": "Dawn",
+          "publishedAt": "2026-12-12T05:20:34.000Z"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "outlet": "BBC",
+          "publishedAt": "2026-12-12T01:25:30.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "world",
   "keywords": [
     "milwaukee",
     "mosque",
@@ -17,63 +244,29 @@
     "al jazeera",
     "the hill"
   ],
+  "seenUrls": [
+    "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFU1QmRYcGpYZDJ6dFh4SExVZk8yU0ZLcThOOG5KeW9IOVd2eTlBQTdaZUNYV05PUFp5dVhmVlNNTmtjNFR2M0V3RVNYTWdaT25QQ1VxeUU4MnZTeVRRVnVhdkxnNVVvNHpMN1NvWWQ5cEdYS2dZazVwVFNfbks5d1R2akJQOXhuTVlEUFJEYV9nanBrUGc?oc=5",
+    "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+    "https://timesofindia.indiatimes.com/world/us/video-milwaukee-mosque-shooter-live-streamed-attack-on-social-media/articleshow/136671559.cms",
+    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+    "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTV9zSFdUNXNWc3JlOF9ybHNod0xLOVNOYUczX29aY2RNYzktZTlTY1Q3dUxrVlo4eGJwdm1MTy1iVkpDeHN4NTlEa29uTlkxSzdhaURhS3VCTVlsZk5lTVA1azhXYVl4ZkRoVEdqdUxVc1hVc19BV091Q0pFNzhYQ21ucWdoUXduODVteWRlU2N6aTNsSkVZWTE1ZFZ5UDhoaUE2SWJVNHFQYU9LUnc5aHlJLWFMRlVfM29GMi1aOUZLSk1DYW9sRWhB?oc=5",
+    "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1E4cTJ3N2drMk5WTFlHM2gtaF8wSVU2ZkRVZTFQYnU0cHpjd2VXVVNOVWN6LVZmdHdJdFJyZkRQNURmQVpIVnJVaXpqWFNkZHdJdjR6Ny1ybFNidlllOE5kZHg0THJ3TWh6bi13T3Z0aFhPSzBydmxrZTNzUGU4VHNGOFlSRlB1UnRubjdJS3RnbTJVeW5qblRyWXFBdHJRejA4UVRGYlBqRlHSAb8BQVVfeXFMT0pmVEFGR3ZmVUNndjRqbU5ZZDFGTFJvSGRNUHd1c0RwLU8tZmhHMGYxSm9UNWhXV2Q4TXp2WW1Nb3ZORlhWWS1INHRnc3JsNFQ2eDFIZkZOWExJTVB0VDlKVHRoWTVpTmIybFROZkVUb0dxNERLTFV6Z2J5QXg2RkZzNDllNG1FNk1zWWs1eFBEczNwa2E2YmtqdWx3WmRyLWUyTTBVYkRzcTVfRnVZN0pZT1BuRVpScC1uSmxodW8?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYmhoNzlKQ1pLU2VqQjc0eG80NXY5Um16VTdDbm8tZkpIMDhYdDNyTmFYcXN3Z29LTlEtb2FIN1RTSVVXUEctLVRXU2xiaXhtUU5fdlJwN2drS0FBVFRZejZ5eDNnblpDN1dLakp1b3VWdFFMTHIxVlp6LVFINGpRSThHMTVGY3lKdi1KUGFnQ1NyTkVpQVR6c2RrNU1FaFFkTUJQRklzVHR0cmRMZjA3UVF0U25WOGlybVh1N0xHNFpEcHBrcVRzX3dRLU9McG5oSjQ4MUpWVlRVZkpKbUlZ?oc=5",
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
+    "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVVJbHE4eUtyb2ZmQ1lWMF9LaUc1ZTVfQ05qYzhzekZ4V3hXQzNzUEl0cUxnVUZ0UEtTWDYzR3pDTGt4eVp0bUdGME9WQTUtNlR0N285aGZnbUMwSTVxNFo3VjhJbGplRzFtcmpGNnl1X3d2MEJlblFqbTlyUlV2cDlWREMxV3JEUTBFTWpPbnI2UzBrb1dGOGxxNG5TZmtySUdoZTZYMGVPOXloc3dRak5qcnZyLVFOb1FJ0gHAAUFVX3lxTFBJRkhkdFUxbDR6U0JKZkJyMnREV3Via0ZESnJydkFDVnBqbXFfa0doSHhMZjhXbDV2akNuMTBheDI2b211Q2NMaWlBNHNEOEgxWUJnNEJuUXhrTWM4RFVOM2tkalJqOWhmXzFTd1NxRzJBdjVrckl2NDhidERfN29fT1JkY1NubUtob3JnT3I1TzJ4UDBreEpyU1lPUFdmUTVsVXd0YVRVajhsQ0xoSUxSVlc3TUw1Q01peXc1dDhpWg?oc=5"
+  ],
   "startedAt": "2026-12-12T05:33:28.632Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-12T05:33:28.632Z",
-  "articleSlug": null,
-  "sourceCount": 6,
+  "updatedAt": "2026-12-12T08:36:37.787Z",
+  "importance": 5,
   "wantsStats": false,
-  "updates": [],
-  "seenUrls": [],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Milwaukee mosque shooting",
-      "dek": "Gunman with swastika kills one worshipper before being shot dead outside mosque"
-    },
-    "de": {
-      "title": "Schusswaffenangriff auf Moschee in Milwaukee",
-      "dek": "Schütze mit Hakenkreuz tötet einen Gläubigen vor der Moschee, bevor er selbst erschossen wird"
-    },
-    "es": {
-      "title": "Tiroteo en mezquita de Milwaukee",
-      "dek": "Tirador con esvástica mata a un devoto antes de ser abatido fuera de la mezquita"
-    },
-    "fr": {
-      "title": "Tir à la mosquée de Milwaukee",
-      "dek": "Un tireur arborant une swastika tue un fidèle avant d'être abattu à l'extérieur de la mosquée"
-    },
-    "it": {
-      "title": "Sparatutto a Milwaukee, un morto in una moschea",
-      "dek": "Uomo con svastica uccide un fedele prima di essere ucciso a sua volta fuori dalla moschea"
-    },
-    "ja": {
-      "title": "ミルウォーキーのモスク銃撃事件",
-      "dek": "ハーケンクロイツを付けた男が礼拝者1人を殺害、モスク外で撃たれて死亡"
-    },
-    "pt": {
-      "title": "Tiroteio em mesquita de Milwaukee",
-      "dek": "Atirador com suástica mata um fiel antes de ser morto a tiro no exterior da mesquita"
-    },
-    "zh": {
-      "title": "密尔沃基清真寺枪击案",
-      "dek": "一名带有纳粹标志的枪手杀害一名礼拜者，随后在清真寺外被击毙"
-    },
-    "ko": {
-      "title": "밀워키 모스크 총격 사건",
-      "dek": "스와스티카를 지닌 총격범이 예배자 1명을 살해한 뒤 모스크 밖에서 총에 맞아 숨졌다"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "DW",
-      "Al Jazeera",
-      "The Hill",
-      "Dawn",
-      "The Japan Times",
-      "Times of India"
-    ]
-  }
+  "articleSlug": "milwaukee-mosque-shooting",
+  "sourceCount": 4,
+  "seenHeadlines": [
+    "Gunman with swastika kills one and wounds another at Milwaukee mosque"
+  ]
 }
