@@ -1,9 +1,231 @@
 {
+  "meta": {
+    "outlets": [
+      "BBC",
+      "FAZ",
+      "The Hindu",
+      "Buenos Aires Times",
+      "The Kyiv Post",
+      "The Guardian",
+      "The National"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "stepfun-ai/step-5-preview"
+  },
   "slug": "ukraine-russia-ceasefire-signals-and-diplomatic-moves",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "Ukraine-Russia ceasefire signals and diplomatic moves",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Weihnachts-Waffenstillstände, unterstützt von Trump, dominieren diplomatische Austausche, während Kiew und Moskau Unterstützung signalisieren und Angriffe austauschen.",
+      "title": "Ukraine-Russland Waffenstillstandszeichen und diplomatische Schritte"
+    },
+    "en": {
+      "dek": "Trump-backed holiday ceasefires dominate diplomatic exchanges as Kyiv and Moscow signal support while exchanging strikes.",
+      "title": "Ukraine-Russia ceasefire signals and diplomatic moves"
+    },
+    "es": {
+      "dek": "Los altos el fuego festivos respaldados por Trump dominan los intercambios diplomáticos mientras Kiev y Moscú señalan su apoyo e intercambian ataques.",
+      "title": "Señales de alto el fuego entre Ucrania y Rusia y movimientos diplomáticos"
+    },
+    "fr": {
+      "dek": "Les cessez-le-feu de fêtes soutenus par Trump dominent les échanges diplomatiques tandis que Kyiv et Moscou signalent leur soutien tout en échangeant des frappes.",
+      "title": "Signaux de cessez-le-feu ukraino-russe et démarches diplomatiques"
+    },
+    "it": {
+      "dek": "I cessate il fuoco natalizi sostenuti da Trump dominano gli scambi diplomatici mentre Kiev e Mosca segnalano sostegno scambiando colpi.",
+      "title": "Segnali di cessate il fuoco Ucraina-Russia e mosse diplomatiche"
+    },
+    "ja": {
+      "dek": "トランプ氏支持の祝日停火が外交交渉の中心となる中、キーウとモスクワは支持を示しつつ、攻撃の応酬を続めている。",
+      "title": "ウクライナ・ロシア停火の兆しと外交動向"
+    },
+    "ko": {
+      "dek": "트럼프가 지지하는 명절 휴전이 외교 교류를 주도하는 가운데, 키예프와 모스크바는 지지를 표명하면서도 공습을 주고받고 있다.",
+      "title": "우크라이나-러시아 휴전 신호와 외교적 움직임"
+    },
+    "pt": {
+      "dek": "Cessar-fogo natalício apoiado por Trump domina trocas diplomáticas enquanto Kiev e Moscovo sinalizam apoio enquanto trocam ataques.",
+      "title": "Sinalizações de cessar-fogo entre Ucrânia e Rússia e movimentos diplomáticos"
+    },
+    "zh": {
+      "dek": "特朗普支持的节日停火主导外交互动，基辅与莫斯科一边释放支持信号，一边相互打击。",
+      "title": "俄乌停火信号与外交动向"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797050520000-bo6i",
+      "at": "2026-12-12T04:42:00.000Z",
+      "kind": "breaking",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Trump says Putin agreed to holiday ceasefires in Ukraine war",
+          "body": "US President Donald Trump said Russian President Vladimir Putin agreed to holiday ceasefires, according to The National and The Guardian. The National reported two ceasefires, while Der Spiegel reported a three-part ceasefire over the year-end."
+        },
+        "es": {
+          "headline": "Trump afirma que Putin accedió a cese al fuego navideño en la guerra de Ucrania",
+          "body": "El presidente estadounidense Donald Trump dijo que el presidente ruso Vladimir Putin accedió a cese al fuego navideño, según The National y The Guardian. The National informó de dos cese al fuego, mientras que Der Spiegel informó de un cese al fuego de tres partes al final del año."
+        },
+        "it": {
+          "headline": "Trump afferma che Putin ha accettato cessate il fuoco festivi nella guerra in Ucraina",
+          "body": "Il presidente statunitense Donald Trump ha dichiarato che il presidente russo Vladimir Putin ha accettato cessate il fuoco festivi, secondo The National e The Guardian. The National ha riportato due cessate il fuoco, mentre Der Spiegel ha riferito un cessate il fuoco tripartito per la fine dell'anno."
+        },
+        "de": {
+          "headline": "Trump sagt, Putin stimmte Waffenstillständen zu den Feiertagen im Ukraine-Krieg zu",
+          "body": "US-Präsident Donald Trump sagte, der russische Präsident Wladimir Putin habe sich auf Waffenstillstände zu den Feiertagen geeinigt, wie The National und The Guardian berichteten. The National berichtete von zwei Waffenstillständen, während Der Spiegel von einem dreiteiligen Waffenstillstand zum Jahresende berichtete."
+        },
+        "fr": {
+          "headline": "Trump affirme que Poutine a accepté des cessez-le-feu de fêtes dans la guerre en Ukraine",
+          "body": "Le président américain Donald Trump a déclaré que le président russe Vladimir Poutine avait accepté des cessez-le-feu de fêtes, selon The National et The Guardian. The National a rapporté deux cessez-le-feu, tandis que Der Spiegel a fait état d'un cessez-le-feu en trois parties pour la fin de l'année."
+        },
+        "zh": {
+          "headline": "特朗普称普京同意在乌克兰战争中实行节日停火",
+          "body": "据《国家报》和《卫报》报道，美国总统唐纳德·特朗普称，俄罗斯总统弗拉基米尔·普京同意实行节日停火。《国家报》报道了两项停火，而《明镜周刊》则报道了一项分三部分的年底停火。"
+        },
+        "pt": {
+          "headline": "Trump diz que Putin aceitou tréguas festivas na guerra na Ucrânia",
+          "body": "O Presidente dos EUA, Donald Trump, disse que o Presidente russo, Vladimir Putin, aceitou tréguas festivas, segundo o The National e o The Guardian. O The National noticiou duas tréguas, enquanto o Der Spiegel noticiou uma trégua em três partes no final do ano."
+        },
+        "ja": {
+          "headline": "トランプ氏、プーチン氏がウクライナ戦争の年末年始休戦に合意したと述べる",
+          "body": "米国のドナルド・トランプ大統領は、ロシアのウラジーミル・プーチン大統領が年末年始の休戦に合意したと述べた。ナショナルとガーディアンが報じた。ナショナルは2つの停戦を報じた一方、シュピーゲルは年末にかけた3段階の停戦を報じた。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "The National",
+          "title": "Trump says Putin has agreed to two holiday ceasefires in Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUlIaTVTWjN0VHFPSDJhcU5GOGQxMU8zcXllRjlpeVYtSlNpdFBDeURvYmVUaWd2SE9Jb3BFTXJjWU5yM1N4VVU0Q2dvSjJweDlYcWxDUGZ3RDRRS1FmMktJUjZwMUd5b21XN2U2WHFNMkRKTXRVZThMMjRjZUdVVkVZdHVPR1JPX0I4WmxlTWJ6V0pUNFptaWlFX2lDWnBXZEFfRmxfSFNSUzM1TFZzVC1NQ1BIdkV4ejVRWA?oc=5",
+          "publishedAt": "2026-12-12T03:33:45.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+          "publishedAt": "2026-12-12T02:56:00.000Z"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "title": "Wolodymyr Selenskyj lädt Donald Trump nach Waffenruhe-Verkündung in die Ukraine ein",
+          "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
+          "publishedAt": "2026-12-12T04:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "u-1797050520000-wxal",
+      "at": "2026-12-12T04:42:00.000Z",
+      "kind": "statement",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Zelensky renews invitation for Trump to visit Ukraine",
+          "body": "Ukrainian President Volodymyr Zelensky renewed his invitation to Donald Trump to visit Ukraine, The Kyiv Post reported. Der Spiegel reported the invitation followed the announcement of a ceasefire over the year-end."
+        },
+        "es": {
+          "headline": "Zelenski renueva la invitación a Trump para visitar Ucrania",
+          "body": "El presidente ucraniano Volodímir Zelenski renovó su invitación a Donald Trump para visitar Ucrania, informó The Kyiv Post. Der Spiegel informó que la invitación se produjo tras el anuncio de un cese al fuego al final del año."
+        },
+        "it": {
+          "headline": "Zelensky rinnova l'invito a Trump per visitare l'Ucraina",
+          "body": "Il presidente ucraino Volodymyr Zelensky ha rinnovato il suo invito a Donald Trump per visitare l'Ucraina, ha riportato The Kyiv Post. Der Spiegel ha riferito che l'invito è seguito dall'annuncio di un cessate il fuoco per la fine dell'anno."
+        },
+        "de": {
+          "headline": "Zelensky erneuert Einladung an Trump, die Ukraine zu besuchen",
+          "body": "Der Kyiv Post berichtete, dass der ukrainische Präsident Wolodymyr Selenskyj seine Einladung an Donald Trump erneuert hat, die Ukraine zu besuchen. Der Spiegel berichtete, dass die Einladung auf die Ankündigung eines Waffenstillstands zum Jahresende folgte."
+        },
+        "fr": {
+          "headline": "Zelensky renouvelle l'invitation à Trump pour visiter l'Ukraine",
+          "body": "Le président ukrainien Volodymyr Zelensky a renouvelé son invitation à Donald Trump pour visiter l'Ukraine, a rapporté The Kyiv Post. Der Spiegel a indiqué que cette invitation faisait suite à l'annonce d'un cessez-le-feu pour la fin de l'année."
+        },
+        "zh": {
+          "headline": "泽连斯基再次邀请特朗普访问乌克兰",
+          "body": "据《基辅邮报》报道，乌克兰总统弗拉基米尔·泽连斯基再次邀请唐纳德·特朗普访问乌克兰。《明镜周刊》报道称，此次邀请是在宣布年底停火之后发出的。"
+        },
+        "pt": {
+          "headline": "Zelensky renova convite a Trump para visitar a Ucrânia",
+          "body": "O Presidente ucraniano, Volodymyr Zelensky, renovou o convite a Donald Trump para visitar a Ucrânia, noticiou o The Kyiv Post. O Der Spiegel noticiou que o convite seguiu-se ao anúncio de uma trégua no final do ano."
+        },
+        "ja": {
+          "headline": "ゼレンスキー氏、トランプ氏のウクライナ訪問招待を改めて表明",
+          "body": "ウクライナのウォロディミル・ゼレンスキー大統領は、ドナルド・トランプ氏にウクライナ訪問を改めて招待したと、キーウ・ポストが報じた。シュピーゲルは、この招待が年末にかけた停戦の発表後になされたと報じた。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "The Kyiv Post",
+          "title": "Zelensky Renews Invitation to Trump to Visit Ukraine",
+          "url": "https://www.kyivpost.com/post/92771",
+          "publishedAt": "2026-12-12T03:16:22.000Z"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "title": "Wolodymyr Selenskyj lädt Donald Trump nach Waffenruhe-Verkündung in die Ukraine ein",
+          "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
+          "publishedAt": "2026-12-12T04:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "u-1797055334000-uixp",
+      "at": "2026-12-12T06:02:14.000Z",
+      "kind": "statement",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Trump and Putin discussed a prisoner swap, BBC and Guardian report",
+          "body": "BBC reported that Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals. The Guardian reported that Putin agreed to a prisoner swap during a call with Trump."
+        },
+        "es": {
+          "headline": "Trump y Putin discutieron un intercambio de prisioneros, informan BBC y The Guardian",
+          "body": "BBC informó que Putin y Zelenski mantuvieron llamadas separadas con Trump para discutir un intercambio de prisioneros planificado y propuestas de cese al fuego. The Guardian informó que Putin accedió a un intercambio de prisioneros durante una llamada con Trump."
+        },
+        "it": {
+          "headline": "Trump e Putin hanno discusso uno scambio di prigionieri, riportano BBC e Guardian",
+          "body": "La BBC ha riferito che Putin e Zelensky hanno tenuto chiamate separate con Trump per discutere uno scambio di prigionieri pianificato e proposte di cessate il fuoco. The Guardian ha riportato che Putin ha accettato uno scambio di prigionieri durante una chiamata con Trump."
+        },
+        "de": {
+          "headline": "Trump und Putin diskutierten einen Tausch von Gefangenen, berichten BBC und Guardian",
+          "body": "Die BBC berichtete, dass Putin und Selenskyj separate Gespräche mit Trump führten, um einen geplanten Tausch von Gefangenen und Waffenstillstandsangebote zu besprechen. The Guardian berichtete, dass Putin während eines Gesprächs mit Trump einem Tausch von Gefangenen zugestimmt habe."
+        },
+        "fr": {
+          "headline": "Trump et Poutine ont discuté d'un échange de prisonniers, rapportent la BBC et le Guardian",
+          "body": "La BBC a rapporté que Poutine et Zelensky avaient eu des appels séparés avec Trump pour discuter d'un échange de prisonniers planifié et de propositions de cessez-le-feu. The Guardian a indiqué que Poutine avait accepté un échange de prisonniers lors d'un appel avec Trump."
+        },
+        "zh": {
+          "headline": "据BBC和《卫报》报道，特朗普与普京讨论了囚犯交换",
+          "body": "BBC报道称，普京和泽连斯基分别与特朗普通话，讨论了一项计划中的囚犯交换和停火提议。《卫报》报道称，普京在与特朗普通话中同意进行囚犯交换。"
+        },
+        "pt": {
+          "headline": "Trump e Putin discutiram troca de prisioneiros, noticiam BBC e Guardian",
+          "body": "A BBC noticiou que Putin e Zelensky fizeram chamadas separadas com Trump para discutir uma troca de prisioneiros planeada e propostas de trégua. O The Guardian noticiou que Putin aceitou uma troca de prisioneiros durante uma chamada com Trump."
+        },
+        "ja": {
+          "headline": "トランプ氏とプーチン氏が捕虜交換を協議、BBCとガーディアンが報道",
+          "body": "BBCは、プーチン氏とゼレンスキー氏がそれぞれトランプ氏と通話し、計画中の捕虜交換と停戦提案について協議したと報じた。ガーディアンは、プーチン氏がトランプ氏との通話中に捕虜交換に合意したと報じた。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T06:02:14.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+          "publishedAt": "2026-12-12T02:56:00.000Z"
+        }
+      ]
+    }
+  ],
+  "category": "world",
   "keywords": [
     "ukraine",
     "russia",
@@ -16,64 +238,35 @@
     "holiday truce",
     "diplomacy"
   ],
+  "seenUrls": [
+    "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
+    "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/aliado-de-trump-milei-vai-ao-g20-em-miami-atras-do-dinheiro-de-xi-jinping.shtml",
+    "https://www1.folha.uol.com.br/mundo/2026/12/maioria-dos-lideres-do-g20-deve-se-hospedar-em-resort-de-trump-lula-ficara-em-outro-hotel.shtml",
+    "https://www.kyivpost.com/post/92778",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZi1YblUxN3Z0d0dVVVVmMEw2NVdfQV95UnVFb1pIQU1ISEJRUTVtbHRpWDVWcDdIRWNlTFpnemlvWjA1UElicEcxS29QMi1kU29nTHdhaVh3ZGdMV0xoOEJRSVRzRUZJbF96S2dLb0NOLWt2amMtVUZJUzZLeVRHSmNzSmVwdG9zRkp5QzJQUVVOSEVrRnZqQ01Ec3MtMHBXVEd3ZU1jM1BFdw?oc=5",
+    "https://www.welt.de/politik/ausland/video6b1cf418c7eb3296e00eb76a/autobomben-anschlag-in-kiew-vier-ukrainische-soldaten-getoetet-christoph-wanner-berichtet-ueber-den-verdacht-gegen-russland.html",
+    "https://www.kyivpost.com/post/92775",
+    "https://www.welt.de/politik/ausland/video6b1ce584c7eb3296e00eb66e/ukraine-krieg-putin-von-china-weg-zu-bewegen-das-moegliche-kalkuel-hinter-trumps-vorstoss.html",
+    "https://www.kyivpost.com/post/92774",
+    "https://www.kyivpost.com/post/92773",
+    "https://www.kyivpost.com/post/92759",
+    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
+    "https://www.jpost.com/middle-east/iran-news/article-917910",
+    "https://www.nzz.ch/international/europas-ruestungsbranche-boom-durch-ukraine-krieg-und-eu-milliarden-ld.10088600",
+    "https://www.kyivpost.com/analysis/92777",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUlIaTVTWjN0VHFPSDJhcU5GOGQxMU8zcXllRjlpeVYtSlNpdFBDeURvYmVUaWd2SE9Jb3BFTXJjWU5yM1N4VVU0Q2dvSjJweDlYcWxDUGZ3RDRRS1FmMktJUjZwMUd5b21XN2U2WHFNMkRKTXRVZThMMjRjZUdVVkVZdHVPR1JPX0I4WmxlTWJ6V0pUNFptaWlFX2lDWnBXZEFfRmxfSFNSUzM1TFZzVC1NQ1BIdkV4ejVRWA?oc=5",
+    "https://www.batimes.com.ar/news/opinion-and-analysis/putin-has-put-russias-survival-at-risk.phtml",
+    "https://www.kyivpost.com/post/92771",
+    "https://www.kyivpost.com/post/92770",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5"
+  ],
   "startedAt": "2026-12-12T06:15:17.979Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-12T06:15:17.979Z",
-  "articleSlug": null,
-  "sourceCount": 7,
+  "updatedAt": "2026-12-12T08:11:12.445Z",
+  "importance": 5,
   "wantsStats": false,
-  "updates": [],
-  "seenUrls": [],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Ukraine-Russia ceasefire signals and diplomatic moves",
-      "dek": "Trump-backed holiday ceasefires dominate diplomatic exchanges as Kyiv and Moscow signal support while exchanging strikes."
-    },
-    "de": {
-      "title": "Ukraine-Russland Waffenstillstandszeichen und diplomatische Schritte",
-      "dek": "Weihnachts-Waffenstillstände, unterstützt von Trump, dominieren diplomatische Austausche, während Kiew und Moskau Unterstützung signalisieren und Angriffe austauschen."
-    },
-    "fr": {
-      "title": "Signaux de cessez-le-feu ukraino-russe et démarches diplomatiques",
-      "dek": "Les cessez-le-feu de fêtes soutenus par Trump dominent les échanges diplomatiques tandis que Kyiv et Moscou signalent leur soutien tout en échangeant des frappes."
-    },
-    "es": {
-      "title": "Señales de alto el fuego entre Ucrania y Rusia y movimientos diplomáticos",
-      "dek": "Los altos el fuego festivos respaldados por Trump dominan los intercambios diplomáticos mientras Kiev y Moscú señalan su apoyo e intercambian ataques."
-    },
-    "it": {
-      "title": "Segnali di cessate il fuoco Ucraina-Russia e mosse diplomatiche",
-      "dek": "I cessate il fuoco natalizi sostenuti da Trump dominano gli scambi diplomatici mentre Kiev e Mosca segnalano sostegno scambiando colpi."
-    },
-    "pt": {
-      "title": "Sinalizações de cessar-fogo entre Ucrânia e Rússia e movimentos diplomáticos",
-      "dek": "Cessar-fogo natalício apoiado por Trump domina trocas diplomáticas enquanto Kiev e Moscovo sinalizam apoio enquanto trocam ataques."
-    },
-    "zh": {
-      "title": "俄乌停火信号与外交动向",
-      "dek": "特朗普支持的节日停火主导外交互动，基辅与莫斯科一边释放支持信号，一边相互打击。"
-    },
-    "ja": {
-      "title": "ウクライナ・ロシア停火の兆しと外交動向",
-      "dek": "トランプ氏支持の祝日停火が外交交渉の中心となる中、キーウとモスクワは支持を示しつつ、攻撃の応酬を続めている。"
-    },
-    "ko": {
-      "title": "우크라이나-러시아 휴전 신호와 외교적 움직임",
-      "dek": "트럼프가 지지하는 명절 휴전이 외교 교류를 주도하는 가운데, 키예프와 모스크바는 지지를 표명하면서도 공습을 주고받고 있다."
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "BBC",
-      "FAZ",
-      "The Hindu",
-      "Buenos Aires Times",
-      "The Kyiv Post",
-      "The Guardian",
-      "The National"
-    ]
-  }
+  "articleSlug": null,
+  "sourceCount": 5,
+  "seenHeadlines": []
 }
