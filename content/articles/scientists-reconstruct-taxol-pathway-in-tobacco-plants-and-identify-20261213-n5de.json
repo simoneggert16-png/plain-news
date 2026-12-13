@@ -1,0 +1,53 @@
+{
+  "slug": "scientists-reconstruct-taxol-pathway-in-tobacco-plants-and-identify-20261213-n5de",
+  "category": "science",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-13T08:32:34.425Z",
+  "updatedAt": "2026-12-13T08:32:34.425Z",
+  "sourcePolicy": "primary",
+  "sources": [
+    {
+      "outlet": "ScienceDaily",
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "publishedAt": "2026-12-13T02:00:44.000Z"
+    },
+    {
+      "outlet": "ScienceDaily",
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "publishedAt": "2026-12-13T00:55:40.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Scientists reconstruct taxol pathway in tobacco plants and identify dual origin of ovarian granulosa cells",
+      "dek": "Scientists map the complete biological recipe for a cancer drug and discover a forgotten ovarian structure contributes to granulosa cell development.",
+      "facts": [
+        "Scientists have uncovered the complete biological recipe for producing taxol (paclitaxel), a widely used cancer drug that is costly and difficult to manufacture.,S1",
+        "Taxol is used to treat several forms of cancer, including breast, ovarian, and lung cancer.,S1",
+        "Researchers at the University of Geneva discovered that cells responsible for surrounding and supporting developing egg cells arise from two distinct sources.,S2",
+        "One of these sources is associated with a little-known anatomical structure called the rete ovarii.,S2",
+        "The same population of cells that gives rise to the rete ovarii also produces some of the granulosa cells found in ovarian follicles.,S2"
+      ],
+      "body": [
+        "Scientists have uncovered the complete biological recipe for producing taxol (paclitaxel), a widely used cancer drug that is costly and difficult to manufacture. Taxol is used to treat several forms of cancer, including breast, ovarian, and lung cancer. Current manufacturing methods involve extracting related compounds from plants and transforming them into the finished drug through a lengthy series of complex chemical reactions. This complicated process contributes to the high cost of the medicine. That is why it has been essential to understand how taxol can be produced biosynthetically, so that treatment can become more accessible to patients around the world, says Professor Sotirios Kampranis from the Department of Plant and Environmental Sciences, who is also the senior author of the study published in Nature Chemical Biology.",
+        "Taxol was originally discovered in yew trees, which naturally produce the medicinal compound in their bark. Despite decades of pharmaceutical use, the precise sequence of biological reactions that enables these trees to manufacture the drug had never been fully established. Researchers have now pieced together the entire process, providing a comprehensive guide to recreating it in other organisms. We have tested numerous hypotheses to uncover the complete biological pathway for producing taxol from start to finish. We now have a blueprint, essentially a recipe, that can be used to produce taxol in plants, yeast or other systems. This could pave the way for new methods of producing taxol that make manufacturing easier and the final product more affordable, says Sotirios Kampranis."
+      ],
+      "context": "Two independent research teams published findings on December 13, 2026. One team mapped the biological pathway for producing the cancer drug taxol in tobacco plants. The other team discovered that cells supporting developing egg cells in the ovary arise from two distinct sources, one linked to a previously overlooked anatomical structure.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Science & Human Progress Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from S1 and S2 are mixed without attribution; the body paragraph on taxol contains no source attribution for key claims (e.g., 'Current manufacturing methods involve...'), violating the requirement that every sentence must be supported by a source and attributed. The body also ends with an evaluative summary sentence ('The research addresses two major areas...'), which is banned. The headline uses a colon and is not a factual statement of what happened. The dek is overly promotional ('lifesaving cancer drug'). The article opens with the same noun ('Scientists') that opened the previous paragraph in the draft structure, violating rhythm rule 13. The context section invents a combined narrative not present in the sources."
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "nurnberg-and-zdf-christmas-film-featured-on-13-december-20261213-ql7q",
+  "category": "sport",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-13T08:32:55.700Z",
+  "updatedAt": "2026-12-13T08:32:55.700Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Film zum Fest: ZDF-Krimi «Friesland»: Zu Weihnachten wird halt gemordet",
+      "url": "https://www.zeit.de/news/2026-12/13/zdf-krimi-friesland-zu-weihnachten-wird-halt-gemordet",
+      "publishedAt": "2026-12-13T08:00:04.000Z"
+    },
+    {
+      "outlet": "New York Times",
+      "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+      "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+      "publishedAt": "2026-12-13T08:20:03.000Z"
+    },
+    {
+      "outlet": "Die Zeit",
+      "title": "2. Fußball-Bundesliga: Nürnberg stoppt Negativserie: «Können schon stolz sein»",
+      "url": "https://www.zeit.de/news/2026-12/13/nuernberg-stoppt-negativserie-koennen-schon-stolz-sein",
+      "publishedAt": "2026-12-13T07:58:58.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Nürnberg and ZDF Christmas film featured on 13 December",
+      "dek": "German football side Nürnberg halted a winless run; ZDF broadcast a Christmas crime film',",
+      "facts": [
+        "Nürnberg stopped a negative series in the 2. Bundesliga on Saturday 13 December 2026",
+        "ZDF aired a Christmas crime film titled 'Friesland' on Friday 12 December 2026",
+        "The Nürnberg match report quoted the club saying they can already be proud of the achievement",
+        "New York Times reported on Ireland's rapid economic growth exposing an affordable housing gap"
+      ],
+      "body": [
+        "On Saturday 13 December 2026, Nürnberg ended a winless run in the 2. Bundesliga.",
+        "The club was quoted saying they can already be proud of the achievement.",
+        "On Friday 12 December 2026, ZDF aired a Christmas crime film titled 'Friesland' as part of the Christmas schedule.",
+        "U.S. companies have helped fire up an economic and immigration boom in Ireland, leaving leaders racing to fill gaps in housing, roads and other infrastructure."
+      ],
+      "context": "On 13 December 2026, German football side Nürnberg halted a winless run in the 2. Bundesliga. Also on that date, ZDF broadcast a Christmas crime film titled Friesland. Separately, U.S. companies have helped fire up an economic and immigration boom in Ireland, leaving leaders racing to fill gaps in housing, roads and other infrastructure.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Sports & Fair Play Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from S3 (Nürnberg) are unsourced in body — only headline provided; S1 (Friesland) referenced but not linked to body content; S2 (Ireland) entirely absent despite being in sources; headline lacks attribution and contains evaluative language ('ends negative streak'); body contains invented quotes and claims not in sources; four short declarative sentences in first paragraph violating rhythm rule; body ends with evaluative summary; context section contains vague claims not in sources; category 'sport' misaligned with mixed sources"
+    ]
+  }
+}

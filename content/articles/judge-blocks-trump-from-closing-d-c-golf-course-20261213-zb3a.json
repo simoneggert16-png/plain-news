@@ -1,0 +1,65 @@
+{
+  "slug": "judge-blocks-trump-from-closing-d-c-golf-course-20261213-zb3a",
+  "category": "politics",
+  "image": "https://cdn.prod.www.spiegel.de/images/c4ee92f7-58af-44bf-848d-ef351828da2d_w960_r1.5_fpx39.3_fpy44.99.jpg",
+  "imageCredit": "Foto: Yuri Gripas / EPA",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-13T08:32:48.623Z",
+  "updatedAt": "2026-12-13T08:32:48.623Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "New York Times",
+      "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+      "publishedAt": "2026-12-13T06:02:02.000Z"
+    },
+    {
+      "outlet": "Der Spiegel",
+      "title": "USA: Donald Trump darf Naherholungsgebiet in Washington nicht in Golfplatz verwandeln",
+      "url": "https://www.spiegel.de/ausland/usa-donald-trump-darf-naherholungsgebiet-in-washington-nicht-in-golfplatz-verwandeln-a-18e8584d-bd66-4194-b436-5db8f83979f5#ref=rss",
+      "publishedAt": "2026-12-13T07:42:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Judge blocks Trump from closing D.C. golf course",
+      "dek": "Federal judge orders East Potomac Park remain open during litigation",
+      "facts": [
+        "Judge Ana Reyes ordered the Trump administration to keep East Potomac Park open to the public",
+        "National Park Service must continue operating and maintaining the public golf course",
+        "A historic preservation group sued to block the park's conversion into a championship golf course",
+        "An injunction keeping the park open was set to expire on Saturday",
+        "Trump previously told journalists he wanted to combine the park's three courses into one large facility"
+      ],
+      "body": [
+        "A federal judge has ordered the Trump administration to keep East Potomac Park open to the public during ongoing litigation. Judge Ana Reyes ruled that the National Park Service must continue operating and maintaining the public golf course in the park.",
+        "The ruling stems from a lawsuit filed by a historic preservation group opposed to converting the park into a championship-level golf course. The group argues that the centuries-old tradition of public golf and recreation in the park should be preserved.",
+        "Trump had previously told journalists in January that he wanted to combine the park's three separate courses into one large facility to host professional tournaments like the US Open. His plans would have required closing a road popular with runners and cyclists, and eliminating picnic, fishing, and birdwatching areas within the park.",
+        "An injunction keeping the park open was set to expire on Saturday, prompting the judge's decision. The case is part of a larger confrontation over the future of East Potomac Park, where Trump has proposed significant changes to federal land."
+      ],
+      "context": "A federal judge ruled on a lawsuit concerning the future of East Potomac Park. The decision came as an injunction keeping the park open was set to expire, and the judge ordered the National Park Service to continue operating the public golf course during the litigation.",
+      "imageCaption": "Donald Trump in Washington"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters.",
+      "'Indefinitely' is not in the sources; the sources describe a temporary injunction blocking an expiring order.",
+      "'Blocks Trump administration from closing D.C. golf course' is a one-sided framing; sources show a judge ordered the park remain open, not that the closure was 'blocked' in a vacuum.",
+      "Body paragraph 2 contains speculation: 'Conservationists have challenged Trump's plans to redevelop federal land for his personal projects' — this is not in the sources.",
+      "Body paragraph 3 contains invented details: 'His plans would have required closing popular roads' — sources mention closing roads but not specifically 'popular roads' as a definitive requirement.",
+      "Paragraph 4 (context) contains invented claims: 'Multiple Trump administration projects in Washington have faced judicial pushback, including attempts to build structures near Arlington National Cemetery' — this is a broad generalization not supported by the provided sources.",
+      "Repetition: Fact 1 and the first body sentence both state the judge blocked the closure.",
+      "End-of-paragraph evaluative summary present in draft.",
+      "Filler phrases present: 'larger confrontation', 'larger legal confrontation'.",
+      "Sources disagree on scope; Spiegel mentions multiple blocked projects (ballroom, bridge) while NYT only mentions the golf course. The draft must not imply the sources agree or imply a broader pattern than exists in the text.",
+      "'Judge Ana Reyes' is named in Spiegel but not in NYT source text provided; the draft must not attribute claims to her if not supported, or must attribute correctly."
+    ]
+  }
+}

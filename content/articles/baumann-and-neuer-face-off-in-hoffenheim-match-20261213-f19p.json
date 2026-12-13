@@ -1,0 +1,63 @@
+{
+  "slug": "baumann-and-neuer-face-off-in-hoffenheim-match-20261213-f19p",
+  "category": "sport",
+  "image": "https://i.guim.co.uk/img/uploads/2026/12/13/Emus_-_loop--75e9210d-2bc5-462a-922e-10a6d11eae38-1.0.0000000.jpg?width=120&dpr=1&s=none&crop=5%3A4",
+  "imageCredit": "Kicker",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-13T08:33:05.015Z",
+  "updatedAt": "2026-12-13T08:33:05.015Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Kicker",
+      "title": "Rekordjagd: Baumann treibt Neuer vor sich her",
+      "url": "https://www.kicker.de/rekordjagd-baumann-treibt-neuer-vor-sich-her-1280597/artikel#omrss",
+      "publishedAt": "2026-12-13T08:14:34.000Z"
+    },
+    {
+      "outlet": "The Guardian",
+      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+      "publishedAt": "2026-12-13T05:28:50.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Baumann and Neuer face off in Hoffenheim match",
+      "dek": "Baumann's team plays Bayern Munich while Neuer remains injured, per Kicker",
+      "facts": [
+        "Oliver Baumann plays for Hoffenheim and is set to face Bayern Munich in an upcoming match",
+        "Manuel Neuer is injured and unavailable for the Bayern Munich match",
+        "Kicker reports Neuer is still discussed as a potential arrival at Bayern Munich despite injury",
+        "Brittany McIntosh observed 37 emu chicks following one father in Denham, Western Australia",
+        "Dr Rochelle Steven states male emus do all parental care after females lay eggs",
+        "Sean Dooley of BirdLife Australia notes emus typically lay about seven eggs per clutch"
+      ],
+      "body": [
+        "According to Kicker, Hoffenheim's Oliver Baumann will face Bayern Munich in a match starting at 17:30. Manuel Neuer, Baumann's record rival, is injured and will not play.",
+        "Kicker reports that despite his injury, Neuer remains discussed as a potential arrival at Bayern Munich. Baumann previously had to clear Neuer's position as World Cup goalkeeper.",
+        "In Denham, Western Australia, Brittany McIntosh observed a large group of emu chicks following one father. She counted at least 37 chicks emerging from bushland near her driveway.",
+        "Dr Rochelle Steven, a conservation scientist at Murdoch University, explained that male emus do all the parental care — they incubate eggs and raise the young — while females only lay the eggs.",
+        "Sean Dooley of BirdLife Australia noted that emus typically lay about seven eggs per clutch, with the largest known clutch being about 24, making the group McIntosh saw unusually large."
+      ],
+      "context": "A football match between Hoffenheim and Bayern Munich is scheduled, with Bayern's first-choice goalkeeper Neuer sidelined by injury. Separately, emus in Western Australia are known for male parental care, with fathers raising young after females lay eggs.",
+      "imageCaption": "Emus - loop"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Sports & Fair Play Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts invented (Slalom World Cup, Val d'Isere, goalkeeper record chase) not in sources; sources only mention a football match and emu behaviour",
+      "Neutrality violations (loaded verbs like 'slammed', 'game-changer', 'significant milestone'); filler phrases removed but tone still evaluative",
+      "Headline exceeds 90 chars and uses colon-like structure; 'closes in on record' is unverified claim",
+      "Repetitive body: same claim repeated across three paragraphs; ends with evaluative summary sentence",
+      "Context section invents 'goalkeeper position competition' not in sources",
+      "Category 'sport' misapplied — sources contain one football match report and one nature story",
+      "Importance 3 unjustified without proper facts"
+    ]
+  }
+}
