@@ -14,12 +14,40 @@
       "AP News"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "stepfun-ai/step-5-preview"
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "israel-s-new-government-faces-mass-protests-and",
   "topic": "Israel's new government faces mass protests and arrests",
   "status": "live",
-  "article": null,
+  "article": {
+    "slug": "israel-s-new-government-faces-mass-protests-and",
+    "updatedAt": "2026-12-13T14:36:46.986Z",
+    "reason": "1 new update(s)",
+    "locales": {
+      "en": {
+        "title": "Israel's new government faces mass protests and arrests in Tel Aviv",
+        "dek": "Thousands protest against Eisenkot government as police use force to disperse rival rallies",
+        "facts": [
+          "Police used water cannons and stun grenades to disperse rival rallies in Tel Aviv on 13 December",
+          "16 people were arrested and four officers were injured during the protests",
+          "Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanting against the new government",
+          "Netanyahu vowed to fight on amid the protest as allies blocked highways in Tel Aviv"
+        ],
+        "body": [
+          "Police deployed water cannons and stun grenades to disperse rival rallies in Tel Aviv on 13 December, injuring four officers and arresting 16 people, according to Euronews.",
+          "Thousands protested against the new Eisenkot government, with some blocking Tel Aviv's main highway during the demonstrations, as reported by NPR.",
+          "Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanting against the new government, with Netanyahu announcing the protests were only the beginning, according to FAZ.",
+          "Police arrested demonstrators at competing rallies for and against the new Israeli government on Kaplan Street as Netanyahu vowed to fight on amid the protest, according to NZZ.",
+          "Thousands blocked a highway in Tel Aviv, with police using water cannons to disperse the crowd and also targeting Itamar Ben-Gvir, a right-wing minister who resigned last week, according to Der Spiegel.",
+          "The Foreign Press Association in Israel urged the new government to restore access to Gaza, according to G1 and NewsCord.",
+          "Israeli Prime Minister Gadi Eisenkot said his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7, according to France 24 and SRF."
+        ],
+        "context": "Following a change in Israeli leadership, mass protests erupted in Tel Aviv with rival rallies for and against the new government. Police used force to disperse demonstrators, leading to arrests and injuries as the country adjusts to its new political leadership.",
+        "imageCaption": ""
+      }
+    },
+    "versions": []
+  },
   "endedAt": null,
   "locales": {
     "de": {
@@ -61,62 +89,120 @@
   },
   "updates": [
     {
-      "id": "u-1797169575000-9bur",
-      "at": "2026-12-13T13:46:15.000Z",
-      "kind": "statement",
+      "id": "u-1797171217000-b0kg",
+      "at": "2026-12-13T14:13:37.000Z",
+      "kind": "result",
       "importance": 3,
       "locales": {
         "en": {
-          "headline": "Israel's Eisenkot says government will probe October 7 failures",
-          "body": "Israeli Prime Minister Gadi Eisenkot said his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7, according to France 24 and SRF. France 24 reported that he plans to put the proposal to a vote at Monday’s cabinet meeting. SRF reported that he wants a state commission of inquiry, an official investigative body."
-        },
-        "es": {
-          "headline": "Gadi Eisenkot, de Israel, afirma que el Gobierno investigará los fallos del 7 de octubre",
-          "body": "El primer ministro israelí, Gadi Eisenkot, afirmó que su nuevo Gobierno lanzará una investigación sobre los fallos de seguridad que provocaron los ataques de Hamás del 7 de octubre, según France 24 y SRF. France 24 informó que planea presentar la propuesta a votación en la reunión del gabinete del próximo lunes. SRF informó que quiere una comisión estatal de investigación, un organismo oficial de investigación."
-        },
-        "it": {
-          "headline": "Eisenkot dice che il governo indagherà sui fallimenti del 7 ottobre",
-          "body": "Il primo ministro israeliano Gadi Eisenkot ha dichiarato che il suo nuovo governo lancerà un'inchiesta sui fallimenti di sicurezza che hanno portato agli attacchi di Hamas del 7 ottobre, secondo France 24 e SRF. France 24 ha riferito che intende sottoporre la proposta a voto nella riunione di gabinetto di lunedì. SRF ha riferito che vuole una commissione d'inchiesta statale, un organismo investigativo ufficiale."
+          "headline": "Eisenkot to establish inquiry into October 7 attack failures",
+          "body": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted, according to Al Jazeera. Herzog urges critics to remember October 7 as he defends Israel's Gaza operations in BBC interview, according to The Jerusalem Post."
         },
         "fr": {
-          "headline": "Israël. Eisenkot annonce une enquête sur les échecs du 7 octobre",
-          "body": "Le Premier ministre israélien Gadi Eisenkot a déclaré que son nouveau gouvernement mènerait une enquête sur les échecs sécuritaires ayant entraîné les attaques du Hamas du 7 octobre, selon France 24 et SRF. France 24 a rapporté qu'il comptait soumettre la proposition à vote lors de la réunion du cabinet lundi. SRF a indiqué qu'il souhaitait une commission d'enquête d'État, un organisme officiel d'enquête."
+          "headline": "Eisenkot doit instaurer une enquête sur les échecs du 7 octobre",
+          "body": "Le nouveau Premier ministre s'est engagé à mener une enquête indépendante, que son prédécesseur Netanyahou avait refusée, selon Al Jazeera. Herzog invite ses critiques à se souvenir du 7 octobre alors qu'il défend les opérations de Gaza de Israël dans un entretien à la BBC, selon Le Jérusalem Post."
+        },
+        "it": {
+          "headline": "Eisenkot istituirà un'inchiesta sui fallimenti dell'attacco del 7 ottobre",
+          "body": "Il nuovo primo ministro ha fatto campagna elettorale sulla promessa di un'inchiesta indipendente, che il suo predecessore Netanyahu aveva respinto, secondo Al Jazeera. Herzog esorta i critici a ricordare il 7 ottobre mentre difende le operazioni di Israele a Gaza in un'intervista alla BBC, secondo The Jerusalem Post."
         },
         "de": {
-          "headline": "Israels Eisenkot sagt Regierung prüft Oktober-7-Versagen",
-          "body": "Israeli Ministerpräsident Gadi Eisenkot sagte, seine neue Regierung werde eine Untersuchung zu den Sicherheitsversäumnissen einleiten, die zu den Hamas-Angriffen vom 7. Oktober führten, wie Frankreich 24 und SRF berichteten. Frankreich 24 berichtete, er wolle den Vorschlag am Montag im Kabinett zur Abstimmung stellen. SRF berichtete, er wolle einen staatlichen Untersuchungsausschuss einsetzen, eine offizielle Untersuchungsbehörde."
-        },
-        "ko": {
-          "headline": "이스라엘 아이젠코트, 정부가 10월 7일 실패 원인 조사할 것이라 밝혀",
-          "body": "프랑스24와 SRF에 따르면, 이스라엘 총리 가디 아이젠코트는 새 정부가 10월 7일 하마스 공격을 초래한 안보 실패에 대한 조사를 시작할 것이라고 말했다. 프랑스24는 그가 월요일 각료회의에서 이 제안을 표결에 부칠 계획이라고 전했다. SRF는 그가 공식 조사 기구인 국가조사위원회를 원한다고 보도했다."
-        },
-        "ja": {
-          "headline": "イスラエルのエイゼンコット氏、政府は10月7日の失態を調査へ",
-          "body": "イスラエルのガディ・エイゼンコット首相は、10月7日のハマスによる攻撃につながった安全保障上の失態を新政府が調査すると述べた。フランス24とSRFが報じた。フランス24によると、首相は月曜日の閣議でこの提案を採決にかける予定だという。SRFによると、首相は国の調査委員会、つまり公式の調査機関を望んでいるという。"
+          "headline": "Eisenkot will Untersuchung zu Fehlern beim Angriff vom 7. Oktober einleiten",
+          "body": "Der neue Ministerpräsident hatte im Wahlkampf eine unabhängige Untersuchung versprochen, die sein Vorgänger Netanjahu abgelehnt hatte, wie Al Jazeera berichtet. Herzog ruft Kritiker auf, den 7. Oktober nicht zu vergessen, während er in einem BBC-Interview die israelischen Operationen in Gaza verteidigt, wie The Jerusalem Post berichtet."
         },
         "zh": {
-          "headline": "以色列艾森科特称政府将调查10月7日安全疏漏",
-          "body": "据法国24和SRF报道，以色列总理加迪·艾森科特表示，其新政府将针对导致10月7日哈马斯袭击的安全疏漏展开调查。法国24报道称，他计划将该提案提交周一内阁会议表决。SRF报道称，他希望成立一个国家调查委员会，即一个官方调查机构。"
+          "headline": "艾森科特将就10月7日袭击应对失败问题成立调查委员会",
+          "body": "据半岛电视台报道，这位新总理在竞选中承诺开展独立调查，而其前任内塔尼亚胡曾对此表示抵制。另据《耶路撒冷邮报》报道，赫尔佐格在接受BBC采访时为以色列在加沙的军事行动辩护，并敦促批评者记住10月7日。"
         },
         "pt": {
-          "headline": "Eisenkot diz que Governo israelita vai investigar falhas de 7 de outubro",
-          "body": "O primeiro-ministro israelita Gadi Eisenkot disse que o seu novo governo vai abrir um inquérito às falhas de segurança que levaram aos ataques do Hamas de 7 de outubro, segundo a France 24 e a SRF. A France 24 noticiou que planeia submeter a proposta a votação na reunião do Conselho de Ministros de segunda-feira. A SRF noticiou que quer uma comissão de inquérito estatal, um órgão oficial de investigação."
+          "headline": "Eisenkot vai instaurar inquérito sobre falhas do ataque de 7 de outubro",
+          "body": "O novo primeiro-ministro fez campanha com a promessa de um inquérito independente, ao qual o seu antecessor Netanyahu tinha resistido, segundo a Al Jazeera. Herzog insta os críticos a recordar o 7 de outubro enquanto defende as operações de Israel em Gaza numa entrevista à BBC, segundo o The Jerusalem Post."
+        },
+        "es": {
+          "headline": "Eisenkot creará una investigación sobre los fallos del ataque del 7 de octubre",
+          "body": "El nuevo primer ministro hizo campaña prometiendo una investigación independiente, a la que su predecesor Netanyahu se había resistido, según Al Jazeera. Herzog insta a los críticos a recordar el 7 de octubre mientras defiende las operaciones de Israel en Gaza en una entrevista con la BBC, según The Jerusalem Post."
+        },
+        "ja": {
+          "headline": "エイゼンコット氏、10月7日攻撃の失敗を調査へ",
+          "body": "新首相は独立調査の実施を選挙公約に掲げていた。前任者のネタニヤフ氏はこれを拒んでいた。アルジャジーラが伝えた。ヘルツォグ氏はBBCのインタビューでイスラエルのガザ作戦を擁護し、批判者に10月7日を思い出すよう促した。エルサレム・ポストが伝えた。"
+        },
+        "ko": {
+          "headline": "에이젠코트, 10월7일 공격 대응 실패 독립조사 실시",
+          "body": "알자지라에 따르면, 새 총리는 독립조사 실시를 공약으로 내걸었으며, 전임자 네타냐후는 이에 반대해왔다. 예루살렘 포스트에 따르면, 헤르초그는 BBC 인터뷰에서 이스라엘의 가자지구 작전을 옹호하면서 비판자들에게 10월7일을 기억할 것을 촉구했다."
         }
       },
       "sources": [
         {
-          "outlet": "France 24",
-          "title": "Israel to probe October 7 failures",
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "publishedAt": "2026-12-13T14:13:37.000Z"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "title": "Herzog urges critics to remember October 7 as he defends Israel's Gaza operations in BBC interview",
+          "url": "https://www.jpost.com/israel-news/article-918014",
+          "publishedAt": "2026-12-13T12:57:58.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T13:46:15.000Z",
+      "id": "u-1797169575000-9bur",
+      "kind": "statement",
+      "locales": {
+        "de": {
+          "body": "Israeli Ministerpräsident Gadi Eisenkot sagte, seine neue Regierung werde eine Untersuchung zu den Sicherheitsversäumnissen einleiten, die zu den Hamas-Angriffen vom 7. Oktober führten, wie Frankreich 24 und SRF berichteten. Frankreich 24 berichtete, er wolle den Vorschlag am Montag im Kabinett zur Abstimmung stellen. SRF berichtete, er wolle einen staatlichen Untersuchungsausschuss einsetzen, eine offizielle Untersuchungsbehörde.",
+          "headline": "Israels Eisenkot sagt Regierung prüft Oktober-7-Versagen"
+        },
+        "en": {
+          "body": "Israeli Prime Minister Gadi Eisenkot said his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7, according to France 24 and SRF. France 24 reported that he plans to put the proposal to a vote at Monday’s cabinet meeting. SRF reported that he wants a state commission of inquiry, an official investigative body.",
+          "headline": "Israel's Eisenkot says government will probe October 7 failures"
+        },
+        "es": {
+          "body": "El primer ministro israelí, Gadi Eisenkot, afirmó que su nuevo Gobierno lanzará una investigación sobre los fallos de seguridad que provocaron los ataques de Hamás del 7 de octubre, según France 24 y SRF. France 24 informó que planea presentar la propuesta a votación en la reunión del gabinete del próximo lunes. SRF informó que quiere una comisión estatal de investigación, un organismo oficial de investigación.",
+          "headline": "Gadi Eisenkot, de Israel, afirma que el Gobierno investigará los fallos del 7 de octubre"
+        },
+        "fr": {
+          "body": "Le Premier ministre israélien Gadi Eisenkot a déclaré que son nouveau gouvernement mènerait une enquête sur les échecs sécuritaires ayant entraîné les attaques du Hamas du 7 octobre, selon France 24 et SRF. France 24 a rapporté qu'il comptait soumettre la proposition à vote lors de la réunion du cabinet lundi. SRF a indiqué qu'il souhaitait une commission d'enquête d'État, un organisme officiel d'enquête.",
+          "headline": "Israël. Eisenkot annonce une enquête sur les échecs du 7 octobre"
+        },
+        "it": {
+          "body": "Il primo ministro israeliano Gadi Eisenkot ha dichiarato che il suo nuovo governo lancerà un'inchiesta sui fallimenti di sicurezza che hanno portato agli attacchi di Hamas del 7 ottobre, secondo France 24 e SRF. France 24 ha riferito che intende sottoporre la proposta a voto nella riunione di gabinetto di lunedì. SRF ha riferito che vuole una commissione d'inchiesta statale, un organismo investigativo ufficiale.",
+          "headline": "Eisenkot dice che il governo indagherà sui fallimenti del 7 ottobre"
+        },
+        "ja": {
+          "body": "イスラエルのガディ・エイゼンコット首相は、10月7日のハマスによる攻撃につながった安全保障上の失態を新政府が調査すると述べた。フランス24とSRFが報じた。フランス24によると、首相は月曜日の閣議でこの提案を採決にかける予定だという。SRFによると、首相は国の調査委員会、つまり公式の調査機関を望んでいるという。",
+          "headline": "イスラエルのエイゼンコット氏、政府は10月7日の失態を調査へ"
+        },
+        "ko": {
+          "body": "프랑스24와 SRF에 따르면, 이스라엘 총리 가디 아이젠코트는 새 정부가 10월 7일 하마스 공격을 초래한 안보 실패에 대한 조사를 시작할 것이라고 말했다. 프랑스24는 그가 월요일 각료회의에서 이 제안을 표결에 부칠 계획이라고 전했다. SRF는 그가 공식 조사 기구인 국가조사위원회를 원한다고 보도했다.",
+          "headline": "이스라엘 아이젠코트, 정부가 10월 7일 실패 원인 조사할 것이라 밝혀"
+        },
+        "pt": {
+          "body": "O primeiro-ministro israelita Gadi Eisenkot disse que o seu novo governo vai abrir um inquérito às falhas de segurança que levaram aos ataques do Hamas de 7 de outubro, segundo a France 24 e a SRF. A France 24 noticiou que planeia submeter a proposta a votação na reunião do Conselho de Ministros de segunda-feira. A SRF noticiou que quer uma comissão de inquérito estatal, um órgão oficial de investigação.",
+          "headline": "Eisenkot diz que Governo israelita vai investigar falhas de 7 de outubro"
+        },
+        "zh": {
+          "body": "据法国24和SRF报道，以色列总理加迪·艾森科特表示，其新政府将针对导致10月7日哈马斯袭击的安全疏漏展开调查。法国24报道称，他计划将该提案提交周一内阁会议表决。SRF报道称，他希望成立一个国家调查委员会，即一个官方调查机构。",
+          "headline": "以色列艾森科特称政府将调查10月7日安全疏漏"
+        }
+      },
+      "sources": [
+        {
           "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+          "title": "Israel to probe October 7 failures",
+          "outlet": "France 24",
           "publishedAt": "2026-12-13T13:46:15.000Z"
         },
         {
-          "outlet": "SRF",
-          "title": "Hamas-Massaker – Israel will Verantwortung für 7. Oktober klären – darum geht es",
           "url": "https://www.srf.ch/news/international/nahost/hamas-massaker-israel-will-verantwortung-fuer-7-oktober-klaeren-darum-geht-es",
+          "title": "Hamas-Massaker – Israel will Verantwortung für 7. Oktober klären – darum geht es",
+          "outlet": "SRF",
           "publishedAt": "2026-12-13T13:45:35.000Z"
         }
-      ]
+      ],
+      "importance": 3
     },
     {
       "at": "2026-12-13T13:03:26.000Z",
@@ -533,13 +619,18 @@
     "https://www.dawn.com/news/2050870/new-israeli-pm",
     "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXFzTjZmOEVrSm5ISkE3NFNEWU9VUTc1eEZPQlVaRWFIY09QYVk2eDNuVXIxUHFRenFvYlpHWlE1NW1zUEpSaUNZZ3pkS3BSYUVvSXoxRTI2OWVndW9qVC1WRFkxSEF4aDd5MVVzTkJKTDZZM2lsVkU4cnpxNTlfOC1aVWZoVWg2ZW9ocXNUYTZHQUlRbmhEd2pFWmFzVzBhd0oxUnQxQUx4Rkwyakx0WQ?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXFzTjZmOEVrSm5ISkE3NFNEWU9VUTc1eEZPQlVaRWFIY09QYVk2eDNuVXIxUHFRenFvYlpHWlE1NW1zUEpSaUNZZ3pkS3BSYUVvSXoxRTI2OWVndW9qVC1WRFkxSEF4aDd5MVVzTkJKTDZZM2lsVkU4cnpxNTlfOC1aVWZoVWg2ZW9ocXNUYTZHQUlRbmhEd2pFWmFzVzBhd0oxUnQxQUx4Rkwyakx0WQ?oc=5",
+    "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
+    "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+    "https://www.jpost.com/israel-news/article-918014"
   ],
   "startedAt": "2026-12-13T12:39:25.959Z",
-  "updatedAt": "2026-12-13T13:53:00.030Z",
+  "updatedAt": "2026-12-13T14:34:38.158Z",
   "importance": 5,
   "wantsStats": false,
-  "articleSlug": null,
-  "sourceCount": 12,
-  "seenHeadlines": []
+  "articleSlug": "israel-s-new-government-faces-mass-protests-and",
+  "sourceCount": 14,
+  "seenHeadlines": [
+    "Thousands block highway in Tel Aviv protest"
+  ]
 }
