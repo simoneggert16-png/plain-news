@@ -1,9 +1,293 @@
 {
+  "meta": {
+    "outlets": [
+      "ABC Australia",
+      "The Straits Times",
+      "Al Jazeera",
+      "Anadolu Ajansı",
+      "The Times of Israel"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "middle-east-diplomatic-row-over-gaza-access",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "Middle East diplomatic row over Gaza access",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "en": {
+      "dek": "Israeli and Egyptian officials exchange sharp rhetoric over Palestinian humanitarian conditions",
+      "title": "Middle East diplomatic row over Gaza access"
+    },
+    "fr": {
+      "title": "Querelle diplomatique du Moyen-Orient sur l'accès à Gaza",
+      "dek": "Des responsables israéliens et égyptiens échangent des propos acerbes sur les conditions humanitaires palestiniennes"
+    },
+    "de": {
+      "title": "Diplomatischer Konflikt im Nahen Osten über Gazastreifen-Zugang",
+      "dek": "Israels und Ägyptens Offizielle tauschen scharfe Rhetorik über die humanitären Bedingungen der Palästinenser aus"
+    },
+    "es": {
+      "title": "Disputa diplomática del Medio Oriente por el acceso a Gaza",
+      "dek": "Funcionarios israelíes y egipcios intercambian retórica aguda sobre las condiciones humanitarias palestinas"
+    },
+    "it": {
+      "title": "Controversia diplomatica mediorientale sull'accesso a Gaza",
+      "dek": "Ufficiali israeliani ed egiziani scambiano retorica aspra sulle condizioni umanitarie dei palestinesi"
+    },
+    "pt": {
+      "title": "Rixa diplomática no Médio Oriente sobre o acesso a Gaza",
+      "dek": "Oficiais israelitas e egípcios trocam retórica acesa sobre as condições humanitárias dos palestinianos"
+    },
+    "zh": {
+      "title": "中东外交争端聚焦加沙准入",
+      "dek": "以色列和埃及官员就巴勒斯坦人道主义状况激烈交锋"
+    },
+    "ko": {
+      "title": "중동, 가자 접근 문제를 둘러싼 외교 분쟁",
+      "dek": "이스라엘과 이집트 당국이 팔레스타인의 인도주의적 상황을 두고 날 선 언쟁을 주고받았다"
+    },
+    "ja": {
+      "title": "中東、ガザへのアクセス巡り外交論争",
+      "dek": "イスラエルとエジプトの当局者は、パレスチナの人道的状況をめぐり厳しい応酬を繰り広げている。"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797176674000-qfp5",
+      "at": "2026-12-13T15:44:34.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Eisenkot sworn in as Israeli prime minister",
+          "body": "Eisenkot takes over as PM after former premier Netanyahu's government collapse, vowing to end Gaza suffering. According to Sky News, Eisenkot stated he would work to end the suffering. NBC News reports the transition follows diplomatic reset efforts with the West."
+        },
+        "de": {
+          "headline": "Eisenkot zum israelischen Ministerpräsidenten vereidigt",
+          "body": "Eisenkot übernimmt das Amt des Ministerpräsidenten nach dem Sturz der Regierung Netanjahus und schwört, das Leid in Gaza zu beenden. Nach Sky News erklärte Eisenkot, er werde daran arbeiten, das Leid zu beenden. NBC News berichtet, dass der Übergang auf diplomatische Rücksetzungsbemühungen mit dem Westen folgt."
+        },
+        "it": {
+          "headline": "Eisenkot insediato primo ministro di Israele",
+          "body": "Eisenkot subentra a Netanyahu dopo il crollo del governo, promettendo di porre fine al soffrire a Gaza. Secondo Sky News, Eisenkot ha dichiarato di voler lavorare per porre fine al dolore. NBC News riferisce che il passaggio segue gli sforzi di reset diplomatico con l'Occidente."
+        },
+        "fr": {
+          "headline": "Eisenkot investi comme Premier ministre israélien",
+          "body": "Eisenkot succède à Netanyahu à la suite de l'effondrement de son gouvernement, promettant de mettre fin aux souffrances à Gaza. Selon Sky News, Eisenkot a déclaré qu'il travaillerait à mettre fin aux souffrances. NBC News rapporte que la transition fait suite à des efforts de réinitialisation diplomatique avec l'Occident."
+        },
+        "es": {
+          "headline": "Eisenkot jura como primer ministro de Israel",
+          "body": "Eisenkot asume como primer ministro tras el colapso del Gobierno del ex primer ministro Netanyahu, prometiendo poner fin al sufrimiento en Gaza. Según Sky News, Eisenkot afirmó que trabajaría para poner fin al sufrimiento. NBC News informa de que la transición sigue a los esfuerzos de reajuste diplomático con Occidente."
+        },
+        "zh": {
+          "headline": "艾森科特宣誓就任以色列总理",
+          "body": "在前总理内塔尼亚胡政府垮台后，艾森科特接任总理，并誓言结束加沙苦难。据天空新闻社报道，艾森科特表示，他将努力结束这一苦难。NBC新闻报道称，此次权力交接是在与西方进行外交关系重置努力之后发生的。"
+        },
+        "pt": {
+          "headline": "Eisenkot empossado como primeiro-ministro de Israel",
+          "body": "Eisenkot assume o cargo de primeiro-ministro depois do colapso do governo do antigo primeiro-ministro Netanyahu, prometendo pôr fim ao sofrimento em Gaza. Segundo a Sky News, Eisenkot afirmou que iria trabalhar para pôr fim ao sofrimento. A NBC News relata que a transição se segue a esforços de reinício diplomático com o Ocidente."
+        },
+        "ja": {
+          "headline": "エイゼンコット氏、宣誓してイスラエル首相に就任",
+          "body": "エイゼンコット氏は、ネタニヤフ前首相の政権崩壊を受けて首相として実権を引き継ぎ、ガザの苦境の終結を誓った。スカイニュースによると、エイゼンコット氏は苦境の終結に取り組むと述べた。NBCニュースは、今回の政権移行は欧米との外交再構築の取り組みを受けたものだと報じた。"
+        },
+        "ko": {
+          "headline": "아이젠코트, 이스라엘 총리로 취임",
+          "body": "네타냐후 전 총리의 정부가 붕괴한 뒤 아이젠코트가 총리로 취임해 가자 지구의 고통을 종식시키겠다고 다짐했다. 스카이뉴스에 따르면 아이젠코트는 그 고통을 종식시키기 위해 노력할 것이라고 밝혔다. NBC뉴스는 이번 권력 이양이 서방과의 외교적 재정비 노력 뒤에 이뤄진 것이라고 전했다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5",
+          "publishedAt": "2026-12-13T15:44:34.000Z"
+        },
+        {
+          "outlet": "Sky News",
+          "title": "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'",
+          "url": "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301",
+          "publishedAt": "2026-12-13T12:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T15:43:55.864Z",
+      "id": "u-1797176635864-2l3f",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Israeli-Außenminister bezeichnet Notlage von 1,4 Millionen Palästinensern in Zelten in Gaza als \"menschliches Trauerspiel\" nach Anadolu Ajansı. Israeli-Außenminister bezeichnet Notlage von 1,4 Millionen Palästinensern in Zelten in Gaza als \"menschliches Trauerspiel\" nach Folha.",
+          "headline": "Israeli-Außenminister nennt Notlage von Zeltenwohnern in Gaza menschliches Trauerspiel"
+        },
+        "en": {
+          "body": "Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents 'human tragedy' according to Anadolu Ajansı. Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents 'human tragedy' according to Folha.",
+          "headline": "Israeli foreign minister calls Gaza tent dwellers' plight a human tragedy"
+        },
+        "es": {
+          "body": "El ministro de Exteriores israelí califica de 'tragedia humanitaria' la situación de 1,4 millones de palestinos que viven en tiendas de campaña en Gaza según Anadolu Ajansı. El ministro de Exteriores israelí califica de 'tragedia humanitaria' la situación de 1,4 millones de palestinos que viven en tiendas de campaña en Gaza según Folha.",
+          "headline": "El ministro de Exteriores israelí llama tragedia humanitaria la situación de los palestinos en tiendas de campaña en Gaza"
+        },
+        "fr": {
+          "body": "Le ministre israélien des Affaires étrangères qualifie la détresse des 1,4 million de Palestiniens vivant dans des tentes à Gaza de «tragédie humaine», selon Anadolu Ajansı. Le ministre israélien des Affaires étrangères qualifie la détresse des 1,4 million de Palestiniens vivant dans des tentes à Gaza de «tragédie humaine», selon Folha.",
+          "headline": "Le ministre israélien des Affaires étrangères qualifie la détresse des Palestiniens vivant dans des tentes de tragédie humaine"
+        },
+        "it": {
+          "body": "Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di 1,4 milioni di palestinesi che vivono nelle tende di Gaza, secondo Anadolu Ajansı. Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di 1,4 milioni di palestinesi che vivono nelle tende di Gaza, secondo Folha.",
+          "headline": "Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di chi vive nelle tende di Gaza"
+        },
+        "ja": {
+          "body": "アナドル通信によると、イスラエル外相がガザでテント暮らしの140万人のパレスチナ人の人道的状況を「人道的悲劇」と呼んだ。フォラ紙によると、イスラエル外相がガザでテント暮らしの140万人のパレスチナ人の人道的状況を「人道的悲劇」と呼んだ。",
+          "headline": "イスラエル外相、ガザのテント暮らしの人道的状況を「人道的悲劇」と表現"
+        },
+        "ko": {
+          "body": "이스라엘 외무장관은 가자지구 텐트에서 생활하고 있는 140만 팔레스타인인의 고통을 '인권 재앙'으로 규정했다. 안나루스 통신에 따르면. 이스라엘 외무장관은 가자지구 텐트에서 생활하고 있는 140만 팔레스타인인의 고통을 '인권 재앙'으로 규정했다. 폴라하 통신에 따르면.",
+          "headline": "이스라엘 외무장관, 가자 텐트 거주민의 고통을 인권 재앙으로 규정"
+        },
+        "pt": {
+          "body": "Ministro dos Negócios Estrangeiros israelita classifica situação de 1,4 milhões de palestinianos que vivem em tendas em Gaza como 'tragédia humana', segundo a Anadolu Ajansı. Ministro dos Negócios Estrangeiros israelita classifica situação de 1,4 milhões de palestinianos que vivem em tendas em Gaza como 'tragédia humana', segundo a Folha.",
+          "headline": "Ministro dos Negócios Estrangeiros israelita classifica situação dos habitantes de tendas em Gaza como tragédia humana"
+        },
+        "zh": {
+          "body": "据阿纳多卢通讯社报道，以色列外长称140万生活在加沙帐篷中的巴勒斯坦人的困境是“人间悲剧”。据《福利亚》报道，以色列外长称140万生活在加沙帐篷中的巴勒斯坦人的困境是“人间悲剧”。",
+          "headline": "以色列外长称加沙帐篷居民困境为“人间悲剧”"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
+          "title": "Novo chanceler de Israel diz que situa��o em Gaza � 'trag�dia humana', mas descarta Estado palestino",
+          "outlet": "Folha",
+          "publishedAt": "2026-12-13T15:43:55.864Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHd2Z3lwRzdWMEltRDRBWEdBR29CeGdzT3NhdElCQWhBaHhIWWVxRkJrX1dvYXlKTFQyYk02dUVDWGZUSjJPM3VYRWVwTVU4ZE1WbDlVSVdvVC1nNmtnYWRlWTVVMUpnbmhyaXF0Wl9jNXAtZ1FpNEFHakJpLWZJSW96dThDaWZGSzM5T2ZhbUNQRFNMMHFTOGhkcEZKZFdUOXRFS3hpc21keDVmZFlvMHlVWGxsN3I3VVlhTWNtSFR6WS1PMUN5M2x4X2ZyeVE?oc=5",
+          "title": "Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents ‘human tragedy’",
+          "outlet": "Anadolu Ajansı",
+          "publishedAt": "2026-12-13T15:10:57.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-13T15:35:31.000Z",
+      "id": "u-1797176131000-spd3",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand nach Anadolu Ajansı. Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand nach Al Jazeera.",
+          "headline": "Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand"
+        },
+        "en": {
+          "body": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire according to Anadolu Ajansı. Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire according to Al Jazeera.",
+          "headline": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire"
+        },
+        "es": {
+          "body": "El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego según Anadolu Ajanzas. El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego según Al Jazeera.",
+          "headline": "El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego"
+        },
+        "fr": {
+          "body": "Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu, selon Anadolu Ajansı. Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu, selon Al Jazeera.",
+          "headline": "Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu"
+        },
+        "it": {
+          "body": "Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco, secondo Anadolu Ajansı. Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco, secondo Al Jazeera.",
+          "headline": "Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco"
+        },
+        "ja": {
+          "body": "アナドル通信によると、ガザでの停火にもかかわらずイスラエルの砲撃でパレスチナ人4人が死亡、7人が負傷したと報じられている。アルジャジーラによると、ガザでの停火にもかかわらずイスラエルの砲撃でパレスチナ人4人が死亡、7人が負傷したと報じられている。",
+          "headline": "ガザでの停火にもかかわらず、イスラエルの砲撃でパレスチナ人4人死亡、7人負傷"
+        },
+        "ko": {
+          "body": "이스라엘 군인이 가자지구 전역에서 팔레스타인 4명을 사망시키고 7명을 부상시켰다. 휴전에도 불구하고 안나루스 통신에 따르면. 이스라엘 군인이 가자지구 전역에서 팔레스타인 4명을 사망시키고 7명을 부상시켰다. 알자지라 통신에 따르면.",
+          "headline": "이스라엘 군인, 휴전 pese에도 가자지구서 팔레스타인 4명 사망·7명 부상"
+        },
+        "pt": {
+          "body": "Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo, segundo a Anadolu Ajansı. Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo, segundo a Al Jazeera.",
+          "headline": "Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo"
+        },
+        "zh": {
+          "body": "据阿纳多卢通讯社报道，尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤。据半岛电视台报道，尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤。",
+          "headline": "尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1FoRHgxVy1yS0hvYUNBNi1LNzZiT1ZEMWlmdjUwMThvam1obnhmcVExRk8zNUFfV2N4MWZORlpmVzZLNDR5Y2pScUwyQmliMjNqRnBGRUgxekFtWGVPa2cxSk1nal9hcy10bjI3VHh4UFNyYm9VX0k3Z0pzd1E1MTAxR2QwQUpjblNUS25YMHZFcmg4TWtBd0pHanYxQU5tSzdHWF9xQU9wZXptTDRyN0lpalo?oc=5",
+          "title": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire",
+          "outlet": "Anadolu Ajansı",
+          "publishedAt": "2026-12-13T14:48:45.000Z"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+          "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+          "outlet": "Al Jazeera",
+          "publishedAt": "2026-12-13T15:35:31.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-13T15:43:55.864Z",
+      "id": "u-1797176635864-6mot",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Israels neuer Außenminister gelobt das Ende des Leids in Gaza nach TRT World. Eisenkot übernimmt als Ministerpräsident, laut Al Jazeera treffen Autopilot-Schläge das schrumpfende \"Tötungsgebiet\" in Gaza.",
+          "headline": "Eisenkot übernimmt als Ministerpräsident, gelobt das Ende des Leids in Gaza"
+        },
+        "en": {
+          "body": "Israel's new foreign minister vows to end Gaza suffering according to TRT World. Israeli PM Eisenkot takes over as autopilot strikes hit Gaza's shrinking 'kill zone' according to Al Jazeera.",
+          "headline": "Eisenkot takes over as PM, vows to end Gaza suffering"
+        },
+        "es": {
+          "body": "El nuevo ministro de Exteriores israelí promete acabar con el sufrimiento en Gaza según TRT World. Eisenkot toma posesión como primer ministro según Al Jazeera. Los ataques automáticos golpean la zona de 'eliminación' reducida de Gaza.",
+          "headline": "Eisenkot toma posesión como PM, promete acabar con el sufrimiento en Gaza"
+        },
+        "fr": {
+          "body": "Le nouveau ministre israélien des Affaires étrangères promet de mettre fin aux souffrances à Gaza selon TRT Monde. Le Premier ministre Eisenkot prend ses fonctions alors que des frappes aériennes ciblées touchent la zone de réduction de Gaza selon Al Jazeera.",
+          "headline": "Eisenkot devient Premier ministre et promet de mettre fin aux souffrances à Gaza"
+        },
+        "it": {
+          "body": "Il nuovo ministro degli Esteri israeliano promette di porre fine alle sofferenze di Gaza, secondo TRT World. Il premier israeliano Eisenkot assume mentre gli attacchi in autopilota colpiscono la 'zona di morte' che si restringe a Gaza, secondo Al Jazeera.",
+          "headline": "Eisenkot assume la carica di premier e promette di porre fine alle sofferenze di Gaza"
+        },
+        "ja": {
+          "body": "TRTワールドによると、イスラエルの新外相がガザの苦境終結を誓った。アルジャジーラによると、エイゼンコト首相が就任し、ガザの縮小する「殺傷ゾーン」に対する自動攻撃が継続している。",
+          "headline": "エイゼンコト新首相就任、ガザの苦境終結を誓う"
+        },
+        "ko": {
+          "body": "이스라엘 신임 외무장관이 가자지구 고통 종식을 다짐했다. 트월드에 따르면. 이젠코트 총리가 가자지구 축소된 '사살 구역'에 대한 자동 타격에 착수했다. 알자지라 통신에 따르면.",
+          "headline": "이젠코트 신임 총리, 가자지구 고통 종식 다짐"
+        },
+        "pt": {
+          "body": "Novo ministro dos Negócios Estrangeiros israelita promete pôr fim ao sofrimento em Gaza, segundo a TRT World. Primeiro-ministro israelita Eisenkot assume enquanto ataques em piloto automático atingem a 'zona de morte' cada vez menor de Gaza, segundo a Al Jazeera.",
+          "headline": "Eisenkot assume como primeiro-ministro e promete pôr fim ao sofrimento em Gaza"
+        },
+        "zh": {
+          "body": "据TRT World报道，以色列新外长誓言结束加沙苦难。据半岛电视台报道，以色列总理艾森科特上任之际，自动驾驶打击命中加沙日益缩小的“杀戮区”。",
+          "headline": "艾森科特接任总理，誓言结束加沙苦难"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-israelense-mata-gravida-em-gaza-bebe-sobrevive-e-ja-nasce-com-ferimento-de-estilhacos.shtml",
+          "title": "Ataque israelense mata gr�vida em Gaza; beb� sobrevive e j� nasce com ferimento de estilha�os",
+          "outlet": "Folha",
+          "publishedAt": "2026-12-13T15:43:55.864Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IR1N4dmJyZko5ZkFKRXZNM1NUQTNXX0FMbXZYODEyTnJQVGQwT09Xc1AwT05fWlNlUHRJSjFZMURqUk1feEJJRjVYZG5EZ1NRVU1aUDRIR0Y?oc=5",
+          "title": "Israel’s new FM vows to end Gaza suffering, but can Palestinians trust Eisenkot's government?",
+          "outlet": "TRT World",
+          "publishedAt": "2026-12-13T14:45:31.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "world",
   "keywords": [
     "israel",
     "gaza",
@@ -11,188 +295,6 @@
     "foreign minister",
     "lapid",
     "palestinian authority"
-  ],
-  "startedAt": "2026-12-13T15:43:58.894Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-13T15:46:08.829Z",
-  "articleSlug": null,
-  "sourceCount": 4,
-  "wantsStats": false,
-  "updates": [
-    {
-      "id": "u-1797176635864-2l3f",
-      "at": "2026-12-13T15:43:55.864Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Israeli foreign minister calls Gaza tent dwellers' plight a human tragedy",
-          "body": "Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents 'human tragedy' according to Anadolu Ajansı. Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents 'human tragedy' according to Folha."
-        },
-        "de": {
-          "headline": "Israeli-Außenminister nennt Notlage von Zeltenwohnern in Gaza menschliches Trauerspiel",
-          "body": "Israeli-Außenminister bezeichnet Notlage von 1,4 Millionen Palästinensern in Zelten in Gaza als \"menschliches Trauerspiel\" nach Anadolu Ajansı. Israeli-Außenminister bezeichnet Notlage von 1,4 Millionen Palästinensern in Zelten in Gaza als \"menschliches Trauerspiel\" nach Folha."
-        },
-        "es": {
-          "headline": "El ministro de Exteriores israelí llama tragedia humanitaria la situación de los palestinos en tiendas de campaña en Gaza",
-          "body": "El ministro de Exteriores israelí califica de 'tragedia humanitaria' la situación de 1,4 millones de palestinos que viven en tiendas de campaña en Gaza según Anadolu Ajansı. El ministro de Exteriores israelí califica de 'tragedia humanitaria' la situación de 1,4 millones de palestinos que viven en tiendas de campaña en Gaza según Folha."
-        },
-        "fr": {
-          "headline": "Le ministre israélien des Affaires étrangères qualifie la détresse des Palestiniens vivant dans des tentes de tragédie humaine",
-          "body": "Le ministre israélien des Affaires étrangères qualifie la détresse des 1,4 million de Palestiniens vivant dans des tentes à Gaza de «tragédie humaine», selon Anadolu Ajansı. Le ministre israélien des Affaires étrangères qualifie la détresse des 1,4 million de Palestiniens vivant dans des tentes à Gaza de «tragédie humaine», selon Folha."
-        },
-        "it": {
-          "headline": "Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di chi vive nelle tende di Gaza",
-          "body": "Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di 1,4 milioni di palestinesi che vivono nelle tende di Gaza, secondo Anadolu Ajansı. Il ministro degli Esteri israeliano definisce una tragedia umana le condizioni di 1,4 milioni di palestinesi che vivono nelle tende di Gaza, secondo Folha."
-        },
-        "ko": {
-          "headline": "이스라엘 외무장관, 가자 텐트 거주민의 고통을 인권 재앙으로 규정",
-          "body": "이스라엘 외무장관은 가자지구 텐트에서 생활하고 있는 140만 팔레스타인인의 고통을 '인권 재앙'으로 규정했다. 안나루스 통신에 따르면. 이스라엘 외무장관은 가자지구 텐트에서 생활하고 있는 140만 팔레스타인인의 고통을 '인권 재앙'으로 규정했다. 폴라하 통신에 따르면."
-        },
-        "pt": {
-          "headline": "Ministro dos Negócios Estrangeiros israelita classifica situação dos habitantes de tendas em Gaza como tragédia humana",
-          "body": "Ministro dos Negócios Estrangeiros israelita classifica situação de 1,4 milhões de palestinianos que vivem em tendas em Gaza como 'tragédia humana', segundo a Anadolu Ajansı. Ministro dos Negócios Estrangeiros israelita classifica situação de 1,4 milhões de palestinianos que vivem em tendas em Gaza como 'tragédia humana', segundo a Folha."
-        },
-        "zh": {
-          "headline": "以色列外长称加沙帐篷居民困境为“人间悲剧”",
-          "body": "据阿纳多卢通讯社报道，以色列外长称140万生活在加沙帐篷中的巴勒斯坦人的困境是“人间悲剧”。据《福利亚》报道，以色列外长称140万生活在加沙帐篷中的巴勒斯坦人的困境是“人间悲剧”。"
-        },
-        "ja": {
-          "headline": "イスラエル外相、ガザのテント暮らしの人道的状況を「人道的悲劇」と表現",
-          "body": "アナドル通信によると、イスラエル外相がガザでテント暮らしの140万人のパレスチナ人の人道的状況を「人道的悲劇」と呼んだ。フォラ紙によると、イスラエル外相がガザでテント暮らしの140万人のパレスチナ人の人道的状況を「人道的悲劇」と呼んだ。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "Folha",
-          "title": "Novo chanceler de Israel diz que situa��o em Gaza � 'trag�dia humana', mas descarta Estado palestino",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
-          "publishedAt": "2026-12-13T15:43:55.864Z"
-        },
-        {
-          "outlet": "Anadolu Ajansı",
-          "title": "Israeli foreign minister calls plight of 1.4M Palestinians living in Gaza tents ‘human tragedy’",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHd2Z3lwRzdWMEltRDRBWEdBR29CeGdzT3NhdElCQWhBaHhIWWVxRkJrX1dvYXlKTFQyYk02dUVDWGZUSjJPM3VYRWVwTVU4ZE1WbDlVSVdvVC1nNmtnYWRlWTVVMUpnbmhyaXF0Wl9jNXAtZ1FpNEFHakJpLWZJSW96dThDaWZGSzM5T2ZhbUNQRFNMMHFTOGhkcEZKZFdUOXRFS3hpc21keDVmZFlvMHlVWGxsN3I3VVlhTWNtSFR6WS1PMUN5M2x4X2ZyeVE?oc=5",
-          "publishedAt": "2026-12-13T15:10:57.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1797176131000-spd3",
-      "at": "2026-12-13T15:35:31.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire",
-          "body": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire according to Anadolu Ajansı. Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire according to Al Jazeera."
-        },
-        "de": {
-          "headline": "Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand",
-          "body": "Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand nach Anadolu Ajansı. Israeliische Schüsse töten 4 Palästinenser und verletzen 7 in Gaza trotz Waffenstillstand nach Al Jazeera."
-        },
-        "es": {
-          "headline": "El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego",
-          "body": "El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego según Anadolu Ajanzas. El fuego israelí mata a 4 palestinos e hiere a 7 en Gaza pese al alto el fuego según Al Jazeera."
-        },
-        "fr": {
-          "headline": "Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu",
-          "body": "Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu, selon Anadolu Ajansı. Israéliens tuent 4 Palestiniens et en blessent 7 à Gaza malgré le cessez-le-feu, selon Al Jazeera."
-        },
-        "it": {
-          "headline": "Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco",
-          "body": "Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco, secondo Anadolu Ajansı. Il fuoco israeliano uccide 4 palestinesi e ne ferisce 7 in tutta Gaza nonostante il cessate il fuoco, secondo Al Jazeera."
-        },
-        "ko": {
-          "headline": "이스라엘 군인, 휴전 pese에도 가자지구서 팔레스타인 4명 사망·7명 부상",
-          "body": "이스라엘 군인이 가자지구 전역에서 팔레스타인 4명을 사망시키고 7명을 부상시켰다. 휴전에도 불구하고 안나루스 통신에 따르면. 이스라엘 군인이 가자지구 전역에서 팔레스타인 4명을 사망시키고 7명을 부상시켰다. 알자지라 통신에 따르면."
-        },
-        "pt": {
-          "headline": "Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo",
-          "body": "Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo, segundo a Anadolu Ajansı. Fogo israelita mata 4 palestinianos e fere 7 em Gaza apesar do cessar-fogo, segundo a Al Jazeera."
-        },
-        "zh": {
-          "headline": "尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤",
-          "body": "据阿纳多卢通讯社报道，尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤。据半岛电视台报道，尽管停火，以军火力仍在加沙各地致4名巴勒斯坦人死亡、7人受伤。"
-        },
-        "ja": {
-          "headline": "ガザでの停火にもかかわらず、イスラエルの砲撃でパレスチナ人4人死亡、7人負傷",
-          "body": "アナドル通信によると、ガザでの停火にもかかわらずイスラエルの砲撃でパレスチナ人4人が死亡、7人が負傷したと報じられている。アルジャジーラによると、ガザでの停火にもかかわらずイスラエルの砲撃でパレスチナ人4人が死亡、7人が負傷したと報じられている。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "Anadolu Ajansı",
-          "title": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1FoRHgxVy1yS0hvYUNBNi1LNzZiT1ZEMWlmdjUwMThvam1obnhmcVExRk8zNUFfV2N4MWZORlpmVzZLNDR5Y2pScUwyQmliMjNqRnBGRUgxekFtWGVPa2cxSk1nal9hcy10bjI3VHh4UFNyYm9VX0k3Z0pzd1E1MTAxR2QwQUpjblNUS25YMHZFcmg4TWtBd0pHanYxQU5tSzdHWF9xQU9wZXptTDRyN0lpalo?oc=5",
-          "publishedAt": "2026-12-13T14:48:45.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-          "publishedAt": "2026-12-13T15:35:31.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1797176635864-6mot",
-      "at": "2026-12-13T15:43:55.864Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Eisenkot takes over as PM, vows to end Gaza suffering",
-          "body": "Israel's new foreign minister vows to end Gaza suffering according to TRT World. Israeli PM Eisenkot takes over as autopilot strikes hit Gaza's shrinking 'kill zone' according to Al Jazeera."
-        },
-        "de": {
-          "headline": "Eisenkot übernimmt als Ministerpräsident, gelobt das Ende des Leids in Gaza",
-          "body": "Israels neuer Außenminister gelobt das Ende des Leids in Gaza nach TRT World. Eisenkot übernimmt als Ministerpräsident, laut Al Jazeera treffen Autopilot-Schläge das schrumpfende \"Tötungsgebiet\" in Gaza."
-        },
-        "es": {
-          "headline": "Eisenkot toma posesión como PM, promete acabar con el sufrimiento en Gaza",
-          "body": "El nuevo ministro de Exteriores israelí promete acabar con el sufrimiento en Gaza según TRT World. Eisenkot toma posesión como primer ministro según Al Jazeera. Los ataques automáticos golpean la zona de 'eliminación' reducida de Gaza."
-        },
-        "fr": {
-          "headline": "Eisenkot devient Premier ministre et promet de mettre fin aux souffrances à Gaza",
-          "body": "Le nouveau ministre israélien des Affaires étrangères promet de mettre fin aux souffrances à Gaza selon TRT Monde. Le Premier ministre Eisenkot prend ses fonctions alors que des frappes aériennes ciblées touchent la zone de réduction de Gaza selon Al Jazeera."
-        },
-        "it": {
-          "headline": "Eisenkot assume la carica di premier e promette di porre fine alle sofferenze di Gaza",
-          "body": "Il nuovo ministro degli Esteri israeliano promette di porre fine alle sofferenze di Gaza, secondo TRT World. Il premier israeliano Eisenkot assume mentre gli attacchi in autopilota colpiscono la 'zona di morte' che si restringe a Gaza, secondo Al Jazeera."
-        },
-        "ko": {
-          "headline": "이젠코트 신임 총리, 가자지구 고통 종식 다짐",
-          "body": "이스라엘 신임 외무장관이 가자지구 고통 종식을 다짐했다. 트월드에 따르면. 이젠코트 총리가 가자지구 축소된 '사살 구역'에 대한 자동 타격에 착수했다. 알자지라 통신에 따르면."
-        },
-        "pt": {
-          "headline": "Eisenkot assume como primeiro-ministro e promete pôr fim ao sofrimento em Gaza",
-          "body": "Novo ministro dos Negócios Estrangeiros israelita promete pôr fim ao sofrimento em Gaza, segundo a TRT World. Primeiro-ministro israelita Eisenkot assume enquanto ataques em piloto automático atingem a 'zona de morte' cada vez menor de Gaza, segundo a Al Jazeera."
-        },
-        "zh": {
-          "headline": "艾森科特接任总理，誓言结束加沙苦难",
-          "body": "据TRT World报道，以色列新外长誓言结束加沙苦难。据半岛电视台报道，以色列总理艾森科特上任之际，自动驾驶打击命中加沙日益缩小的“杀戮区”。"
-        },
-        "ja": {
-          "headline": "エイゼンコト新首相就任、ガザの苦境終結を誓う",
-          "body": "TRTワールドによると、イスラエルの新外相がガザの苦境終結を誓った。アルジャジーラによると、エイゼンコト首相が就任し、ガザの縮小する「殺傷ゾーン」に対する自動攻撃が継続している。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "Folha",
-          "title": "Ataque israelense mata gr�vida em Gaza; beb� sobrevive e j� nasce com ferimento de estilha�os",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-israelense-mata-gravida-em-gaza-bebe-sobrevive-e-ja-nasce-com-ferimento-de-estilhacos.shtml",
-          "publishedAt": "2026-12-13T15:43:55.864Z"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Israel’s new FM vows to end Gaza suffering, but can Palestinians trust Eisenkot's government?",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IR1N4dmJyZko5ZkFKRXZNM1NUQTNXX0FMbXZYODEyTnJQVGQwT09Xc1AwT05fWlNlUHRJSjFZMURqUk1feEJJRjVYZG5EZ1NRVU1aUDRIR0Y?oc=5",
-          "publishedAt": "2026-12-13T14:45:31.000Z"
-        }
-      ]
-    }
   ],
   "seenUrls": [
     "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
@@ -244,25 +346,15 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmdrV3RUVUFGY0dVeUtkazdXVVJiZGtEMHdCbEJWblVEWGcxcXB2OWRVdkFJVlltMmVJZ1FJWlNFMElPTTVxa0FRTzNaVjB4VkJKX0wtVV83aG04YWthMFJ4UjdUZXNQVzUwZlNocFVZMDF3SWFKN3ozdzJBdkhRbUtiX1Vsa1NSenJEWk0xNWJORjds?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXExNUxGNjR3TjRlTjhhZkx5eEFzNHRQWUFZb1BrNTg4VkE3NE42V0VqcnR1bzdVNUN2Rk1OaktEMW1xRl84MWVvVVJvRmdiY2x3WnpMYlpic2lZYTU4S3dRTFJYaEwyMGdqVF9XREp4QjJLYWFfZEtSRkw5VjN4VWRfenI?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzZXUGZwUllMU0dtLU5ibXJoX29iWllNV3JudXRJd0JYbUs0ZkpHM0JCSWozTHhhOXBzWjFBSjF0dHA5ZnpYcGJQek9ZREFEVmJyUlpPNXJ3S3VzWWtBQk43Y0lkT0hISmxMdzlSMGh4UzQySENsVjZyZWlFZ2JkN1FQVnFTeDZMNHJRR2JXc1JRRnNkYUtsWk92TU1oVDhGZGxhbjRmdw?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWER4ajdjU1BHeUxwS3FRSlhROHJNbjlmbF9WQmhjaURzTTlPRnk1MHVYTTV3Ni1iS0N2NmlUWWZZb3VxamxhUjVNZlV1VFBzSGFfcFlzMFJSSEZqdnhXYjVQaEFDN2RWbWVYY0NIYlVtTUVmR2xBcXBtZWhMQ1pycFdlTjNHYUp5WEJkSTVB?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWER4ajdjU1BHeUxwS3FRSlhROHJNbjlmbF9WQmhjaURzTTlPRnk1MHVYTTV3Ni1iS0N2NmlUWWZZb3VxamxhUjVNZlV1VFBzSGFfcFlzMFJSSEZqdnhXYjVQaEFDN2RWbWVYY0NIYlVtTUVmR2xBcXBtZWhMQ1pycFdlTjNHYUp5WEJkSTVB?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5",
+    "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301"
   ],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Middle East diplomatic row over Gaza access",
-      "dek": "Israeli and Egyptian officials exchange sharp rhetoric over Palestinian humanitarian conditions"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "ABC Australia",
-      "The Straits Times",
-      "Al Jazeera",
-      "Anadolu Ajansı",
-      "The Times of Israel"
-    ],
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
-  }
+  "startedAt": "2026-12-13T15:43:58.894Z",
+  "updatedAt": "2026-12-13T15:55:31.319Z",
+  "importance": 5,
+  "wantsStats": false,
+  "articleSlug": null,
+  "sourceCount": 6,
+  "seenHeadlines": []
 }
