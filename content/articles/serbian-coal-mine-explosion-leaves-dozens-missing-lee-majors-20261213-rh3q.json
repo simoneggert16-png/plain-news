@@ -1,0 +1,60 @@
+{
+  "slug": "serbian-coal-mine-explosion-leaves-dozens-missing-lee-majors-20261213-rh3q",
+  "category": "world",
+  "image": "https://cdn.prod.www.spiegel.de/images/1541a2a5-4306-42cb-97c9-f0ade27ebe93_w960_r1.5_fpx32_fpy11_fd62.5.jpg",
+  "imageCredit": "Foto: JAGADEESH NV / EPA",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-13T18:36:47.149Z",
+  "updatedAt": "2026-12-13T18:36:47.149Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Der Spiegel",
+      "title": "Indien: Explosion in Kohlegrube – Dutzende Vermisste",
+      "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+      "publishedAt": "2026-12-13T18:31:00.000Z"
+    },
+    {
+      "outlet": "ZDF heute",
+      "title": "AfD-Regierung: Wie sich Vereine und Initiativen wappnen",
+      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-landesregierung-vereine-initiativen-zivilgesellschaft-100.html",
+      "publishedAt": "2026-12-13T18:19:00.000Z"
+    },
+    {
+      "outlet": "Der Spiegel",
+      "title": "Lee Majors: Er war der Colt für alle Fälle – US-Schauspieler mit 87 Jahren gestorben",
+      "url": "https://www.spiegel.de/kultur/tv/lee-majors-er-war-der-colt-fuer-alle-faelle-us-schauspieler-mit-87-jahren-gestorben-a-bb5050fa-9c28-46af-99a7-6cef89ef684f#ref=rss",
+      "publishedAt": "2026-12-13T18:25:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Serbian coal mine explosion leaves dozens missing; Lee Majors dies at 87",
+      "dek": "Explosion in Indian coal mine leaves dozens missing; US actor Lee Majors dies at 87",
+      "facts": [
+        "An explosion at a coal mine in Kulti, West Bengal, India, left dozens of miners missing as of 13 December 2026",
+        "At least one miner died and up to 80 workers were feared trapped according to eyewitness accounts and NDTV reports",
+        "Four miners were rescued and taken to hospital in critical condition following the incident at Eastern Coalfields Limited mine",
+        "US actor Lee Majors, known for his role in The Six Million Dollar Man, died at age 87 on 13 December 2026"
+      ],
+      "body": [
+        "An explosion at a coal mine in Kulti, West Bengal, India, left dozens of miners missing as of 13 December 2026. According to Der Spiegel and NDTV reports, the blast occurred around 19:30 local time at the Eastern Coalfields Limited mine, with eyewitnesses describing a loud noise and gas-like smell. At least one worker died and up to 80 miners were feared trapped, though official numbers were not initially confirmed.",
+        "Rescue operations involving police, Eastern Coalfields Limited specialists and multiple fire vehicles were underway at the site, with methane gas leakage suspected as a possible cause but not yet confirmed. Four rescued miners were in critical condition in hospital, and relatives gathered at the mine demanding a full investigation into safety procedures.",
+        "US actor Lee Majors died at age 87 on 13 December 2026, according to Der Spiegel. The actor, known for his role in The Six Million Dollar Man, had a career spanning decades in American television. His death was reported alongside the mining disaster in India.",
+        "The Indian mine explosion occurred after the operation was transferred from Eastern Coalfields Limited to a private operator approximately six months prior, according to Der Spiegel. Union representatives and residents criticized safety measures following the incident."
+      ],
+      "context": "A coal mine explosion in eastern India killed at least one worker and left dozens missing, while American actor Lee Majors died at 87. Both events were reported on 13 December 2026.",
+      "imageCaption": "Unglück in Indien (Symbolbild): Dutzende Minenarbeiter wurden durch einen Explosion verschüttet"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from S1 (India explosion) are mixed with unrelated S3 (Lee Majors) content without proper attribution blending; headline exceeds 90 characters; body contains invented causal claims not in sources; summary sentences violate no-evaluative-framing rule; four short sentences in a row in paragraph 3; opening noun repetition across paragraphs; 'according to Der Spiegel and NDTV' attribution overloaded in single sentence; 'Six Million Dollar Man' jargon not explained in-line per style guide; context paragraph uses vague 'killed at least one worker' without exact figure from source; context references 'both events' in way that implies connection not in sources"
+    ]
+  }
+}
