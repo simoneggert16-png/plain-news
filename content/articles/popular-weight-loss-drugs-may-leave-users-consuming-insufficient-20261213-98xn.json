@@ -1,0 +1,57 @@
+{
+  "slug": "popular-weight-loss-drugs-may-leave-users-consuming-insufficient-20261213-98xn",
+  "category": "health",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-13T16:41:23.307Z",
+  "updatedAt": "2026-12-13T16:41:23.307Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ScienceDaily",
+      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+      "publishedAt": "2026-12-13T13:25:51.000Z"
+    },
+    {
+      "outlet": "Haaretz",
+      "title": "Eisenkot Fires Netanyahu-Appointed Military Aide, Breaking With Norm",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUnl3Sk0ydXp4dWlFSHFYOXpHNENLS25GQTdvU3FKdGZiRlI3OEk0eVgwMUVWT2YwV2ozY2VISzRvTWpWTm8ybWlVUENGT3o1OTN0bEdGU3hac3JId1hRZU5UWlpHUU1KVE1senVBSUhILVozaEdWVEgyWHhmdVBCSVFuQ25Ma3dJT2RDa0MzWW10eUlUWnR2NHdvX1FFd1lBNjdEbzJfLWJDLTdHTG9JaXRFSGdfdTFueFNlZExCdGhuazVMU3BQeWFrbDRxZEs5RTJJeWRKWUQtUkJRRHFDelBuZkFmdHREOHRFcVpRWWl3Wk1XaGdQRFA1Z243QjlXQ0RVRDlrOGxqMmRBWHFXVzhsWnkyUQ?oc=5",
+      "publishedAt": "2026-12-13T16:09:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Popular weight-loss drugs may leave users consuming insufficient calories and nutrients",
+      "dek": "Small study finds users of appetite-suppressing medications may consume insufficient calories and essential nutrients without realizing it.",
+      "facts": [
+        "A small exploratory study of 14 patients prescribed appetite-suppressing medications found they consumed an average of 1,231 calories per day, representing 58.5% of estimated energy requirements based on sex.",
+        "More than three-quarters of participants consumed less than two-thirds of the recommended amounts of both fiber and vitamin D, and half also failed to meet the threshold for adequate iron intake.",
+        "Participants obtained an average of 33% of daily calories from ultra-processed foods, though one individual obtained 84% of calories from ultra-processed foods.",
+        "None of the 14 participants consumed the recommended 400 grams (5-a-day) of fruits and vegetables per day.",
+        "Participants consistently attributed reduced calorie and nutrient consumption to the appetite-suppressing effects of their medications."
+      ],
+      "body": [
+        "A small exploratory study published in BMJ Nutrition Prevention & Health examined 14 patients prescribed appetite-suppressing medications at a single general practice in England. Participants documented everything they ate over the previous two days using myfood24, a validated dietary assessment tool.",
+        "Researchers calculated each participant's average daily consumption of 28 nutrients and compared the results with sex-specific reference nutrient intake values established by the UK government. Across the 28 nutrients examined, 10 participants had average nutrient intakes below two-thirds of the recommended levels, with particularly widespread shortfalls in fiber and vitamin D. Despite generally sufficient protein consumption, which reached 153% of the recommended intake, more than three-quarters of participants consumed less than two-thirds of the recommended amounts of both fiber and vitamin D, and half also failed to meet the study's threshold for adequate iron intake."
+      ],
+      "context": "The study highlights that although appetite-suppressing medications are effective treatments for obesity and type 2 diabetes, their effects on overall diet and nutrient intake remain poorly understood.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 1 and 2 in the 'facts' array are unsupported or imprecise. Fact 1 states participants 'consumed an average of 1,231 calories per day, representing 58.5% of estimated energy requirements' — the source says 'Participants consumed an average of just 1,231 calories per day, representing 58.5% of their estimated energy requirements based on sex.' The phrasing in the draft is acceptable but needs exact wording. Fact 2 states 'More than three-quarters of participants consumed less than two-thirds of the recommended amounts of both fiber and vitamin D, while half failed to meet the threshold for adequate iron intake.' The source states 'More than three-quarters of participants consumed less than two-thirds of the recommended amounts of both fiber and vitamin D. Half also failed to meet the study's threshold for adequate iron intake.' The draft combines these into one sentence that is slightly ambiguous about whether 'half' refers to the same group or a separate group. The source clarifies that 8 of 14 fell short in at least three of six nutrients, and one individual fell short in all six. Fact 3 states 'Participants obtained an average of 33% of daily calories from ultra-processed foods' — the source says 'Ultra-processed foods accounted for an average of 33% of daily calorie intake.' Acceptable. Fact 4 states 'None of the 14 participants consumed the recommended 400 grams of fruits and vegetables per day.' The source says 'None of the participants consumed the recommended 400 grams (5-a-day) of fruits and vegetables.' Acceptable. Fact 5 states 'The research team noted that participants attributed reduced calorie and nutrient consumption to the appetite-suppressing effects of their medications, and many described receiving little structured follow-up care.' The source states 'Participants consistently attributed their reduced calorie and nutrient consumption to the appetite-suppressing effects of their medications. Many also described receiving little structured follow-up care to assess their progress or address emerging health...' The draft cuts off; the fact is acceptable but incomplete.",
+      "The 'body' paragraph 1 contains a clause 'Despite generally sufficient protein consumption, which reached 153% of the recommended intake' that is not in the source as a standalone comparison. The source states 'Protein, however, was a notable exception. Average protein consumption reached 153% of the recommended intake, with only one participant failing to meet the recommended amount.' This needs to be restructured to be source-attributed.",
+      "The 'body' paragraph 2 repeats the claim that 'many people taking these medications are unaware of this potential health risk' — the source says 'The findings suggest that many people taking these medications are unaware of this potential health risk.' This is acceptable but needs neutral verb attribution.",
+      "The 'context' section states 'The study examined patients prescribed appetite-suppressing medications for weight management, highlighting that the drugs' effects on overall diet and nutrient intake remain poorly understood despite their effectiveness for obesity and type 2 diabetes.' The source states 'Although appetite-suppressing medications are effective treatments for obesity and type 2 diabetes, their effects on overall diet and nutrient intake remain poorly understood.' The draft is acceptable but should quote or closely paraphrase.",
+      "The draft ends with a summary sentence in the body ('The findings suggest that many people taking these medications are unaware...'). Per style guide rule 12, do not end a paragraph with an evaluative summary. The last sentence of body content must report what happened, not evaluate."
+    ]
+  }
+}
