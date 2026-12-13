@@ -1,9 +1,293 @@
 {
+  "meta": {
+    "outlets": [
+      "NPR",
+      "France 24",
+      "Euronews",
+      "ABC Australia",
+      "Die Zeit",
+      "New York Times",
+      "Der Spiegel",
+      "The Jerusalem Post",
+      "The New York Times",
+      "The Arab Weekly",
+      "AP News"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "israel-s-new-government-faces-mass-protests-and",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "Israel's new government faces mass protests and arrests",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Tausende demonstrieren in Tel Aviv und Jerusalem gegen die Koalition von Ministerpräsident Netanjahu. Sie fordern Untersuchungen zu den Angriffen vom 7. Oktober und zur Rolle des neuen Ministers Eisenkot.",
+      "title": "Israel: Große Proteste und Festnahmen nach Regierungsantritt"
+    },
+    "en": {
+      "dek": "Thousands rally across Tel Aviv and Jerusalem against Prime Minister Netanyahu's coalition, demanding investigations into the October 7 attacks and the role of new minister Eisenkot.",
+      "title": "Israel's new government faces mass protests and arrests"
+    },
+    "es": {
+      "dek": "Miles de personas se concentran en Tel Aviv y Jerusalén contra la coalición del primer ministro Netanyahu, exigiendo investigaciones sobre los ataques del 7 de octubre y el papel del nuevo ministro Eisenkot.",
+      "title": "Israel enfrenta protestas masivas y detenciones con su nuevo gobierno"
+    },
+    "fr": {
+      "dek": "Des milliers de personnes manifestent à Tel-Aviv et Jérusalem contre la coalition du Premier ministre Netanyahou, réclamant des enquêtes sur les attaques du 7 octobre et le rôle du nouveau ministre Eisenkot.",
+      "title": "Le nouveau gouvernement d'Israël fait face à de massives manifestations et des arrestations"
+    },
+    "pt": {
+      "dek": "Milhares protestam em Telavive e Jerusalém contra a coalizão do primeiro-ministro Netanyahu, exigindo investigações aos ataques de 7 de Outubro e ao papel do novo ministro Eisenkot.",
+      "title": "Israel: novo governo enfrenta protestos em massa e detenções"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797166560000-g6jz",
+      "at": "2026-12-13T12:56:00.000Z",
+      "kind": "reaction",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Thousands block highway in Tel Aviv protest",
+          "body": "Benjamin Netanyahu allies blocked a highway in Tel Aviv. Police used a water cannon to disperse the crowd and also targeted Itamar Ben-Gvir, a right-wing minister who resigned last week."
+        },
+        "es": {
+          "headline": "Miles bloquean una autopista en Tel Aviv en protesta",
+          "body": "Aliados de Benjamin Netanyahu bloquearon una autopista en Tel Aviv. La policía utilizó cañones de agua para dispersar a la multitud y también actuó contra Itamar Ben-Gvir, ministro de extrema derecha que dimitió la semana pasada."
+        },
+        "fr": {
+          "headline": "Des milliers de manifestants bloquent une autoroute à Tel-Aviv",
+          "body": "Des alliés de Benjamin Netanyahu ont bloqué une autoroute à Tel-Aviv. La police a utilisé un canon à eau pour disperser la foule et a également pris pour cible Itamar Ben-Gvir, ministre de droite qui a démissionné la semaine dernière."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "title": "Israel: Proteste gegen Gadi Eisenkots Minderheitsregierung in Tel Aviv",
+          "url": "https://www.spiegel.de/ausland/israel-proteste-gegen-gadi-eisenkots-minderheitsregierung-in-tel-aviv-a-2d0a17ed-30d8-435c-bf1d-1d165846ad91#ref=rss",
+          "publishedAt": "2026-12-13T12:56:00.000Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+          "publishedAt": "2026-12-13T12:45:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "u-1797165947000-gumd",
+      "at": "2026-12-13T12:45:47.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Arrests made at rival rallies in Tel Aviv",
+          "body": "Police arrested demonstrators at competing rallies for and against the new Israeli government on Kaplan Street. The arrests occurred as Netanyahu vowed to fight on amid the protest."
+        },
+        "es": {
+          "headline": "Detenciones en concentraciones rivales en Tel Aviv",
+          "body": "La policía detuvo a manifestantes en concentraciones contra y a favor del nuevo gobierno israelí en la calle Kaplan. Las detenciones ocurrieron mientras Netanyahu prometía seguir adelante a pesar de las protestas."
+        },
+        "fr": {
+          "headline": "Arrestations lors de rassemblements rivaux à Tel-Aviv",
+          "body": "La police a arrêté des manifestants lors de rassemblements concurrents pour et contre le nouveau gouvernement israélien, sur la rue Kaplan. Les arrestations interviennent alors que Netanyahu a juré de continuer à lutter malgré les protestations."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+          "publishedAt": "2026-12-13T12:45:47.000Z"
+        },
+        {
+          "outlet": "Bloomberg.com",
+          "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTG91ekFQZGllOEN5UnZUbzhOb3NNbllzZkNNbDBYZVV0MnZOeWFhaW13OFBma0h4dUxmZ25Oc1h2NTFnNHR1ZmNEX0luWHh1UnFLMVV0cWlrV0xIbUptcmxnSy1TcFh2RFlWQkpyVkc0cE9fOEM3eU9ZaVlvUlYyQWR0b2RDRWRhenhLZ3RTZ0ZDNk5NNkxOTVhSVFlteFNhcFdFemxXU2d1UUZydVJCaVB6VS0?oc=5",
+          "publishedAt": "2026-12-13T10:59:10.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T11:52:27.000Z",
+      "id": "u-1797162747000-hyxc",
+      "kind": "reaction",
+      "locales": {
+        "de": {
+          "body": "Polizisten nahmen Menschen fest, die die Hauptstraße von Tel Aviv blockierten, während gegen die neue Regierung protestiert wurde. Pro-Regierungs-Rallies zeigten Erleichterung über den Rücktritt von Benjamin Netanyahu.",
+          "headline": "Tausende protestieren gegen Eisenkot-Regierung, Festnahmen"
+        },
+        "en": {
+          "body": "Police arrested people blocking Tel Aviv's main highway during protests against the new government. Pro-government rallies expressed relief at Benjamin Netanyahu's departure.",
+          "headline": "Thousands protest against Eisenkot government, arrests made"
+        },
+        "es": {
+          "body": "La policía arrestó a personas que bloqueaban la principal autopista de Tel Aviv durante protestas contra el nuevo gobierno. Manifestaciones a favor del gobierno expresaron alivio por la salida de Benjamin Netanyahu.",
+          "headline": "Miles de personas protestan contra el gobierno de Eisenkot y hay detenciones"
+        },
+        "fr": {
+          "body": "La police a arrêté des personnes bloquant l'autoroute principale de Tel-Aviv lors de manifestations contre le nouveau gouvernement. Des rassemblements pro-gouvernementaux ont exprimé leur soulagement du départ de Benjamin Netanyahu.",
+          "headline": "Des milliers de manifestants contre le gouvernement Eisenkot, des arrestations"
+        },
+        "it": {
+          "body": "La polizia ha arrestato persone che bloccavano l'autostrada principale di Tel Aviv durante le proteste contro il nuovo governo. I raduni a sostegno del governo hanno espresso sollievo per la partenza di Benjamin Netanyahu.",
+          "headline": "Migliaia di manifestanti contro il governo Eisenkot, arresti"
+        },
+        "ja": {
+          "body": "テラアビブの主要道路をブロックして新政権に抗議する人々が逮捕された。親政府の集会ではベンヤミン・ネタニヤフの退陣に安堵の声を上げていた。",
+          "headline": "エインコット政権に対する数千人の抗議、逮捕者も"
+        },
+        "ko": {
+          "body": "경찰이 새 정부에 반대하는 시위 중 텔아비브의 주요 고속도로를 점거한 사람들을 체포했다. 친정부 집회에서는 베냐민 네타냐후의 사퇴에 안도감을 표시했다.",
+          "headline": "에이젠코트 정부 반대 수천 명 시위… 체포 발생"
+        },
+        "pt": {
+          "body": "A polícia deteve pessoas que bloqueavam a principal autoestrada de Telavive durante protestos contra o novo governo. Manifestações de apoio ao governo expressaram alívio pela saída de Benjamin Netanyahu.",
+          "headline": "Milhares protestam contra o governo de Eisenkot, detenções efetuadas"
+        },
+        "zh": {
+          "body": "在反对新政府的抗议活动中，警方逮捕了封锁特拉维夫主要高速公路的人员。支持政府的集会则对本雅明·内塔尼亚胡的离任表示宽慰。",
+          "headline": "数千人抗议艾森科特政府，多人被捕"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "title": "Protest against Israel's new government leads to arrests",
+          "outlet": "NPR",
+          "publishedAt": "2026-12-13T11:52:27.000Z"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
+          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+          "outlet": "Euronews",
+          "publishedAt": "2026-12-13T08:07:57.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-13T08:07:57.000Z",
+      "id": "u-1797149277000-2083",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Polizisten setzten Wasserwerfer und Blendgranaten ein, um Protestierende zu vertreiben. Vier Polizisten wurden verletzt und 16 Personen festgenommen, als die Rallies stattfanden.",
+          "headline": "Polizisten gewaltsam gegen rivalisierende Rallies in Tel Aviv vorgegangen"
+        },
+        "en": {
+          "body": "Police deployed water cannons and stun grenades to disperse protesters. Four officers were injured and 16 people were arrested as rallies unfolded.",
+          "headline": "Police use force to disperse rival rallies in Tel Aviv"
+        },
+        "es": {
+          "body": "La policía desplegó cañones de agua y granenas para dispersar a los manifestantes. Cuatro agentes resultaron heridos y 16 personas fueron arrestadas mientras se desarrollaban las manifestaciones.",
+          "headline": "La policía usa la fuerza para dispersar manifestaciones rivales en Tel Aviv"
+        },
+        "fr": {
+          "body": "La police a déployé des canons à eau et des grenades assourdissantes pour disperser les manifestants. Quatre policiers ont été blessés et 16 personnes ont été arrêtées alors que les rassemblements se déroulaient.",
+          "headline": "La police use la force pour disperser des rassemblements rivaux à Tel-Aviv"
+        },
+        "it": {
+          "body": "La polizia ha disperso i manifestanti usando cannoni ad acqua e granate stordenti. Quattro agenti sono rimasti feriti e 16 persone sono state arrestate mentre i raduni si svolgevano.",
+          "headline": "La polizia usa la forza per disperdere raduni rivali a Tel Aviv"
+        },
+        "ja": {
+          "body": "警察は水砲と衝撃手榴弾を使って抗議者を散らした。4人の警察官が負傷し、16人が逮捕された。",
+          "headline": "テラアビブで対立する集会を警察が強制散会"
+        },
+        "ko": {
+          "body": "경찰이 시위대를 해산하기 위해 물대포와 섬광탄을 사용했다. 집회가 진행되는 동안 경관 4명이 부상하고 16명이 체포됐다.",
+          "headline": "경찰, 텔아비브 맞선 집회 해산에 무력 동원"
+        },
+        "pt": {
+          "body": "A polícia mobilizou canhões de água e granadas de atordoamento para dispersar os manifestantes. Quatro agentes ficaram feridos e 16 pessoas foram detidas no decurso das manifestações.",
+          "headline": "Polícia usa força para dispersar manifestações rivais em Telavive"
+        },
+        "zh": {
+          "body": "警方出动水炮和震爆弹驱散抗议者。集会进行期间，四名警员受伤，16人被捕。",
+          "headline": "警方在特拉维夫强行驱散对立集会"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
+          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+          "outlet": "Euronews",
+          "publishedAt": "2026-12-13T08:07:57.000Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlhQaWF6NUwyY3Jvd1h4UXpISFlZTEpYcEx2cEV4b1JtRjJxcExmZzBBVm5uN1Q5b1RpWFJmRk9uZ2d6ZEl5ZWlMNlF1YjRMS1hqdXhtRTJPcDRqWVAxWm5CM3lzWS15dGxpaGYyQzdJSDNsZUNjeTlDR2g5c2ZCeFNzZld4XzBjRjVaOG1rcDNfSkpSSEd5NXo2dWdha1NrUURzSA?oc=5",
+          "title": "How Israel’s legal system shaped its elections and coalition talks",
+          "outlet": "JNS",
+          "publishedAt": "2026-12-13T07:25:38.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-13T12:14:51.000Z",
+      "id": "u-1797164091000-z4rs",
+      "kind": "reaction",
+      "locales": {
+        "de": {
+          "body": "Anhänger von Benjamin Netanyahu versammelten sich am Kaplan Street und riefen gegen die neue Regierung. Netanyahu erklärte, die Proteste seien erst der Anfang.",
+          "headline": "Netanyahu-Anhänger protestieren gegen neue Regierung, fordern Untersuchung"
+        },
+        "en": {
+          "body": "Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanting against the new government. Netanyahu announced the protests were only the beginning.",
+          "headline": "Netanyahu allies protest new government, call for investigation"
+        },
+        "es": {
+          "body": "Soporte de Benjamin Netanyahu se concentraron en la calle Kaplan gritando contra el nuevo gobierno. Netanyahu anunció que las protestas eran solo el comienzo.",
+          "headline": "Aliados de Netanyahu protestan contra el nuevo gobierno y exigen investigación"
+        },
+        "fr": {
+          "body": "Les partisans de Benjamin Netanyahu de l'extrême droite se sont rassemblés rue Kaplan en scandant contre le nouveau gouvernement. Netanyahu a annoncé que les manifestations n'étaient que le début.",
+          "headline": "Les alliés de Netanyahu protestent contre le nouveau gouvernement, réclament une enquête"
+        },
+        "it": {
+          "body": "I sostenitori di estrema destra di Benjamin Netanyahu si sono radunati in Kaplan Street gridando contro il nuovo governo. Netanyahu ha annunciato che le proteste sono solo l'inizio.",
+          "headline": "Gli alleati di Netanyahu protestano contro il nuovo governo, chiedono un'indagine"
+        },
+        "ja": {
+          "body": "ベンヤミン・ネタニヤフの極右支持者たちがカプラン通りに集まり、新政権に対する抗議の声を上げた。ネタニヤフは抗議は始まりに過ぎないと表明した。",
+          "headline": "ネタニヤフ支持者が新政権に抗議、調査を求める"
+        },
+        "ko": {
+          "body": "베냐민 네타냐후의 극우 지지자들이 카플란 거리에 모여 새 정부에 반대하는 구호를 외쳤다. 네타냐후는 이번 시위는 시작에 불과하다고 밝혔다.",
+          "headline": "네타냐후 지지층, 새 정부 반대 시위… 조사 촉구"
+        },
+        "pt": {
+          "body": "Apoiantes de extrema-direita de Benjamin Netanyahu concentraram-se na Rua Kaplan entoando cânticos contra o novo governo. Netanyahu anunciou que os protestos eram apenas o começo.",
+          "headline": "Aliados de Netanyahu protestam contra o novo governo e pedem investigação"
+        },
+        "zh": {
+          "body": "本雅明·内塔尼亚胡的极右翼支持者聚集在卡普兰街，高呼反对新政府的口号。内塔尼亚胡表示，抗议活动只是个开始。",
+          "headline": "内塔尼亚胡盟友抗议新政府，呼吁展开调查"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.faz.net/aktuell/politik/ausland/netanjahu-proteste-gegen-eisenkot-sind-erst-der-anfang-accg-201771172.html",
+          "title": "Gewalt gegen Polizei: Für Netanjahu sind die Proteste „erst der Anfang“",
+          "outlet": "FAZ",
+          "publishedAt": "2026-12-13T12:14:51.000Z"
+        },
+        {
+          "url": "https://www.nzz.ch/international/nach-dem-machtwechsel-kommt-es-in-israel-zu-gewalttaetigen-protesten-ld.10091083",
+          "title": "Zehntausende Anhänger und Gegner der neuen israelischen Regierung protestieren – teilweise gewalttätig",
+          "outlet": "NZZ",
+          "publishedAt": "2026-12-13T09:51:35.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "world",
   "keywords": [
     "netanyahu",
     "eisenkot",
@@ -17,188 +301,6 @@
     "7 october",
     "security",
     "coalition"
-  ],
-  "startedAt": "2026-12-13T12:39:25.959Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-13T12:41:33.949Z",
-  "articleSlug": null,
-  "sourceCount": 5,
-  "wantsStats": false,
-  "updates": [
-    {
-      "id": "u-1797162747000-hyxc",
-      "at": "2026-12-13T11:52:27.000Z",
-      "kind": "reaction",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Thousands protest against Eisenkot government, arrests made",
-          "body": "Police arrested people blocking Tel Aviv's main highway during protests against the new government. Pro-government rallies expressed relief at Benjamin Netanyahu's departure."
-        },
-        "de": {
-          "headline": "Tausende protestieren gegen Eisenkot-Regierung, Festnahmen",
-          "body": "Polizisten nahmen Menschen fest, die die Hauptstraße von Tel Aviv blockierten, während gegen die neue Regierung protestiert wurde. Pro-Regierungs-Rallies zeigten Erleichterung über den Rücktritt von Benjamin Netanyahu."
-        },
-        "it": {
-          "headline": "Migliaia di manifestanti contro il governo Eisenkot, arresti",
-          "body": "La polizia ha arrestato persone che bloccavano l'autostrada principale di Tel Aviv durante le proteste contro il nuovo governo. I raduni a sostegno del governo hanno espresso sollievo per la partenza di Benjamin Netanyahu."
-        },
-        "es": {
-          "headline": "Miles de personas protestan contra el gobierno de Eisenkot y hay detenciones",
-          "body": "La policía arrestó a personas que bloqueaban la principal autopista de Tel Aviv durante protestas contra el nuevo gobierno. Manifestaciones a favor del gobierno expresaron alivio por la salida de Benjamin Netanyahu."
-        },
-        "fr": {
-          "headline": "Des milliers de manifestants contre le gouvernement Eisenkot, des arrestations",
-          "body": "La police a arrêté des personnes bloquant l'autoroute principale de Tel-Aviv lors de manifestations contre le nouveau gouvernement. Des rassemblements pro-gouvernementaux ont exprimé leur soulagement du départ de Benjamin Netanyahu."
-        },
-        "zh": {
-          "headline": "数千人抗议艾森科特政府，多人被捕",
-          "body": "在反对新政府的抗议活动中，警方逮捕了封锁特拉维夫主要高速公路的人员。支持政府的集会则对本雅明·内塔尼亚胡的离任表示宽慰。"
-        },
-        "ko": {
-          "headline": "에이젠코트 정부 반대 수천 명 시위… 체포 발생",
-          "body": "경찰이 새 정부에 반대하는 시위 중 텔아비브의 주요 고속도로를 점거한 사람들을 체포했다. 친정부 집회에서는 베냐민 네타냐후의 사퇴에 안도감을 표시했다."
-        },
-        "pt": {
-          "headline": "Milhares protestam contra o governo de Eisenkot, detenções efetuadas",
-          "body": "A polícia deteve pessoas que bloqueavam a principal autoestrada de Telavive durante protestos contra o novo governo. Manifestações de apoio ao governo expressaram alívio pela saída de Benjamin Netanyahu."
-        },
-        "ja": {
-          "headline": "エインコット政権に対する数千人の抗議、逮捕者も",
-          "body": "テラアビブの主要道路をブロックして新政権に抗議する人々が逮捕された。親政府の集会ではベンヤミン・ネタニヤフの退陣に安堵の声を上げていた。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Protest against Israel's new government leads to arrests",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-          "publishedAt": "2026-12-13T11:52:27.000Z"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
-          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
-          "publishedAt": "2026-12-13T08:07:57.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1797149277000-2083",
-      "at": "2026-12-13T08:07:57.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Police use force to disperse rival rallies in Tel Aviv",
-          "body": "Police deployed water cannons and stun grenades to disperse protesters. Four officers were injured and 16 people were arrested as rallies unfolded."
-        },
-        "de": {
-          "headline": "Polizisten gewaltsam gegen rivalisierende Rallies in Tel Aviv vorgegangen",
-          "body": "Polizisten setzten Wasserwerfer und Blendgranaten ein, um Protestierende zu vertreiben. Vier Polizisten wurden verletzt und 16 Personen festgenommen, als die Rallies stattfanden."
-        },
-        "it": {
-          "headline": "La polizia usa la forza per disperdere raduni rivali a Tel Aviv",
-          "body": "La polizia ha disperso i manifestanti usando cannoni ad acqua e granate stordenti. Quattro agenti sono rimasti feriti e 16 persone sono state arrestate mentre i raduni si svolgevano."
-        },
-        "es": {
-          "headline": "La policía usa la fuerza para dispersar manifestaciones rivales en Tel Aviv",
-          "body": "La policía desplegó cañones de agua y granenas para dispersar a los manifestantes. Cuatro agentes resultaron heridos y 16 personas fueron arrestadas mientras se desarrollaban las manifestaciones."
-        },
-        "fr": {
-          "headline": "La police use la force pour disperser des rassemblements rivaux à Tel-Aviv",
-          "body": "La police a déployé des canons à eau et des grenades assourdissantes pour disperser les manifestants. Quatre policiers ont été blessés et 16 personnes ont été arrêtées alors que les rassemblements se déroulaient."
-        },
-        "zh": {
-          "headline": "警方在特拉维夫强行驱散对立集会",
-          "body": "警方出动水炮和震爆弹驱散抗议者。集会进行期间，四名警员受伤，16人被捕。"
-        },
-        "ko": {
-          "headline": "경찰, 텔아비브 맞선 집회 해산에 무력 동원",
-          "body": "경찰이 시위대를 해산하기 위해 물대포와 섬광탄을 사용했다. 집회가 진행되는 동안 경관 4명이 부상하고 16명이 체포됐다."
-        },
-        "pt": {
-          "headline": "Polícia usa força para dispersar manifestações rivais em Telavive",
-          "body": "A polícia mobilizou canhões de água e granadas de atordoamento para dispersar os manifestantes. Quatro agentes ficaram feridos e 16 pessoas foram detidas no decurso das manifestações."
-        },
-        "ja": {
-          "headline": "テラアビブで対立する集会を警察が強制散会",
-          "body": "警察は水砲と衝撃手榴弾を使って抗議者を散らした。4人の警察官が負傷し、16人が逮捕された。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
-          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
-          "publishedAt": "2026-12-13T08:07:57.000Z"
-        },
-        {
-          "outlet": "JNS",
-          "title": "How Israel’s legal system shaped its elections and coalition talks",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlhQaWF6NUwyY3Jvd1h4UXpISFlZTEpYcEx2cEV4b1JtRjJxcExmZzBBVm5uN1Q5b1RpWFJmRk9uZ2d6ZEl5ZWlMNlF1YjRMS1hqdXhtRTJPcDRqWVAxWm5CM3lzWS15dGxpaGYyQzdJSDNsZUNjeTlDR2g5c2ZCeFNzZld4XzBjRjVaOG1rcDNfSkpSSEd5NXo2dWdha1NrUURzSA?oc=5",
-          "publishedAt": "2026-12-13T07:25:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1797164091000-z4rs",
-      "at": "2026-12-13T12:14:51.000Z",
-      "kind": "reaction",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Netanyahu allies protest new government, call for investigation",
-          "body": "Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanting against the new government. Netanyahu announced the protests were only the beginning."
-        },
-        "de": {
-          "headline": "Netanyahu-Anhänger protestieren gegen neue Regierung, fordern Untersuchung",
-          "body": "Anhänger von Benjamin Netanyahu versammelten sich am Kaplan Street und riefen gegen die neue Regierung. Netanyahu erklärte, die Proteste seien erst der Anfang."
-        },
-        "it": {
-          "headline": "Gli alleati di Netanyahu protestano contro il nuovo governo, chiedono un'indagine",
-          "body": "I sostenitori di estrema destra di Benjamin Netanyahu si sono radunati in Kaplan Street gridando contro il nuovo governo. Netanyahu ha annunciato che le proteste sono solo l'inizio."
-        },
-        "es": {
-          "headline": "Aliados de Netanyahu protestan contra el nuevo gobierno y exigen investigación",
-          "body": "Soporte de Benjamin Netanyahu se concentraron en la calle Kaplan gritando contra el nuevo gobierno. Netanyahu anunció que las protestas eran solo el comienzo."
-        },
-        "fr": {
-          "headline": "Les alliés de Netanyahu protestent contre le nouveau gouvernement, réclament une enquête",
-          "body": "Les partisans de Benjamin Netanyahu de l'extrême droite se sont rassemblés rue Kaplan en scandant contre le nouveau gouvernement. Netanyahu a annoncé que les manifestations n'étaient que le début."
-        },
-        "zh": {
-          "headline": "内塔尼亚胡盟友抗议新政府，呼吁展开调查",
-          "body": "本雅明·内塔尼亚胡的极右翼支持者聚集在卡普兰街，高呼反对新政府的口号。内塔尼亚胡表示，抗议活动只是个开始。"
-        },
-        "ko": {
-          "headline": "네타냐후 지지층, 새 정부 반대 시위… 조사 촉구",
-          "body": "베냐민 네타냐후의 극우 지지자들이 카플란 거리에 모여 새 정부에 반대하는 구호를 외쳤다. 네타냐후는 이번 시위는 시작에 불과하다고 밝혔다."
-        },
-        "pt": {
-          "headline": "Aliados de Netanyahu protestam contra o novo governo e pedem investigação",
-          "body": "Apoiantes de extrema-direita de Benjamin Netanyahu concentraram-se na Rua Kaplan entoando cânticos contra o novo governo. Netanyahu anunciou que os protestos eram apenas o começo."
-        },
-        "ja": {
-          "headline": "ネタニヤフ支持者が新政権に抗議、調査を求める",
-          "body": "ベンヤミン・ネタニヤフの極右支持者たちがカプラン通りに集まり、新政権に対する抗議の声を上げた。ネタニヤフは抗議は始まりに過ぎないと表明した。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "title": "Gewalt gegen Polizei: Für Netanjahu sind die Proteste „erst der Anfang“",
-          "url": "https://www.faz.net/aktuell/politik/ausland/netanjahu-proteste-gegen-eisenkot-sind-erst-der-anfang-accg-201771172.html",
-          "publishedAt": "2026-12-13T12:14:51.000Z"
-        },
-        {
-          "outlet": "NZZ",
-          "title": "Zehntausende Anhänger und Gegner der neuen israelischen Regierung protestieren – teilweise gewalttätig",
-          "url": "https://www.nzz.ch/international/nach-dem-machtwechsel-kommt-es-in-israel-zu-gewalttaetigen-protesten-ld.10091083",
-          "publishedAt": "2026-12-13T09:51:35.000Z"
-        }
-      ]
-    }
   ],
   "seenUrls": [
     "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml",
@@ -239,47 +341,16 @@
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlhQaWF6NUwyY3Jvd1h4UXpISFlZTEpYcEx2cEV4b1JtRjJxcExmZzBBVm5uN1Q5b1RpWFJmRk9uZ2d6ZEl5ZWlMNlF1YjRMS1hqdXhtRTJPcDRqWVAxWm5CM3lzWS15dGxpaGYyQzdJSDNsZUNjeTlDR2g5c2ZCeFNzZld4XzBjRjVaOG1rcDNfSkpSSEd5NXo2dWdha1NrUURzSA?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
     "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
-    "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
+    "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+    "https://www.spiegel.de/ausland/israel-proteste-gegen-gadi-eisenkots-minderheitsregierung-in-tel-aviv-a-2d0a17ed-30d8-435c-bf1d-1d165846ad91#ref=rss",
+    "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTG91ekFQZGllOEN5UnZUbzhOb3NNbllzZkNNbDBYZVV0MnZOeWFhaW13OFBma0h4dUxmZ25Oc1h2NTFnNHR1ZmNEX0luWHh1UnFLMVV0cWlrV0xIbUptcmxnSy1TcFh2RFlWQkpyVkc0cE9fOEM3eU9ZaVlvUlYyQWR0b2RDRWRhenhLZ3RTZ0ZDNk5NNkxOTVhSVFlteFNhcFdFemxXU2d1UUZydVJCaVB6VS0?oc=5"
   ],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Israel's new government faces mass protests and arrests",
-      "dek": "Thousands rally across Tel Aviv and Jerusalem against Prime Minister Netanyahu's coalition, demanding investigations into the October 7 attacks and the role of new minister Eisenkot."
-    },
-    "es": {
-      "title": "Israel enfrenta protestas masivas y detenciones con su nuevo gobierno",
-      "dek": "Miles de personas se concentran en Tel Aviv y Jerusalén contra la coalición del primer ministro Netanyahu, exigiendo investigaciones sobre los ataques del 7 de octubre y el papel del nuevo ministro Eisenkot."
-    },
-    "de": {
-      "title": "Israel: Große Proteste und Festnahmen nach Regierungsantritt",
-      "dek": "Tausende demonstrieren in Tel Aviv und Jerusalem gegen die Koalition von Ministerpräsident Netanjahu. Sie fordern Untersuchungen zu den Angriffen vom 7. Oktober und zur Rolle des neuen Ministers Eisenkot."
-    },
-    "fr": {
-      "title": "Le nouveau gouvernement d'Israël fait face à de massives manifestations et des arrestations",
-      "dek": "Des milliers de personnes manifestent à Tel-Aviv et Jérusalem contre la coalition du Premier ministre Netanyahou, réclamant des enquêtes sur les attaques du 7 octobre et le rôle du nouveau ministre Eisenkot."
-    },
-    "pt": {
-      "title": "Israel: novo governo enfrenta protestos em massa e detenções",
-      "dek": "Milhares protestam em Telavive e Jerusalém contra a coalizão do primeiro-ministro Netanyahu, exigindo investigações aos ataques de 7 de Outubro e ao papel do novo ministro Eisenkot."
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "NPR",
-      "France 24",
-      "Euronews",
-      "ABC Australia",
-      "Die Zeit",
-      "New York Times",
-      "Der Spiegel",
-      "The Jerusalem Post",
-      "The New York Times",
-      "The Arab Weekly",
-      "AP News"
-    ],
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
-  }
+  "startedAt": "2026-12-13T12:39:25.959Z",
+  "updatedAt": "2026-12-13T13:05:26.985Z",
+  "importance": 5,
+  "wantsStats": false,
+  "articleSlug": null,
+  "sourceCount": 8,
+  "seenHeadlines": []
 }
