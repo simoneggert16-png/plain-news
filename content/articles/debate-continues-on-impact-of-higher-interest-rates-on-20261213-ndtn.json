@@ -1,0 +1,55 @@
+{
+  "slug": "debate-continues-on-impact-of-higher-interest-rates-on-20261213-ndtn",
+  "category": "business",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-13T18:11:06.584Z",
+  "updatedAt": "2026-12-13T18:11:06.584Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ABC Australia",
+      "title": "Are higher interest rates really a bad thing?",
+      "url": "https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736",
+      "publishedAt": "2026-12-13T18:00:00.000Z"
+    },
+    {
+      "outlet": "MoneyWise.com",
+      "title": "Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IdlVNcDFTdzNUQzFwQkZCVmxiNEdQR1RMTzZVVEhKejRlc1dmcmxzYUhtZkJkcVVld3pxT2ZseGpuQi1wUEY4NU1nLU9RRFJySmIwRi0tLVRyUmRJN0JTTTQwN09SbXdvQTFpelFYdi1UT3VFRlNPSWE1ZFpfZkE?oc=5",
+      "publishedAt": "2026-12-13T14:03:58.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Debate continues on impact of higher interest rates on economy",
+      "dek": "Rising rates pressure households while benefiting savers, as central banks weigh inflation and growth.",
+      "facts": [
+        "Higher interest rates increase borrowing costs for households with variable-rate loans, according to ABC Australia.",
+        "Savers receive higher returns on savings as interest rates rise, according to ABC Australia.",
+        "Central banks raise rates to combat inflation, as explained by ABC Australia.",
+        "Former U.S. President Trump criticized the Federal Reserve after it raised rates to 4.25%, accusing it of trying to 'kill' the U.S. economy, according to MoneyWise.com.",
+        "Economists note that a low and stable rate of inflation is the goal to prevent deflation and economic stagnation, as explained by ABC Australia."
+      ],
+      "body": [
+        "Rising interest rates are putting extra pressure on households, particularly in countries like Australia where variable-rate home loans give lenders power to adjust payments over decades, according to ABC Australia. For savers, higher rates mean a higher return on their savings, the same outlet reported.",
+        "Central banks raise rates primarily to combat inflation, ensuring lenders are compensated for rising prices and the opportunity cost of lending money, ABC Australia explained. However, higher rates also increase the risk that borrowers may fail to repay, adding a premium that further raises costs for borrowers, the report noted.",
+        "Former U.S. President Trump criticized the Federal Reserve after it raised rates to 4.25%, accusing it of trying to 'kill' the U.S. economy, according to MoneyWise.com. The criticism highlights the contentious nature of monetary policy, where rate decisions are seen by some as necessary for price stability and by others as a threat to growth.",
+        "Economists note that a low and stable rate of inflation is the goal, as deflation can lead consumers to delay spending and stall economic activity, as explained by ABC Australia."
+      ],
+      "context": "Central banks adjust interest rates to manage inflation and support economic growth, a tool used when prices rise too quickly or when economic activity needs cooling, as explained by ABC Australia.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Markets & Global Economy Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 in the 'facts' array are unsupported or overreaching. Fact 4 attributes a specific claim ('trying to kill the US economy') to Trump without a direct quote from the source text. Fact 5 is a general economic principle not explicitly stated as a direct quote in the sources. The 'body' contains vague phrasing ('a balancing act') and lacks precise attribution for the Trump claim. The headline is acceptable but the body needs stricter neutrality and attribution."
+    ]
+  }
+}

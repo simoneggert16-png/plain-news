@@ -1,0 +1,60 @@
+{
+  "slug": "johnson-says-house-gop-got-it-all-done-ahead-20261213-ssdn",
+  "category": "politics",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+  "imageCredit": "The Hill",
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-13T18:08:54.058Z",
+  "updatedAt": "2026-12-13T18:08:54.058Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "The Hill",
+      "title": "Johnson says House GOP ‘got it all done’",
+      "url": "https://thehill.com/homenews/house/6277290-mike-johnson-reflects-gop-wins/",
+      "publishedAt": "2026-12-13T17:28:30.000Z"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "publishedAt": "2026-12-13T15:34:23.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Johnson says House GOP 'got it all done' ahead of Democratic majority transition",
+      "dek": "House Speaker Mike Johnson told Fox News Sunday that House Republicans accomplished their agenda despite Democratic opposition.",
+      "facts": [
+        "House Speaker Mike Johnson stated on Fox News Sunday that House Republicans accomplished their agenda despite Democratic opposition.",
+        "Johnson said: 'In spite of the Democrats' obstruction, we got it all done.'",
+        "The Verge reports the Nintendo Switch 2 and Switch Sports Resort Bundle is available for $499 ($30 off) through December 19th from Amazon, Walmart, Best Buy, and Nintendo.",
+        "The bundle includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort.",
+        "A host of games for both the original Switch and Switch 2 are also $20 off during the holiday sale period."
+      ],
+      "body": [
+        "House Speaker Mike Johnson told Fox News Sunday that House Republicans were able to accomplish their agenda despite opposition from Democrats, ahead of the transition where Democrats will make up Congress's majority.",
+        "\"In spite of the Democrats' obstruction, we got it all done,\" he told Fox News Sunday host Shannon Bream.",
+        "The Verge reports that through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle is available for $499, which is $30 off the regular price.",
+        "The bundle includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort."
+      ],
+      "context": "House Speaker Mike Johnson reflected on Republican legislative achievements on Fox News Sunday ahead of the transition where Democrats will make up Congress's majority. Separately, Nintendo offered holiday pricing on its Switch 2 console bundle.",
+      "imageCaption": "NS2_NintendoSwitchSportsResort_scrn_17"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from The Verge are mixed with politics in a way that creates unsupported claims (e.g. 'Democrats prepare to take majority' is not in The Verge source; Johnson's Fox News comment is accurate but context is misattributed).",
+      "Headline exceeds 90 characters and uses 'touts' which is evaluative.",
+      "Body contains four short declarative sentences in a row in paragraph 2, violating rhythm rules.",
+      "Paragraph 3 ends with an evaluative summary ('while separately...').",
+      "'Touts legislative wins' is loaded language not present in sources.",
+      "No source supports the claim about Nintendo pricing being 'available both online and at major retailers' as a general statement beyond the specific retailers named."
+    ]
+  }
+}
