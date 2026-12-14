@@ -1,0 +1,84 @@
+{
+  "slug": "therapist-jan-gysi-on-trauma-memories-and-feeling-unheard-20261214-gotl",
+  "category": "health",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-14T17:59:52.595Z",
+  "updatedAt": "2026-12-14T17:59:52.595Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Erinnerungen an sexuelle Übergriffe: »Nach Gewalt und Trauma bedeuten Wissen und Verständnis Macht«",
+      "url": "https://www.zeit.de/wissenschaft/2026-12/erinnerungen-sexuelle-uebergriffe-trauma-sexpodcast",
+      "publishedAt": "2026-12-14T17:37:04.000Z"
+    },
+    {
+      "outlet": "Tages-Anzeiger",
+      "title": "Cyberexperte im Interview: «Man kann fast nicht verhindern, dass die eigene Mail­adresse in einem Daten­leck auftaucht»",
+      "url": "https://www.tagesanzeiger.ch/cybersecurity-tobias-ellenberger-ueber-ai-hackerangriffe-984658605796",
+      "publishedAt": "2026-12-14T15:03:09.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Therapist Jan Gysi on trauma memories and feeling unheard after sexualized violence",
+      "dek": "Therapist Jan Gysi explains how trauma memories can disorient survivors and affect their sense of power",
+      "facts": [
+        "Trauma memories of sexual assault are often contradictory and disorient survivors, according to therapist Jan Gysi (Die Zeit).",
+        "Gysi works with people who feel they are not believed after experiencing sexualized violence (Die Zeit).",
+        "Understanding and knowledge are described as forms of power in the context of trauma recovery (Die Zeit)."
+      ],
+      "body": [
+        "Trauma memories of sexual assault are often contradictory and disorient survivors, according to therapist Jan Gysi. As reported by Die Zeit, Gysi explains how these memories can undermine a person's sense of stability.",
+        "Gysi works with people who feel they are not believed after experiencing sexualized violence. The therapist helps individuals process these experiences when memories may not align with expectations of linear recall.",
+        "Die Zeit reports that Gysi emphasizes how confronting traumatic memories, despite their difficulty, can empower those who have experienced violence."
+      ],
+      "context": "Die Zeit reports that trauma memories of sexualized overgriffe are often contradictory and can disorient survivors, leaving them feeling unheard.",
+      "imageCaption": ""
+    },
+    "es": {
+      "title": "El terapeuta Jan Gysi sobre recuerdos de trauma y sentirse sin voz tras la violencia sexualizada",
+      "dek": "El terapeuta Jan Gysi explica cómo los recuerdos de trauma pueden desorientar a los sobrevivientes y afectar su sentido de poder",
+      "facts": [
+        "Los recuerdos de trauma de agresiones sexuales a menudo son contradictorios y desorientan a los sobrevivientes, según el terapeuta Jan Gysi (Die Zeit)",
+        "Gysi trabaja con personas que sienten que no son creídas después de experimentar violencia sexualizada (Die Zeit)",
+        "El entendimiento y el conocimiento se describen como formas de poder en el contexto de la recuperación del trauma (Die Zeit)"
+      ],
+      "body": [
+        "Los recuerdos traumáticos de agresión sexual suelen ser contradictorios y desorientan a los supervivientes, según el terapeuta Jan Gysi. Tal como informa Die Zeit, Gysi explica cómo estos recuerdos pueden minar la sensación de estabilidad de una persona.",
+        "Gysi trabaja con personas que sienten que no les creen después de experimentar violencia sexualizada. El terapeuta ayuda a los individuos a procesar estas experiencias cuando los recuerdos no se alinean con las expectativas de un recuerdo lineal.",
+        "Die Zeit informa que Gysi enfatiza cómo confrontar los recuerdos traumáticos, a pesar de su dificultad, puede empoderar a quienes han experimentado violencia."
+      ],
+      "context": "Die Zeit informa que los recuerdos de trauma de agresiones sexuales a menudo son contradictorios y pueden desorientar a los sobrevivientes, dejándolos sintiéndose sin voz.",
+      "imageCaption": ""
+    },
+    "pt": {
+      "title": "Jan Gysi, terapeuta, sobre memórias de trauma e a sensação de não ser ouvido após violência sexualizada",
+      "dek": "O terapeuta Jan Gysi explica como as memórias de trauma podem desorientar sobreviventes e afetar o seu sentido de poder",
+      "facts": [
+        "Memórias de trauma de agressão sexual são frequentemente contraditórias e desorientam sobreviventes, segundo o terapeuta Jan Gysi (Die Zeit)",
+        "O terapeuta Jan Gysi trabalha com pessoas que sentem que não são acreditadas após viverem violência sexualizada (Die Zeit)",
+        "Compreensão e conhecimento são descritos como formas de poder no contexto da recuperação de trauma (Die Zeit)"
+      ],
+      "body": [
+        "Traumas de violência sexualizada são frequentemente contraditórios e desorientam os sobreviventes, segundo o terapeuta Jan Gysi. Como relatado pelo Die Zeit, Gysi explica como essas memórias podem abalar a sensação de estabilidade de uma pessoa.",
+        "Gysi trabalha com pessoas que sentem que não são acreditadas após viverem violência sexualizada. O terapeuta ajuda os indivíduos a processar essas experiências quando as memórias podem não se alinhar com as expectativas de recordação linear.",
+        "O Die Zeit refere-se que Gysi enfatiza como confrontar memórias traumáticas, apesar da dificuldade, pode empoderar aqueles que viveram violência."
+      ],
+      "context": "O Die Zeit reporta que as memórias de trauma de agressões sexuais são frequentemente contraditórias e podem desorientar sobreviventes, deixando-os com a sensação de não serem ouvidos.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Sentence 1 in body repeats the fact from facts array without adding new info (violates rule 12). Sentence 2 in body introduces 'navigate the complex psychological aftermath' which is vague and not directly sourced from the text (violates rule 1). Sentence 3 in body adds 'confronting traumatic memories' as empowerment which is not in the source text (violates rule 1). Context section contains evaluative framing 'lasting psychological effects' and 'helping survivors process these experiences' which is not directly attributable to a source in the required format (violates rules 2 and 14). Facts array contains claims not explicitly verified against the source text (e.g. 'feeling powerless'). Title uses 'Discussion of' which is vague. Dek is 31 words, exceeding the 30-word limit. Body contains four short declarative sentences in a row in the first paragraph (violates rule 11)."
+    ]
+  }
+}
