@@ -1,9 +1,176 @@
 {
+  "meta": {
+    "outlets": [
+      "Al Jazeera",
+      "ABC Australia",
+      "South China Morning Post",
+      "CNA"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "indian-coal-mine-explosion",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "Indian coal mine explosion",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Rettungsarbeiten nach tödlichem Ausbruch, bei dem Dutzende Arbeiter eingeschlossen sind",
+      "title": "Explosion in indischen Kohlebergwerk"
+    },
+    "en": {
+      "dek": "Rescue operations underway after deadly blast traps dozens of workers",
+      "title": "Indian coal mine explosion"
+    },
+    "es": {
+      "dek": "Las operaciones de rescate continúan tras un mortífero accidente que deja atrapados a decenas de trabajadores",
+      "title": "Explosión en mina de carbón india"
+    },
+    "fr": {
+      "dek": "Des opérations de secours sont en cours après un drame qui a piégé des dizaines de mineurs",
+      "title": "Explosion dans une mine de charbon en Inde"
+    },
+    "it": {
+      "dek": "Le operazioni di soccorso sono in corso dopo un'esplosione mortale che ha intrappolato decine di lavoratori",
+      "title": "Esplosione in miniera di carbone in India"
+    },
+    "ja": {
+      "dek": "致命的な爆発で数十人の作業員が閉じ込められ、救助活動が進められている。",
+      "title": "インドの炭鉱で爆発"
+    },
+    "ko": {
+      "dek": "치명적인 폭발로 수십 명의 광부가 갇힌 가운데 구조 작업이 진행되고 있다",
+      "title": "인도 탄광 폭발"
+    },
+    "pt": {
+      "dek": "Operações de resgate em curso após explosão mortal que prende dezenas de trabalhadores",
+      "title": "Explosão em mina de carvão da Índia"
+    },
+    "zh": {
+      "dek": "致命爆炸致数十名工人被困，救援工作正在进行",
+      "title": "印度煤矿爆炸"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797242760000-ao22",
+      "at": "2026-12-14T10:06:00.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Coal mine explosion in India kills dozens",
+          "body": "A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed, officials said."
+        },
+        "de": {
+          "headline": "Brand in indischen Kohlebergwerk tötet Dutzende",
+          "body": "Eine vorläufige Untersuchung legt nahe, dass die Explosion auf einen Methangas-Stau während des Kohleabbaus zurückzuführen war. Bei einer Explosion 1958 im selben Bergwerk waren mindestens 175 Menschen getötet worden, hieß es von offizieller Seite."
+        },
+        "it": {
+          "headline": "Esplosione in miniera di carbone in India: decine di morti",
+          "body": "Una indagine preliminare suggerisce che l'esplosione sia stata causata da un accumulo di gas metano durante l'estrazione del carbone. Un'esplosione del 1958 nello stesso sito ha lasciato almeno 175 morti, hanno dichiarato le autorità."
+        },
+        "es": {
+          "headline": "Explosión en mina de carbón en India deja decenas de muertos",
+          "body": "Un estudio preliminar sugiere que la explosión se debió a la acumulación de gas metano durante la extracción de carbón. Una explosión en la misma mina en 1958 dejó al menos 175 muertos, según las autoridades."
+        },
+        "fr": {
+          "headline": "Explosion dans une mine de charbon en Inde : plusieurs dizaines de morts",
+          "body": "Une enquête préliminaire suggère que l'explosion serait due à une accumulation de gaz méthane lors de l'extraction du charbon. Une explosion survenue en 1958 dans la même mine avait fait au moins 175 morts, ont indiqué les autorités."
+        },
+        "zh": {
+          "headline": "印度煤矿爆炸致数十人死亡",
+          "body": "初步调查显示，爆炸原因是煤炭开采过程中甲烷气体积聚。官员称，该矿1958年的爆炸已造成至少175人遇难。"
+        },
+        "ja": {
+          "headline": "インドの石炭鉱山爆発で多数死亡",
+          "body": "調査の結果、メタンガスの蓄積が原因とみられている。官庁関係者によると、1958年の同鉱山での爆発で少なくとも175人が死亡したという。"
+        },
+        "pt": {
+          "headline": "Explosão em mina de carvão na Índia deixa dezenas de mortos",
+          "body": "Um inquérito preliminar sugere que a explosão foi causada por um acúmulo de gás metano durante a extração de carvão. Uma explosão de 1958 no mesmo mine deixou pelo menos 175 pessoas mortas, disseram as autoridades."
+        },
+        "ko": {
+          "headline": "인도 광산 폭발로 수십 명 사망",
+          "body": "초기 조사에 따르면 폭발은 석탄 채광 중 메탄 가스 축적으로 인해 발생한 것으로 추정된다. 관료들에 따르면 같은 광산에서 1958년 폭발로 최소 175명이 사망했다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Dozens feared trapped after deadly coal mine explosion in India",
+          "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-14T10:06:00.000Z"
+        },
+        {
+          "outlet": "AllAfrica",
+          "title": "Africa: Why the AU Should Treat the India-Africa Forum Summit Delay As Preparation Time",
+          "url": "https://allafrica.com/stories/202612140260.html",
+          "publishedAt": "2026-12-14T10:05:17.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T07:09:20.000Z",
+      "id": "u-1797232160000-de5h",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Bei einem Explosion in der Chinakuri No 3 Colliery im Bundesstaat West Bengal sind Arbeiter unter Tage eingeschlossen. Nach Angaben von ABC Australia und Al Jazeera blockieren hohe Kohlenmonoxid-Konzentrationen die Rettungsarbeiten.",
+          "headline": "Mindestens 50 Menschen nach Explosion in indischer Mine eingeschlossen"
+        },
+        "en": {
+          "body": "An explosion at Chinakuri No 3 Colliery in West Bengal trapped workers underground. According to ABC Australia and Al Jazeera, high carbon monoxide concentrations are blocking rescuers.",
+          "headline": "At least 50 trapped after Indian mine blast"
+        },
+        "es": {
+          "body": "Una explosión en la Chinakuri No 3 Colliery en Bengala Occidental dejó atrapados a los trabajadores bajo tierra. Según ABC Australia y Al Jazeera, altas concentraciones de monóxido de carbono están impidiendo a los rescatistas actuar.",
+          "headline": "Al menos 50 atrapados tras explosión en mina india"
+        },
+        "fr": {
+          "body": "Une explosion à la mine Chinakuri No 3 Colliery au Bengale-Occidental a piégé des ouvriers sous terre. Selon ABC Australia et Al Jazeera, des concentrations élevées de monoxyde de carbone bloquent les sauveteurs.",
+          "headline": "Au moins 50 personnes piégées après une explosion dans une mine indienne"
+        },
+        "it": {
+          "body": "Un'esplosione alla miniera di Chinakuri No 3 Colliery nel West Bengal ha intrappolato i minatori sottoterra. Secondo ABC Australia e Al Jazeera, alte concentrazioni di monossido di carbonio stanno bloccando i soccorritori.",
+          "headline": "Almeno 50 intrappolati dopo l'esplosione in una miniera indiana"
+        },
+        "ja": {
+          "body": "西ベンガル州のチナクーリー第3坑で爆発があり、作業員が地下に閉じ込められました。ABCオーストラリアとアルジャジーラによると、高濃度の一酸化炭素が救助隊を阻んでいるとのことです。",
+          "headline": "インドの鉱山爆発で少なくとも50人が閉じ込められる"
+        },
+        "ko": {
+          "body": "인도 서벵골주 차나쿠리 제3광산에서 폭발이 발생해 광부가 지하에 갇혔다. ABC 호주와 알자지라에 따르면 고농도 일산화탄소가 구조대를 가로막고 있다.",
+          "headline": "인도 광산 폭발로 최소 50명 갇힘"
+        },
+        "pt": {
+          "body": "Uma explosão na mina Chinakuri No 3 Colliery, em Bengala Ocidental, prendeu trabalhadores debaixo de terra. Segundo a ABC Austrália e a Al Jazeera, concentrações elevadas de monóxido de carbono estão a bloquear os resgatistas.",
+          "headline": "Pelo menos 50 presos após explosão em mina indiana"
+        },
+        "zh": {
+          "body": "西孟加拉邦钦库里三号煤矿发生爆炸，工人被困地下。据ABC澳大利亚和半岛电视台报道，高浓度一氧化碳阻碍了救援人员的行动。",
+          "headline": "至少50人被困印度矿难"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+          "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+          "outlet": "ABC Australia",
+          "publishedAt": "2026-12-14T07:09:20.000Z"
+        },
+        {
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+          "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+          "outlet": "South China Morning Post",
+          "publishedAt": "2026-12-14T03:43:38.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "world",
   "keywords": [
     "coal mine",
     "explosion",
@@ -19,72 +186,6 @@
     "death toll",
     "casualties"
   ],
-  "startedAt": "2026-12-14T08:12:38.444Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-14T08:12:59.991Z",
-  "articleSlug": null,
-  "sourceCount": 2,
-  "wantsStats": true,
-  "updates": [
-    {
-      "id": "u-1797232160000-de5h",
-      "at": "2026-12-14T07:09:20.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "At least 50 trapped after Indian mine blast",
-          "body": "An explosion at Chinakuri No 3 Colliery in West Bengal trapped workers underground. According to ABC Australia and Al Jazeera, high carbon monoxide concentrations are blocking rescuers."
-        },
-        "it": {
-          "headline": "Almeno 50 intrappolati dopo l'esplosione in una miniera indiana",
-          "body": "Un'esplosione alla miniera di Chinakuri No 3 Colliery nel West Bengal ha intrappolato i minatori sottoterra. Secondo ABC Australia e Al Jazeera, alte concentrazioni di monossido di carbonio stanno bloccando i soccorritori."
-        },
-        "de": {
-          "headline": "Mindestens 50 Menschen nach Explosion in indischer Mine eingeschlossen",
-          "body": "Bei einem Explosion in der Chinakuri No 3 Colliery im Bundesstaat West Bengal sind Arbeiter unter Tage eingeschlossen. Nach Angaben von ABC Australia und Al Jazeera blockieren hohe Kohlenmonoxid-Konzentrationen die Rettungsarbeiten."
-        },
-        "fr": {
-          "headline": "Au moins 50 personnes piégées après une explosion dans une mine indienne",
-          "body": "Une explosion à la mine Chinakuri No 3 Colliery au Bengale-Occidental a piégé des ouvriers sous terre. Selon ABC Australia et Al Jazeera, des concentrations élevées de monoxyde de carbone bloquent les sauveteurs."
-        },
-        "es": {
-          "headline": "Al menos 50 atrapados tras explosión en mina india",
-          "body": "Una explosión en la Chinakuri No 3 Colliery en Bengala Occidental dejó atrapados a los trabajadores bajo tierra. Según ABC Australia y Al Jazeera, altas concentraciones de monóxido de carbono están impidiendo a los rescatistas actuar."
-        },
-        "ko": {
-          "headline": "인도 광산 폭발로 최소 50명 갇힘",
-          "body": "인도 서벵골주 차나쿠리 제3광산에서 폭발이 발생해 광부가 지하에 갇혔다. ABC 호주와 알자지라에 따르면 고농도 일산화탄소가 구조대를 가로막고 있다."
-        },
-        "ja": {
-          "headline": "インドの鉱山爆発で少なくとも50人が閉じ込められる",
-          "body": "西ベンガル州のチナクーリー第3坑で爆発があり、作業員が地下に閉じ込められました。ABCオーストラリアとアルジャジーラによると、高濃度の一酸化炭素が救助隊を阻んでいるとのことです。"
-        },
-        "pt": {
-          "headline": "Pelo menos 50 presos após explosão em mina indiana",
-          "body": "Uma explosão na mina Chinakuri No 3 Colliery, em Bengala Ocidental, prendeu trabalhadores debaixo de terra. Segundo a ABC Austrália e a Al Jazeera, concentrações elevadas de monóxido de carbono estão a bloquear os resgatistas."
-        },
-        "zh": {
-          "headline": "至少50人被困印度矿难",
-          "body": "西孟加拉邦钦库里三号煤矿发生爆炸，工人被困地下。据ABC澳大利亚和半岛电视台报道，高浓度一氧化碳阻碍了救援人员的行动。"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
-          "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
-          "publishedAt": "2026-12-14T07:09:20.000Z"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
-          "publishedAt": "2026-12-14T03:43:38.000Z"
-        }
-      ]
-    }
-  ],
   "seenUrls": [
     "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
     "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121",
@@ -97,56 +198,23 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2FSTDcwX3J0OGNpWlNrdDd0MGNuLUttTnAzc0w0cDNIb1BhY1VtM2JEVjdpZ0diRG5vWFZZZnZiTmlLT1BrTHAyNk5sU2Q4MURSUl9GTm1ZdDhTVC1odkhzOTYzNDlDemZRN1RjT3hySDRWRllwaHVDdFhobkVFbVFmaTNrSXFvWEhFTmY1X2tEN1Z2a1U4SWowQ3BPRUlkOW9ESTRzWTBzUGvSAbABQVVfeXFMT0IzZGlvRzFaQWhoRF85bTE4MWlnVnJ1bWFjT3FIRkM4SXJNUUFWNUFOblJIZ2Qtd1h3M1RIcGMzOWZyS01Ud1ZnMklPYUpwalo2S3RTTVg2MFFZOWlqY3RhVHJMNWJBQnBZRGhVV29BbzJfUFpIanRYN1kwVmFpb1RCMy1NZ2VKdmFRY1JoVU9uTjU3bkpqREJxU0dIc09RS3hwc1JwNVQ4YlVsWm9OU28?oc=5",
     "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
     "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
-    "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+    "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzZIY3JZYVVTbVZQOFZ0Uk1DWEhDTUFzWjctYmRabW5OcFpaQVZWWl9GZGNBQk9XVWRKdmhGTDlxR2g4OE9RUEU3LXIzejhiQW1NalJBbkRqZ3JvYW95eFVBSmZVSENJRnNBUmxwb0staFVPaDZtR0dCR1dmelJMRzBwbGVXSE9uZ3Y4ZU9jSnppSkU3Z2xkVkxKRWlaNlE4X21UNW9hZDdma2RmcWtKRGZTYVhHejDSAbwBQVVfeXFMT3ZhbGpqbzRHZDdCVUtkSFJybXBZelhnWDA1cmxUcFB4aWw5UE9BQWg0cWZEWUlidnZaMmFqd0k1eXZQOEw2M0ZST09zX0FxXzBKR2xmU3gwUndrYmdneDJydmlaR1V5Qmd3T1NSZ25xajBjbmN6Z0laZHRjZjh3TlFoS0xSb3NYRGp1a1Blck1EZjBDUllkYnRLY3RxMW1KS0c5Q0w3ODVTWnlFSlp1dDFQZ3ktRHNkWUpnYTU?oc=5",
+    "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
+    "https://allafrica.com/stories/202612140260.html",
+    "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+    "https://allafrica.com/stories/202612140200.html",
+    "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+    "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
+    "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+    "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
   ],
-  "seenHeadlines": [],
-  "locales": {
-    "en": {
-      "title": "Indian coal mine explosion",
-      "dek": "Rescue operations underway after deadly blast traps dozens of workers"
-    },
-    "es": {
-      "title": "Explosión en mina de carbón india",
-      "dek": "Las operaciones de rescate continúan tras un mortífero accidente que deja atrapados a decenas de trabajadores"
-    },
-    "fr": {
-      "title": "Explosion dans une mine de charbon en Inde",
-      "dek": "Des opérations de secours sont en cours après un drame qui a piégé des dizaines de mineurs"
-    },
-    "de": {
-      "title": "Explosion in indischen Kohlebergwerk",
-      "dek": "Rettungsarbeiten nach tödlichem Ausbruch, bei dem Dutzende Arbeiter eingeschlossen sind"
-    },
-    "pt": {
-      "title": "Explosão em mina de carvão da Índia",
-      "dek": "Operações de resgate em curso após explosão mortal que prende dezenas de trabalhadores"
-    },
-    "it": {
-      "title": "Esplosione in miniera di carbone in India",
-      "dek": "Le operazioni di soccorso sono in corso dopo un'esplosione mortale che ha intrappolato decine di lavoratori"
-    },
-    "zh": {
-      "title": "印度煤矿爆炸",
-      "dek": "致命爆炸致数十名工人被困，救援工作正在进行"
-    },
-    "ja": {
-      "title": "インドの炭鉱で爆発",
-      "dek": "致命的な爆発で数十人の作業員が閉じ込められ、救助活動が進められている。"
-    },
-    "ko": {
-      "title": "인도 탄광 폭발",
-      "dek": "치명적인 폭발로 수십 명의 광부가 갇힌 가운데 구조 작업이 진행되고 있다"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "Al Jazeera",
-      "ABC Australia",
-      "South China Morning Post",
-      "CNA"
-    ],
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
-  }
+  "startedAt": "2026-12-14T08:12:38.444Z",
+  "updatedAt": "2026-12-14T11:03:18.288Z",
+  "importance": 5,
+  "wantsStats": true,
+  "articleSlug": null,
+  "sourceCount": 4,
+  "seenHeadlines": []
 }
