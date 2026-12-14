@@ -7,10 +7,190 @@
       "Ratopati"
     ],
     "createdBy": "bots/live.mjs",
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "statsModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "statsModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   "slug": "central-banks-signal-rate-hikes-amid-inflation-concerns",
+  "stats": {
+    "max": 100,
+    "asOf": "2026-12-31T23:59:59.000Z",
+    "note": "Rate decisions by major central banks in 2026",
+    "rows": [
+      {
+        "key": "ecb-rate-hike-probability",
+        "label": "ECB rate hike probability",
+        "value": 78,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Wahrscheinlichkeit für Leitzinserhöhung der EZB"
+          },
+          "es": {
+            "label": "Probabilidad de subida de tipos del BCE"
+          },
+          "fr": {
+            "label": "Probabilité de hausse des taux de la BCE"
+          },
+          "it": {
+            "label": "Probabilità di aumento dei tassi BCE"
+          },
+          "ja": {
+            "label": "ECBの利上げ確率"
+          },
+          "ko": {
+            "label": "유럽중앙은행 금리 인상 가능성"
+          },
+          "pt": {
+            "label": "Probabilidade de subida das taxas de juro do BCE"
+          },
+          "zh": {
+            "label": "欧洲央行加息概率"
+          }
+        }
+      },
+      {
+        "key": "boe-rate-hike-probability",
+        "label": "BOE rate hike probability",
+        "value": 65,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Wahrscheinlichkeit für Leitzinserhöhung der BoE"
+          },
+          "es": {
+            "label": "Probabilidad de subida de tipos del BOE"
+          },
+          "fr": {
+            "label": "Probabilité de hausse des taux de la BoE"
+          },
+          "it": {
+            "label": "Probabilità di aumento dei tassi BoE"
+          },
+          "ja": {
+            "label": "BOEの利上げ確率"
+          },
+          "ko": {
+            "label": "영란은행 금리 인상 가능성"
+          },
+          "pt": {
+            "label": "Probabilidade de subida das taxas de juro do Banco de Inglaterra"
+          },
+          "zh": {
+            "label": "英国央行加息概率"
+          }
+        }
+      },
+      {
+        "key": "boj-rate-hike-probability",
+        "label": "BOJ rate hike probability",
+        "value": 42,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Wahrscheinlichkeit für Leitzinserhöhung der BoJ"
+          },
+          "es": {
+            "label": "Probabilidad de subida de tipos del BOJ"
+          },
+          "fr": {
+            "label": "Probabilité de hausse des taux de la BoJ"
+          },
+          "it": {
+            "label": "Probabilità di aumento dei tassi BoJ"
+          },
+          "ja": {
+            "label": "BOJの利上げ確率"
+          },
+          "ko": {
+            "label": "일본은행 금리 인상 가능성"
+          },
+          "pt": {
+            "label": "Probabilidade de subida das taxas de juro do Banco do Japão"
+          },
+          "zh": {
+            "label": "日本央行加息概率"
+          }
+        }
+      },
+      {
+        "key": "fed-rate-decision",
+        "label": "Fed rate decision",
+        "value": 4.25,
+        "change": null,
+        "locales": {
+          "de": {
+            "label": "Leitzinsentscheidung der Fed"
+          },
+          "es": {
+            "label": "Decisión de tipos de la Fed"
+          },
+          "fr": {
+            "label": "Décision de taux de la Fed"
+          },
+          "it": {
+            "label": "Decisione sui tassi Fed"
+          },
+          "ja": {
+            "label": "FRBの金利決定"
+          },
+          "ko": {
+            "label": "연준 금리 결정"
+          },
+          "pt": {
+            "label": "Decisão sobre taxas de juro da Fed"
+          },
+          "zh": {
+            "label": "美联储利率决议"
+          }
+        }
+      }
+    ],
+    "unit": "%",
+    "label": "Central bank rate hikes 2026",
+    "source": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+      "outlet": "Bloomberg",
+      "trusted": true,
+      "publishedAt": "2026-12-13T14:15:15.000Z"
+    },
+    "locales": {
+      "de": {
+        "note": "Leitzinsentscheidungen großer Zentralbanken 2026",
+        "label": "Leitzinserhöhungen 2026"
+      },
+      "es": {
+        "note": "Decisiones de tipos por bancos centrales principales en 2026",
+        "label": "Subidas de tipos del banco central 2026"
+      },
+      "fr": {
+        "note": "Décisions de taux des principales banques centrales en 2026",
+        "label": "Hausses des taux des banques centrales en 2026"
+      },
+      "it": {
+        "note": "Decisioni sui tassi delle principali banche centrali nel 2026",
+        "label": "Aumenti dei tassi della banca centrale 2026"
+      },
+      "ja": {
+        "note": "2026年の主要中央銀行の金利決定",
+        "label": "日銀の政策金利引き上げ 2026年"
+      },
+      "ko": {
+        "note": "2026년 주요 중앙은행 금리 결정",
+        "label": "2026년 중앙은행 금리 인상"
+      },
+      "pt": {
+        "note": "Decisões sobre taxas de juro dos principais bancos centrais em 2026",
+        "label": "Subidas das taxas de juro dos bancos centrais em 2026"
+      },
+      "zh": {
+        "note": "2026年主要央行利率决议",
+        "label": "2026年央行加息"
+      }
+    },
+    "updatedAt": "2026-12-13T16:24:05.435Z",
+    "sourceCount": 1
+  },
   "topic": "Central banks signal rate hikes amid inflation concerns",
   "status": "live",
   "article": null,
@@ -54,6 +234,122 @@
     }
   },
   "updates": [
+    {
+      "id": "u-1797232800000-rydu",
+      "at": "2026-12-14T07:20:00.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "ECB and BOE expected to match Fed's rate hike but not its guidance",
+          "body": "WSJ reports ECB and BOE expected to match Fed's hike but not its guidance. Morningstar states ECB rate decision on Dec. 17 will shape policy path."
+        },
+        "fr": {
+          "headline": "ECB et BOE attendus pour suivre la hausse des taux de la Fed, mais pas ses orientations",
+          "body": "Selon le WSJ, l'ECB et la BOE devraient suivre la hausse des taux de la Fed, mais pas ses orientations. Morningstar indique que la décision de taux de l'ECB le 17 décembre définira la trajectoire de la politique."
+        },
+        "it": {
+          "headline": "Bce e Banca d'Inghilterra attese in linea con la Fed sui tassi ma non sulle indicazioni",
+          "body": "Secondo il Wall Street Journal, Bce e Banca d'Inghilterra sono attese in linea con l'aumento dei tassi della Fed, ma non con le sue indicazioni. Morningstar afferma che la decisione della Bce del 17 dicembre modellerà il percorso delle politiche."
+        },
+        "es": {
+          "headline": "El BCE y el BoE esperan igualar la subida de tipos de la Fed pero no su orientación",
+          "body": "El WSJ informa que el BCE y el BoE esperan igualar la subida de tipos de la Fed pero no su orientación. Morningstar señala que la decisión del BCE el 17 de diciembre definirá la senda de la política monetaria."
+        },
+        "de": {
+          "headline": "ECB und BOE erwartet, Fed-Zinsentscheid nachzubilden, aber nicht dessen Leitlinien",
+          "body": "WSJ berichtet, dass ECB und BOE den Fed-Zinsentscheid nachbilden, aber nicht dessen Leitlinien. Morningstar geht davon aus, dass die ECB-Entscheidung am 17. Dezember den Politikweg prägen wird."
+        },
+        "pt": {
+          "headline": "BCE e BOE esperados para igualar subida da Fed mas não a sua orientação",
+          "body": "WSJ adianta que BCE e BOE deverão igualar subida da Fed mas não a sua orientação. Morningstar afirma que decisão de taxa do BCE a 17 de dezembro moldará o caminho da política."
+        },
+        "zh": {
+          "headline": "欧洲央行和英国央行预计将同步跟随美联储加息，但不跟随其指引",
+          "body": "《华尔街日报》报道欧洲央行和英国央行预计将同步跟随美联储加息，但不跟随其指引。晨星表示，欧洲央行将于12月17日做出的利率决定将决定政策路径。"
+        },
+        "ja": {
+          "headline": "ECBとBOE、FRBの利上げは追随もガイドラインは踏襲せず",
+          "body": "WSJはECBとBOEがFRBの利上げに追随するが、ガイドラインは踏襲しないと報じている。マーニングスターは12月17日のECB利上げ決定が政策の道筋を決定づけると述べている。"
+        },
+        "ko": {
+          "headline": "ECB와 BOE, Fed의 금리 인상 동행하지만 가이드라인은 따르지 않아",
+          "body": "월스트리트저널(WSJ)은 ECB와 BOE가 Fed의 인상을 따르지만 가이드라인은 따르지 않을 것으로 예상한다고 보도했다. 모닝스타는 ECB의 금리 결정이 12월 17일에 있을 것이라며 정책 경로를 좌우할 것이라고 밝혔다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "WSJ",
+          "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+          "publishedAt": "2026-12-14T07:20:00.000Z"
+        },
+        {
+          "outlet": "Morningstar",
+          "title": "ECB Rate Decision: What to Expect on Dec. 17",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+          "publishedAt": "2026-12-14T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "u-1797213180000-39d8",
+      "at": "2026-12-14T01:53:00.000Z",
+      "kind": "result",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "Euro rises on prospects of ECB rate hike",
+          "body": "www.tmgm.com reports euro rises on prospects of an ECB rate hike. TradingView notes Fed could pause or cut rates in 2027 as Kashkari warns inflation is way too high."
+        },
+        "fr": {
+          "headline": "L'euro en hausse sur les perspectives de hausse des taux de l'ECB",
+          "body": "Selon www.tmgm.com, l'euro progresse sur les perspectives d'une hausse des taux de l'ECB. TradingView note que la Fed pourrait suspendre ou couper ses taux en 2027, alors que Kashkari prévient que l'inflation est trop élevée."
+        },
+        "it": {
+          "headline": "L'euro sale sulle prospettive di un aumento dei tassi della Bce",
+          "body": "Secondo www.tmgm.com, l'euro sale sulle prospettive di un aumento dei tassi della Bce. TradingView nota che la Fed potrebbe fermare o tagliare i tassi nel 2027, mentre Kashkari avverte che l'inflazione è molto alta."
+        },
+        "es": {
+          "headline": "El euro sube por perspectivas de subida de tipos del BCE",
+          "body": "www.tmgm.com informa que el euro sube por perspectivas de una subida de tipos del BCE. TradingView señala que la Fed podría pausar o recortar tipos en 2027, mientras Kashkari advierte que la inflación está muy alta."
+        },
+        "de": {
+          "headline": "Euro steigt auf Prospects eines ECB-Zinsentscheids",
+          "body": "www.tmgm.com berichtet, dass der Euro auf Prospects eines ECB-Zinsentscheids steigt. TradingView vermerkt, dass die Fed 2027 Zinsen pausieren oder senken könnte, während Kashkari warnt, die Inflation sei viel zu hoch."
+        },
+        "pt": {
+          "headline": "Euro sobe com perspectivas de subida de taxa do BCE",
+          "body": "www.tmgm.com refere que euro sobe com perspectivas de subida de taxa do BCE. TradingView nota que a Fed poderia pausar ou cortar taxas em 2027, enquanto Kashkari alerta que a inflação está muito alta."
+        },
+        "zh": {
+          "headline": "欧元因欧洲央行加息预期而上涨",
+          "body": "www.tmgm.com报道欧元因欧洲央行加息预期而上涨。 TradingView 指出，2027年美联储可能暂停或降息，因为卡什卡里警告通胀过高。"
+        },
+        "ja": {
+          "headline": "ECB利上げ見通しでユーロ高",
+          "body": "www.tmgm.comはECB利上げの可能性でユーロが上昇していると報じている。トレーディングビューはカシュカリ氏がインフレは依然として高すぎると警告し、2027年にFRBが利下げまたは利下げを停止する可能性があると指摘している。"
+        },
+        "ko": {
+          "headline": "ECB 금리 인상 전망에 유로 상승",
+          "body": "www.tmgm.com은 ECB 금리 인상 전망에 유로가 상승했다고 보도했다. 트레이딩뷰는 카슈카리 연준 위원장이 인플레이션이 너무 높다며 2027년까지 연준이 금리를 동결하거나 인하할 수 있다고 지적했다."
+        }
+      },
+      "sources": [
+        {
+          "outlet": "www.tmgm.com",
+          "title": "Euro rises on prospects of an ECB rate hike",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWExMZW5icjA3aXZkV2k2OTFxd0NmTFRjbXlNTG1KWU5WejlSVzUyN0VleWFSRzZkalZtbHVXbXFraDcycWRQTXh5cF85OWpMaUxvNldCaFhQRmx3SHlRTTZIN3dXNk1LYWlwWURzQTBmM0hobUNSb0RvSEpKNVhHSkk1eEw3QU5YYmFBZU9KNWVpVXZQa2JicnZIVkRyZXNuVElWR2tXY05oR3pG?oc=5",
+          "publishedAt": "2026-12-14T01:37:56.000Z"
+        },
+        {
+          "outlet": "TradingView",
+          "title": "Fed Could Pause Or Even Cut Rates In 2027, Says Gary Black As Neel Kashkari Warns Inflation Is ‘Way Too High’",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaGl3NXc2eUdBMFE4STdmSXRRd3VCam81WS0xMTJRZ3ZkUDVLNzZCWUwwRV9RRGtYallVWEZMUHVOMXo5eFFGOVZQZVF1UmwzZ1FWbkhuREc4Ums3b0kzaVBldE5lSFVTZWp5RzE0OW9ENk5fWTEtRWJxMVJ3Z3FMaXV4WExCNGZPX3NQbjkxZjBkTDFRWl9MVDhJZmFCVFh2MHVTSlZ3NVBja3F4aWN1ZkxsRTZpaXB4elBBVHAwNTlnZF8zVkJwMDFXYzZsZEMwaHRFWEZYMmxEQWlmUEV4bGRKZl91bWgyVjUzVFhpOVFXN29IVFkyZ0JvTQ?oc=5",
+          "publishedAt": "2026-12-14T01:53:00.000Z"
+        }
+      ]
+    },
     {
       "at": "2026-12-13T15:56:00.000Z",
       "id": "u-1797177360000-k8i5",
@@ -252,197 +548,19 @@
     "https://www.kyivpost.com/post/92831",
     "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXk1cVVNQXBlaFVoYVJZM3lwN3VnSVVObnVFSW9kQ2JlTTYxZm10M1R5d0pVLUx3RVNYUFBlYUJzWjJYMHN2aGpCUzBPZzdvb0ZYelh2a0x0REswYnFCUWoyN1VpcmN3cTNQZ2d3SURNc2poTDVyNi00bVM1bGxWRmFwNDlWVjBibUY2bWtCamJIak53M1loRWE4ZTNVNXRZNU15M1BfOTlaOWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXk1cVVNQXBlaFVoYVJZM3lwN3VnSVVObnVFSW9kQ2JlTTYxZm10M1R5d0pVLUx3RVNYUFBlYUJzWjJYMHN2aGpCUzBPZzdvb0ZYelh2a0x0REswYnFCUWoyN1VpcmN3cTNQZ2d3SURNc2poTDVyNi00bVM1bGxWRmFwNDlWVjBibUY2bWtCamJIak53M1loRWE4ZTNVNXRZNU15M1BfOTlaOWc?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXNUZHNrX1FHTmJXRW96NWhuUXQxeTRuMzRQM19JRUgzS2lRSG9IRk9yZHhKRTRVR0k3REFmTzFXanBCVTFiZjVScXBPcVFNT1hrZ2F4X0hIaUxmakp5emdFLW43R05QbVdpZjR3My13UHBBQWhzODEtTVh3RlRFdURtUDRsUjh2ZHNpRGo3SFBWdml0LWR0cXRobkk2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaGl3NXc2eUdBMFE4STdmSXRRd3VCam81WS0xMTJRZ3ZkUDVLNzZCWUwwRV9RRGtYallVWEZMUHVOMXo5eFFGOVZQZVF1UmwzZ1FWbkhuREc4Ums3b0kzaVBldE5lSFVTZWp5RzE0OW9ENk5fWTEtRWJxMVJ3Z3FMaXV4WExCNGZPX3NQbjkxZjBkTDFRWl9MVDhJZmFCVFh2MHVTSlZ3NVBja3F4aWN1ZkxsRTZpaXB4elBBVHAwNTlnZF8zVkJwMDFXYzZsZEMwaHRFWEZYMmxEQWlmUEV4bGRKZl91bWgyVjUzVFhpOVFXN29IVFkyZ0JvTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWExMZW5icjA3aXZkV2k2OTFxd0NmTFRjbXlNTG1KWU5WejlSVzUyN0VleWFSRzZkalZtbHVXbXFraDcycWRQTXh5cF85OWpMaUxvNldCaFhQRmx3SHlRTTZIN3dXNk1LYWlwWURzQTBmM0hobUNSb0RvSEpKNVhHSkk1eEw3QU5YYmFBZU9KNWVpVXZQa2JicnZIVkRyZXNuVElWR2tXY05oR3pG?oc=5"
   ],
   "startedAt": "2026-12-13T15:13:25.214Z",
-  "updatedAt": "2026-12-13T16:16:04.544Z",
-  "importance": 4,
+  "updatedAt": "2026-12-14T07:35:50.678Z",
+  "importance": 5,
   "wantsStats": true,
   "articleSlug": null,
-  "sourceCount": 5,
-  "seenHeadlines": [
-    "ECB expected to raise rates again amid inflation concerns"
-  ],
-  "stats": {
-    "label": "Central bank rate hikes 2026",
-    "note": "Rate decisions by major central banks in 2026",
-    "unit": "%",
-    "max": 100,
-    "asOf": "2026-12-31T23:59:59.000Z",
-    "updatedAt": "2026-12-13T16:24:05.435Z",
-    "source": {
-      "outlet": "Bloomberg",
-      "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-      "publishedAt": "2026-12-13T14:15:15.000Z",
-      "trusted": true
-    },
-    "sourceCount": 1,
-    "rows": [
-      {
-        "key": "ecb-rate-hike-probability",
-        "label": "ECB rate hike probability",
-        "value": 78,
-        "change": null,
-        "locales": {
-          "it": {
-            "label": "Probabilità di aumento dei tassi BCE"
-          },
-          "es": {
-            "label": "Probabilidad de subida de tipos del BCE"
-          },
-          "de": {
-            "label": "Wahrscheinlichkeit für Leitzinserhöhung der EZB"
-          },
-          "zh": {
-            "label": "欧洲央行加息概率"
-          },
-          "pt": {
-            "label": "Probabilidade de subida das taxas de juro do BCE"
-          },
-          "ko": {
-            "label": "유럽중앙은행 금리 인상 가능성"
-          },
-          "fr": {
-            "label": "Probabilité de hausse des taux de la BCE"
-          },
-          "ja": {
-            "label": "ECBの利上げ確率"
-          }
-        }
-      },
-      {
-        "key": "boe-rate-hike-probability",
-        "label": "BOE rate hike probability",
-        "value": 65,
-        "change": null,
-        "locales": {
-          "it": {
-            "label": "Probabilità di aumento dei tassi BoE"
-          },
-          "es": {
-            "label": "Probabilidad de subida de tipos del BOE"
-          },
-          "de": {
-            "label": "Wahrscheinlichkeit für Leitzinserhöhung der BoE"
-          },
-          "zh": {
-            "label": "英国央行加息概率"
-          },
-          "pt": {
-            "label": "Probabilidade de subida das taxas de juro do Banco de Inglaterra"
-          },
-          "ko": {
-            "label": "영란은행 금리 인상 가능성"
-          },
-          "fr": {
-            "label": "Probabilité de hausse des taux de la BoE"
-          },
-          "ja": {
-            "label": "BOEの利上げ確率"
-          }
-        }
-      },
-      {
-        "key": "boj-rate-hike-probability",
-        "label": "BOJ rate hike probability",
-        "value": 42,
-        "change": null,
-        "locales": {
-          "it": {
-            "label": "Probabilità di aumento dei tassi BoJ"
-          },
-          "es": {
-            "label": "Probabilidad de subida de tipos del BOJ"
-          },
-          "de": {
-            "label": "Wahrscheinlichkeit für Leitzinserhöhung der BoJ"
-          },
-          "zh": {
-            "label": "日本央行加息概率"
-          },
-          "pt": {
-            "label": "Probabilidade de subida das taxas de juro do Banco do Japão"
-          },
-          "ko": {
-            "label": "일본은행 금리 인상 가능성"
-          },
-          "fr": {
-            "label": "Probabilité de hausse des taux de la BoJ"
-          },
-          "ja": {
-            "label": "BOJの利上げ確率"
-          }
-        }
-      },
-      {
-        "key": "fed-rate-decision",
-        "label": "Fed rate decision",
-        "value": 4.25,
-        "change": null,
-        "locales": {
-          "it": {
-            "label": "Decisione sui tassi Fed"
-          },
-          "es": {
-            "label": "Decisión de tipos de la Fed"
-          },
-          "de": {
-            "label": "Leitzinsentscheidung der Fed"
-          },
-          "zh": {
-            "label": "美联储利率决议"
-          },
-          "pt": {
-            "label": "Decisão sobre taxas de juro da Fed"
-          },
-          "ko": {
-            "label": "연준 금리 결정"
-          },
-          "fr": {
-            "label": "Décision de taux de la Fed"
-          },
-          "ja": {
-            "label": "FRBの金利決定"
-          }
-        }
-      }
-    ],
-    "locales": {
-      "de": {
-        "label": "Leitzinserhöhungen 2026",
-        "note": "Leitzinsentscheidungen großer Zentralbanken 2026"
-      },
-      "fr": {
-        "label": "Hausses des taux des banques centrales en 2026",
-        "note": "Décisions de taux des principales banques centrales en 2026"
-      },
-      "es": {
-        "label": "Subidas de tipos del banco central 2026",
-        "note": "Decisiones de tipos por bancos centrales principales en 2026"
-      },
-      "it": {
-        "label": "Aumenti dei tassi della banca centrale 2026",
-        "note": "Decisioni sui tassi delle principali banche centrali nel 2026"
-      },
-      "pt": {
-        "label": "Subidas das taxas de juro dos bancos centrais em 2026",
-        "note": "Decisões sobre taxas de juro dos principais bancos centrais em 2026"
-      },
-      "zh": {
-        "label": "2026年央行加息",
-        "note": "2026年主要央行利率决议"
-      },
-      "ja": {
-        "label": "日銀の政策金利引き上げ 2026年",
-        "note": "2026年の主要中央銀行の金利決定"
-      },
-      "ko": {
-        "label": "2026년 중앙은행 금리 인상",
-        "note": "2026년 주요 중앙은행 금리 결정"
-      }
-    }
-  },
+  "sourceCount": 9,
   "statsHistory": [
     {
       "at": "2026-12-31T23:59:59.000Z",
@@ -465,5 +583,8 @@
         }
       ]
     }
+  ],
+  "seenHeadlines": [
+    "ECB expected to raise rates again amid inflation concerns"
   ]
 }
