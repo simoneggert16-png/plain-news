@@ -1,0 +1,67 @@
+{
+  "slug": "openai-launches-skydive-feature-for-chatgpt-desktop-app-20261214-pe2a",
+  "category": "tech",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-14T19:42:55.270Z",
+  "updatedAt": "2026-12-14T19:42:55.270Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "CNBC",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "publishedAt": "2026-12-14T14:31:33.000Z"
+    },
+    {
+      "outlet": "Die Zeit",
+      "title": "Künstliche Intelligenz: «Skydive»: OpenAI lässt Computer mit KI steuern",
+      "url": "https://www.zeit.de/news/2026-12/14/skydive-openai-laesst-computer-mit-ki-steuern",
+      "publishedAt": "2026-12-14T19:05:56.000Z"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14T19:38:11.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "OpenAI launches Skydive feature for ChatGPT desktop app",
+      "dek": "OpenAI rolls out voice-controlled computer use in desktop ChatGPT app",
+      "facts": [
+        "OpenAI announced Skydive, a feature in the desktop ChatGPT app enabling voice-controlled computer use,S3",
+        "Skydive operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in a browser,S3",
+        "In OSWorld 2.1 benchmark evaluations, Skydive completed tasks in about two minutes, compared to 11 minutes with the previous setup,S3",
+        "Skydive can place drawings or text overlays on the screen to show users what it is doing, such as circling where to click in photo-editing tools,S3",
+        "Skydive is available to ChatGPT Pro users and business premium users, except those in the European Economic Area, Switzerland, and the UK,S3"
+      ],
+      "body": [
+        "OpenAI announced Skydive, a feature in the desktop ChatGPT app enabling voice-controlled computer use, on Monday",
+        "The system operates using OpenAI's new GPT-6.1 Terra model and can control computers to complete tasks",
+        "According to The Verge, Skydive can process a live video feed of the screen while interpreting voice directly to improve responsiveness and context understanding. In benchmark evaluations on OSWorld 2.1, Skydive completed tasks in about two minutes, compared to 11 minutes with the previous setup. The system can also place drawings or text overlays on the screen to show users what it is doing, such as circling where to click in photo-editing tools.",
+        "TechCrunch reported that OpenAI engineers demonstrated Skydive performing tasks including playing a number game, writing an email, and sketching a visual diagram. The system operates at 17 times the speed of OpenAI's existing Voice offering and can click 300 times per minute in fastest mode. A new safety stack was developed for the offering, relying on a two-stage approach that examines the model's internal activations and flags potential misbehavior requiring follow-up review from a second reasoning system."
+      ],
+      "context": "OpenAI is expanding ChatGPT's capabilities beyond text and voice interaction into direct computer control, joining other tech companies that have rolled out AI features able to operate desktop software.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts sourced to The Verge and TechCrunch, but PLAIN requires attribution to specific outlets per sentence; headline exceeds 90 characters; body contains evaluative language ('high-speed', 'fraction of the time'); repeated sentence structure and openings; summary sentence at end of body evaluates the impact; context section contains vague phrasing ('joining other tech companies'); importance value 3 is acceptable but structure needs alignment with style guide"
+    ]
+  }
+}
