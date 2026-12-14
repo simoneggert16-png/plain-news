@@ -1,9 +1,234 @@
 {
+  "meta": {
+    "outlets": [
+      "DW",
+      "Fox News",
+      "Le Monde",
+      "The Kyiv Post"
+    ],
+    "createdBy": "bots/live.mjs",
+    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
   "slug": "merz-xi-ukraine-diplomacy",
-  "status": "live",
-  "category": "world",
-  "importance": 5,
   "topic": "merz-xi ukraine diplomacy",
+  "status": "live",
+  "article": null,
+  "endedAt": null,
+  "locales": {
+    "de": {
+      "dek": "Bundeskanzler Merz bittet chinesischen Präsidenten Xi, bei dem Russland-Ukraine-Krieg zu vermitteln.",
+      "title": "Merz fordert Xi zu Ukraine-Vermittlung auf"
+    },
+    "en": {
+      "dek": "German chancellor urges chinese president to mediate in the russia-ukraine war",
+      "title": "merz-xi ukraine diplomacy"
+    },
+    "es": {
+      "dek": "El canciller alemán insta al presidente chino a mediar en la guerra Rusia-Ucrania",
+      "title": "Merz pide a Xi mediar en la guerra de Rusia contra Ucrania"
+    },
+    "fr": {
+      "dek": "Le chancelier allemand demande au président chinois de médier dans la guerre Russie-Ukraine",
+      "title": "Mérèze-Xi : la diplomatie sur l'Ukraine"
+    },
+    "it": {
+      "dek": "Il cancelliere tedesco invita il presidente cinese a mediare nella guerra Russia-Ucraina",
+      "title": "Merz e la diplomazia con Xi su Ucraina"
+    },
+    "ja": {
+      "dek": "ドイツ首相が中国大統領にロシア・ウクライナ戦争の仲介を要請",
+      "title": "メルツ中露外交"
+    },
+    "ko": {
+      "dek": "독일 총리가 중국 대통령에게 러시아-우크라 전쟁 중재를 요청",
+      "title": "메르츠-시 진 diplomacy"
+    },
+    "pt": {
+      "dek": "Chanceler alemão insta o presidente chinês a mediar na guerra Rússia-Ucrânia",
+      "title": "Merz-Xi diplomacia da Ucrânia"
+    },
+    "zh": {
+      "dek": "德国总理呼吁中国主席在俄乌战争中进行调解",
+      "title": "梅尔兹访华寻求斡旋乌克兰危机"
+    }
+  },
+  "updates": [
+    {
+      "id": "u-1797236036000-wscu",
+      "at": "2026-12-14T08:13:56.000Z",
+      "kind": "reaction",
+      "importance": 3,
+      "locales": {
+        "en": {
+          "headline": "British PM Burnham accuses Russia of June cyberattack on energy sector",
+          "body": "Prime Minister Burnham accused Russia of staging a cyberattack targeting the UK's energy sector in June, stating Russian aggression does not stop at Ukraine's borders. He also vowed to call out Putin if he joins G20 via video, according to BBC and France 24."
+        },
+        "it": {
+          "headline": "Il premier britannico Burnham accusa la Russia dell'attacco informatico di giugno al settore energetico",
+          "body": "Il primo ministro Burnham ha accusato la Russia di aver organizzato un attacco informatico che ha colpito il settore energetico britannico a giugno, affermando che l'aggressione russa non si ferma ai confini dell'Ucraina. Ha anche promesso di chiamare in causa Putin se partecipa al G20 tramite videoconferenza, secondo BBC e France 24."
+        },
+        "es": {
+          "headline": "El primer ministro Burnham acusa a Rusia de un ciberataque en junio al sector energético",
+          "body": "El primer ministro Burnham acusó a Rusia de estar detrás de un ciberataque que atacó al sector energético del Reino Unido en junio, afirmando que la agresión rusa no se detiene en las fronteras de Ucrania. También prometió denunciar a Putin si se une al G20 por videoconferencia, según BBC y France 24."
+        },
+        "fr": {
+          "headline": "Le Premier ministre Burnham accuse la Russie d'une cyberattaque sur le secteur énergétique en juin",
+          "body": "Le Premier ministre Burnham accuse la Russie d'avoir orchestré une cyberattaque visant le secteur énergétique britannique en juin, affirmant que l'agressivité russe ne s'arrête pas aux frontières de l'Ukraine. Il a également déclaré qu'il dénoncerait Poutine s'il participait au G20 par visioconférence, selon la BBC et France 24."
+        },
+        "de": {
+          "headline": "Bundeskanzler Burnham beschuldigt Russland von Cyberangriff auf Energiesektor im Juni",
+          "body": "Bundeskanzler Burnham beschuldigte Russland, im Juni einen Cyberangriff auf den Energiesektor des Vereinigten Königreichs verübt zu haben und erklärte, russische Aggression höre nicht an der Grenze der Ukraine auf. Er schwor zudem, Putin konfrontieren zu wollen, falls dieser per Videolink an einer G20-Sitzung teilnimmt, wie BBC und France 24 berichteten."
+        },
+        "zh": {
+          "headline": "首相伯恩汉姆指责俄罗斯6月份对能源部门发动网络攻击",
+          "body": "首相伯恩汉姆指责俄罗斯在6月份对英国能源部门发动网络攻击，称俄罗斯的侵略行为不止于乌克兰边境。他还誓言如果普京通过视频方式参加G20峰会，他将当面指出普京，据BBC和法新社报道。"
+        },
+        "pt": {
+          "headline": "Primeiro-ministro Burnham acusa Rússia de ataque cibernético em junho ao setor energético",
+          "body": "O primeiro-ministro Burnham acusou a Rússia de ter protagonizado um ataque cibernético que visou o setor energético do Reino Unido em junho, afirmando que a agressão russa não se limita às fronteiras da Ucrânia. Prometeu também chamar Putin se este ingressar no G20 via videoconferência, segundo a BBC e a France 24."
+        },
+        "ko": {
+          "headline": "버닝엄 영국 총리, 러시아의 6월 에너지 부문 사이버 공격 비난",
+          "body": "버닝엄 영국 총리는 6월 영국 에너지 부문을 겨냥한 사이버 공격을 러시아가 저질렀다고 비난하며, 러시아의 공격이 우크라이나 국경을 넘어선다고 말했다. 그는 푸틴이 G20 화상 회의에 참석할 경우 규탄하겠다고 다짐했다. BBC와 프랑스 24 보도에 따르면."
+        },
+        "ja": {
+          "headline": "首相バーンアム、ロシアの6月エネルギーセクター攻撃を非難",
+          "body": "首相バーンアムは6月、英国のエネルギーセクターを標的にしたサイバー攻撃をロシアが実行したと非難し、ロシアの攻撃はウクライナの国境を超えないと述べた。G20ビデオ会合へのプーチン参加時には毅然と批判すると表明した。BBCとフランス24によると。"
+        }
+      },
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T08:13:56.000Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "UK accuses Russia of June cyberattack on British energy sector",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "publishedAt": "2026-12-14T08:05:14.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T03:41:02.000Z",
+      "id": "u-1797219662000-yime",
+      "kind": "reaction",
+      "locales": {
+        "de": {
+          "body": "Britischer Premierminister Andy Burnham plant, im Raum zu bleiben und Russlands Ukraine-Invasion zu thematisieren, während Wladimir Putin dem G20-Gipfel per Videolink beiwohnen und stattdessen den Außenminister Sergei Lavrov entsendet.",
+          "headline": "Britischer Premier kündigt Putin-Abfrage zur Ukraine an"
+        },
+        "en": {
+          "body": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely, sending Foreign Minister Sergei Lavrov instead.",
+          "headline": "British PM vows to call out Putin on Ukraine"
+        },
+        "es": {
+          "body": "El primer ministro británico Andy Burnham se mantendrá en la sala para denunciar la invasión rusa de Ucrania mientras Vladimir Putin se une al summit del G20 de forma remota, enviando al ministro de Exteriores, Serguéi Lavrov, en su lugar.",
+          "headline": "El primer ministro británico promete encarar a Putin sobre Ucrania"
+        },
+        "fr": {
+          "body": "Le Premier ministre britannique Andy Burnham prévoit de rester dans la salle et de confronter l'invasion russe de l'Ukraine alors que Vladimir Poutine doit rejoindre le sommet du G20 à distance, envoyant le ministre des Affaires étrangères Sergueï Lavrov à sa place.",
+          "headline": "Le Premier ministre britannique promet de confronter Poutine sur l'Ukraine"
+        },
+        "it": {
+          "body": "Il primo ministro britannico Andy Burnham intende rimanere in aula e chiamare in causa l'invasione russa dell'Ucraina, mentre Vladimir Putin è atteso al G20 in collegamento remoto, con l'invio del ministro degli Esteri Sergei Lavrov.",
+          "headline": "Il primo ministro britannico promette di chiamare Putin sull'Ucraina"
+        },
+        "ja": {
+          "body": "英国のアンディ・バーナム首相は、ウラジーミル・プーチン氏がG20サミットにリモートで参加し、セルゲイ・ラブロフ外相を派遣する予定となる中、会議場に残りロシアのウクライナ侵攻を非難する意向だ。",
+          "headline": "英首相、ウクライナ問題でプーチン氏を非難へ"
+        },
+        "ko": {
+          "body": "영국 총리 앤디 버넘은 블라디미르 푸틴이 G20 정상회의에 원격으로 참석하고 세르게이 라브로프 외무장관을 대신 보낄 예정인 가운데, 회의에 남아 러시아의 우크라이나 침공을 공개 비판할 계획이다.",
+          "headline": "영국 총리, 우크라이나 문제로 푸틴 공개 비판할 것"
+        },
+        "pt": {
+          "body": "O primeiro-ministro britânico Andy Burnham planeia permanecer na sala e denunciar a invasão da Ucrânia pela Rússia, enquanto Vladimir Putin deverá participar na cimeira do G20 à distância, enviando em seu lugar o Ministro dos Negócios Estrangeiros Sergei Lavrov.",
+          "headline": "Primeiro-ministro britânico promete denunciar Putin sobre a Ucrânia"
+        },
+        "zh": {
+          "body": "英国首相安迪·伯纳姆计划留在会场，公开谴责俄罗斯对乌克兰的入侵；弗拉基米尔·普京将远程出席G20峰会，改派外交部长谢尔盖·拉夫罗夫代为参加。",
+          "headline": "英国首相承诺就乌克兰问题质问普京"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
+          "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
+          "outlet": "The Hindu",
+          "publishedAt": "2026-12-14T03:41:02.000Z"
+        },
+        {
+          "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+          "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+          "outlet": "Fox News",
+          "publishedAt": "2026-12-14T02:56:14.000Z"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "at": "2026-12-14T07:32:00.000Z",
+      "id": "u-1797233520000-xqcg",
+      "kind": "result",
+      "locales": {
+        "de": {
+          "body": "Vor dem G20-Gipfel bat der deutsche Bundeskanzler den chinesischen Präsidenten, Einfluss auf Moskau bezüglich des Ukraine-Krieges zu nehmen. Laut DW und SRF",
+          "headline": "Merz fordert Xi auf, Russland bei Ukraine zu beeinflussen"
+        },
+        "en": {
+          "body": "Ahead of the G20 summit, the German chancellor called on the Chinese president to use his influence over Moscow regarding the Ukraine invasion. According to DW and SRF",
+          "headline": "Merz urges Xi to influence Russia on Ukraine"
+        },
+        "es": {
+          "body": "Previo al summit del G20, el canciller alemán instó al presidente chino a usar su influencia sobre Moscú respecto a la invasión de Ucrania. Según DW y SRF",
+          "headline": "Merz insta a Xi que influya en Rusia sobre Ucrania"
+        },
+        "fr": {
+          "body": "Avant le sommet du G20, le chancelier allemand a appelé le président chinois à utiliser son influence sur Moscou concernant l'invasion de l'Ukraine. Selon DW et SRF",
+          "headline": "Merz appelle Xi d'influencer la Russie sur l'Ukraine"
+        },
+        "it": {
+          "body": "In vista del summit del G20, il cancelliere tedesco ha chiesto al presidente cinese di utilizzare la propria influenza su Mosca in merito all'invasione dell'Ucraina. Secondo DW e SRF",
+          "headline": "Merz invita Xi a influenzare la Russia sull'Ucraina"
+        },
+        "ja": {
+          "body": "G20サミットを前に、メルツ首相は習近平国家主席に対し、モスクワに対する影響力を活用しウクライナ侵攻に関する問題を解決するよう要請した。DWとSRFによると",
+          "headline": "メルツ、ウクライナ問題でロシア影響力を持つ習近平に影響を働かせるよう要請"
+        },
+        "ko": {
+          "body": "G20 정상회의를 앞두고, 독일 총리가 중국 대통령에게 모스크바가 우크라이나 침공에 관여하도록 자신의 영향력을 행사해 줄 것을 요청했다는 DW와 SRF의 보도",
+          "headline": "메르스가 시진핑에게 우크라이나 문제 러시아 영향력을 행사하도록 촉구"
+        },
+        "pt": {
+          "body": "Antes da cimeira do G20, o chanceler alemão apelou ao presidente chinês que use a sua influência sobre Moscovo relativamente à invasão da Ucrânia. Segundo DW e SRF",
+          "headline": "Merz insta Xi para influenciar Rússia sobre Ucrânia"
+        },
+        "zh": {
+          "body": "在二十国集团峰会前，德国总理呼吁中国总统利用其对莫斯科的影响力，就乌克兰问题展开入侵。据DW和SRF报道",
+          "headline": "梅尔兹请求习近平影响俄罗斯关于乌克兰"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf",
+          "title": "Germany news: Merz calls on Xi to help end Ukraine conflict",
+          "outlet": "DW",
+          "publishedAt": "2026-12-14T07:32:00.000Z"
+        },
+        {
+          "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-europaeer-wollen-putin-bei-g20-gipfel-die-stirn-bieten",
+          "title": "Krieg in der Ukraine – Europäer wollen Putin bei G20-Gipfel die Stirn bieten",
+          "outlet": "SRF",
+          "publishedAt": "2026-12-14T06:03:49.000Z"
+        }
+      ],
+      "importance": 3
+    }
+  ],
+  "category": "world",
   "keywords": [
     "merz",
     "ukraine",
@@ -15,130 +240,6 @@
     "russia",
     "g20",
     "putin"
-  ],
-  "startedAt": "2026-12-14T08:02:42.980Z",
-  "endedAt": null,
-  "updatedAt": "2026-12-14T08:04:05.726Z",
-  "articleSlug": null,
-  "sourceCount": 4,
-  "wantsStats": false,
-  "updates": [
-    {
-      "id": "u-1797219662000-yime",
-      "at": "2026-12-14T03:41:02.000Z",
-      "kind": "reaction",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "British PM vows to call out Putin on Ukraine",
-          "body": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely, sending Foreign Minister Sergei Lavrov instead."
-        },
-        "de": {
-          "headline": "Britischer Premier kündigt Putin-Abfrage zur Ukraine an",
-          "body": "Britischer Premierminister Andy Burnham plant, im Raum zu bleiben und Russlands Ukraine-Invasion zu thematisieren, während Wladimir Putin dem G20-Gipfel per Videolink beiwohnen und stattdessen den Außenminister Sergei Lavrov entsendet."
-        },
-        "es": {
-          "headline": "El primer ministro británico promete encarar a Putin sobre Ucrania",
-          "body": "El primer ministro británico Andy Burnham se mantendrá en la sala para denunciar la invasión rusa de Ucrania mientras Vladimir Putin se une al summit del G20 de forma remota, enviando al ministro de Exteriores, Serguéi Lavrov, en su lugar."
-        },
-        "it": {
-          "headline": "Il primo ministro britannico promette di chiamare Putin sull'Ucraina",
-          "body": "Il primo ministro britannico Andy Burnham intende rimanere in aula e chiamare in causa l'invasione russa dell'Ucraina, mentre Vladimir Putin è atteso al G20 in collegamento remoto, con l'invio del ministro degli Esteri Sergei Lavrov."
-        },
-        "fr": {
-          "headline": "Le Premier ministre britannique promet de confronter Poutine sur l'Ukraine",
-          "body": "Le Premier ministre britannique Andy Burnham prévoit de rester dans la salle et de confronter l'invasion russe de l'Ukraine alors que Vladimir Poutine doit rejoindre le sommet du G20 à distance, envoyant le ministre des Affaires étrangères Sergueï Lavrov à sa place."
-        },
-        "ja": {
-          "headline": "英首相、ウクライナ問題でプーチン氏を非難へ",
-          "body": "英国のアンディ・バーナム首相は、ウラジーミル・プーチン氏がG20サミットにリモートで参加し、セルゲイ・ラブロフ外相を派遣する予定となる中、会議場に残りロシアのウクライナ侵攻を非難する意向だ。"
-        },
-        "pt": {
-          "headline": "Primeiro-ministro britânico promete denunciar Putin sobre a Ucrânia",
-          "body": "O primeiro-ministro britânico Andy Burnham planeia permanecer na sala e denunciar a invasão da Ucrânia pela Rússia, enquanto Vladimir Putin deverá participar na cimeira do G20 à distância, enviando em seu lugar o Ministro dos Negócios Estrangeiros Sergei Lavrov."
-        },
-        "zh": {
-          "headline": "英国首相承诺就乌克兰问题质问普京",
-          "body": "英国首相安迪·伯纳姆计划留在会场，公开谴责俄罗斯对乌克兰的入侵；弗拉基米尔·普京将远程出席G20峰会，改派外交部长谢尔盖·拉夫罗夫代为参加。"
-        },
-        "ko": {
-          "headline": "영국 총리, 우크라이나 문제로 푸틴 공개 비판할 것",
-          "body": "영국 총리 앤디 버넘은 블라디미르 푸틴이 G20 정상회의에 원격으로 참석하고 세르게이 라브로프 외무장관을 대신 보낄 예정인 가운데, 회의에 남아 러시아의 우크라이나 침공을 공개 비판할 계획이다."
-        }
-      },
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
-          "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
-          "publishedAt": "2026-12-14T03:41:02.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-          "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-          "publishedAt": "2026-12-14T02:56:14.000Z"
-        }
-      ]
-    },
-    {
-      "id": "u-1797233520000-xqcg",
-      "at": "2026-12-14T07:32:00.000Z",
-      "kind": "result",
-      "importance": 3,
-      "locales": {
-        "en": {
-          "headline": "Merz urges Xi to influence Russia on Ukraine",
-          "body": "Ahead of the G20 summit, the German chancellor called on the Chinese president to use his influence over Moscow regarding the Ukraine invasion. According to DW and SRF"
-        },
-        "fr": {
-          "headline": "Merz appelle Xi d'influencer la Russie sur l'Ukraine",
-          "body": "Avant le sommet du G20, le chancelier allemand a appelé le président chinois à utiliser son influence sur Moscou concernant l'invasion de l'Ukraine. Selon DW et SRF"
-        },
-        "de": {
-          "headline": "Merz fordert Xi auf, Russland bei Ukraine zu beeinflussen",
-          "body": "Vor dem G20-Gipfel bat der deutsche Bundeskanzler den chinesischen Präsidenten, Einfluss auf Moskau bezüglich des Ukraine-Krieges zu nehmen. Laut DW und SRF"
-        },
-        "es": {
-          "headline": "Merz insta a Xi que influya en Rusia sobre Ucrania",
-          "body": "Previo al summit del G20, el canciller alemán instó al presidente chino a usar su influencia sobre Moscú respecto a la invasión de Ucrania. Según DW y SRF"
-        },
-        "it": {
-          "headline": "Merz invita Xi a influenzare la Russia sull'Ucraina",
-          "body": "In vista del summit del G20, il cancelliere tedesco ha chiesto al presidente cinese di utilizzare la propria influenza su Mosca in merito all'invasione dell'Ucraina. Secondo DW e SRF"
-        },
-        "zh": {
-          "headline": "梅尔兹请求习近平影响俄罗斯关于乌克兰",
-          "body": "在二十国集团峰会前，德国总理呼吁中国总统利用其对莫斯科的影响力，就乌克兰问题展开入侵。据DW和SRF报道"
-        },
-        "pt": {
-          "headline": "Merz insta Xi para influenciar Rússia sobre Ucrânia",
-          "body": "Antes da cimeira do G20, o chanceler alemão apelou ao presidente chinês que use a sua influência sobre Moscovo relativamente à invasão da Ucrânia. Segundo DW e SRF"
-        },
-        "ko": {
-          "headline": "메르스가 시진핑에게 우크라이나 문제 러시아 영향력을 행사하도록 촉구",
-          "body": "G20 정상회의를 앞두고, 독일 총리가 중국 대통령에게 모스크바가 우크라이나 침공에 관여하도록 자신의 영향력을 행사해 줄 것을 요청했다는 DW와 SRF의 보도"
-        },
-        "ja": {
-          "headline": "メルツ、ウクライナ問題でロシア影響力を持つ習近平に影響を働かせるよう要請",
-          "body": "G20サミットを前に、メルツ首相は習近平国家主席に対し、モスクワに対する影響力を活用しウクライナ侵攻に関する問題を解決するよう要請した。DWとSRFによると"
-        }
-      },
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "Germany news: Merz calls on Xi to help end Ukraine conflict",
-          "url": "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-14T07:32:00.000Z"
-        },
-        {
-          "outlet": "SRF",
-          "title": "Krieg in der Ukraine – Europäer wollen Putin bei G20-Gipfel die Stirn bieten",
-          "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-europaeer-wollen-putin-bei-g20-gipfel-die-stirn-bieten",
-          "publishedAt": "2026-12-14T06:03:49.000Z"
-        }
-      ]
-    }
   ],
   "seenUrls": [
     "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
@@ -218,59 +319,22 @@
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNk5Ca3BXbk16aktIZGtmZU5Qb0dNazFGamc0N1U3UkJNY0RZMy0xNnlHZUI2dmJadHUtVTYtTE1DUWhEVmdKSTM4MllTS1pMWHpWZG0zTWFCYU51amR4bTFFZjc1MVptbjYzSF82dWVmTE5QXzRlTk41enYzdHhSRVRheWFfTmd2WHV4Xw?oc=5",
     "https://www.kyivpost.com/post/92853",
     "https://www.kyivpost.com/post/92852",
-    "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html"
+    "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+    "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+    "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-merz-bittet-xi-einfluss-in-moskau-zu-nehmen-faz-110683325.html",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEl6cjBQU0lMNjhQNkxkZ2I3SmJMU25xdUpQVDRaVWh6QTZuX2tINm96OHc3bnluY2EwR0RKTmt1MWt0SnNILVNlYUoySGhtX3BiQ1JGcFowUThQVVlHcm4xQ3JZZ2lSN1EwbldDUUIxb2wtS3dGMFhrLTNTa29ISWxfd1R3SDlzZFBRaFgxSWhxNG9iZmVZdjdNU2FsQTVWVS1naGszSFl3SHFDYTBKSVdWa0UtV0x2eHYxNVJIWmo4amhkVVVxM9IByAFBVV95cUxPdWZMekxzRWtHVks0TXpuWjFsNnVuZUtKbTM2NmtLWC1vTEt1WTltdjJ5YzJtem9DX3d0eWREbmdkUVM2SnhjY3BUY1JqNGtjOFhyVUpSSDM0U2lqcXpzWS1sd09pa3hZc1VINi1pTlhVbTU1YkFRblFfaXlfWmNrdFZ1Q0QtN0dDQy11TE9DTERRb3EzcWVPUy1xcVA1RWRlczA1cUJHN3Fod192Njd2TEFfSUtwWmN5WFE1YmY5QXY0eTBwbmh4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT0M0b1BzMS04cFM2Mlk3R3RsUU5hYkoxTXBJNTFWajVaQVc0c2tJOTBWbVJtZHhkbXozVmRfM0JNRWVteE1RaUt5bWxmcGZ3UmNEU1RvbFVVQV9iVm9yTkRXcGttamVqT3NaU2xlRFY3OWZBNXhMSVBUSlJpbmRLdmFLZUdYVjU0REpzQ0RIV1I0U2ZXOUFaWl9hdW5adU9DT3NBMklKSkMtcFdINnloZ3NfY25Jb1d2YmhTVkFISkNZa0pNV0g0ZmhSZ3RqNTkyTkNxYnhDdWp6YU9aMVFGRTluTTZRTjRpbmtTQlAyclFPamlfVFE?oc=5"
   ],
+  "startedAt": "2026-12-14T08:02:42.980Z",
+  "updatedAt": "2026-12-14T08:22:46.576Z",
+  "importance": 5,
+  "wantsStats": false,
+  "articleSlug": null,
+  "sourceCount": 6,
   "seenHeadlines": [
+    "Merz urges Xi to influence Russia on Ukraine ahead of G20 summit",
     "Modi meets Merz on G20 sidelines",
     "EU urges China to support credible Ukraine peace path"
-  ],
-  "locales": {
-    "en": {
-      "title": "merz-xi ukraine diplomacy",
-      "dek": "German chancellor urges chinese president to mediate in the russia-ukraine war"
-    },
-    "fr": {
-      "title": "Mérèze-Xi : la diplomatie sur l'Ukraine",
-      "dek": "Le chancelier allemand demande au président chinois de médier dans la guerre Russie-Ukraine"
-    },
-    "es": {
-      "title": "Merz pide a Xi mediar en la guerra de Rusia contra Ucrania",
-      "dek": "El canciller alemán insta al presidente chino a mediar en la guerra Rusia-Ucrania"
-    },
-    "de": {
-      "title": "Merz fordert Xi zu Ukraine-Vermittlung auf",
-      "dek": "Bundeskanzler Merz bittet chinesischen Präsidenten Xi, bei dem Russland-Ukraine-Krieg zu vermitteln."
-    },
-    "it": {
-      "title": "Merz e la diplomazia con Xi su Ucraina",
-      "dek": "Il cancelliere tedesco invita il presidente cinese a mediare nella guerra Russia-Ucraina"
-    },
-    "zh": {
-      "title": "梅尔兹访华寻求斡旋乌克兰危机",
-      "dek": "德国总理呼吁中国主席在俄乌战争中进行调解"
-    },
-    "pt": {
-      "title": "Merz-Xi diplomacia da Ucrânia",
-      "dek": "Chanceler alemão insta o presidente chinês a mediar na guerra Rússia-Ucrânia"
-    },
-    "ja": {
-      "title": "メルツ中露外交",
-      "dek": "ドイツ首相が中国大統領にロシア・ウクライナ戦争の仲介を要請"
-    },
-    "ko": {
-      "title": "메르츠-시 진 diplomacy",
-      "dek": "독일 총리가 중국 대통령에게 러시아-우크라 전쟁 중재를 요청"
-    }
-  },
-  "article": null,
-  "meta": {
-    "createdBy": "bots/live.mjs",
-    "outlets": [
-      "DW",
-      "Fox News",
-      "Le Monde",
-      "The Kyiv Post"
-    ],
-    "lastUpdateModel": "nvidia/nemotron-3.5-lightning-30b-a3b"
-  }
+  ]
 }
