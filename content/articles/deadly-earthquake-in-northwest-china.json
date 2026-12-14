@@ -6,25 +6,14 @@
   "video": null,
   "importance": 5,
   "publishedAt": "2026-12-14T07:32:46.980Z",
-  "updatedAt": "2026-12-14T07:34:55.673Z",
+  "updatedAt": "2026-12-14T08:33:15.290Z",
   "sourcePolicy": "two-source",
   "live": true,
   "liveSlug": "deadly-earthquake-in-northwest-china",
   "stats": {
-    "label": "Casualty count",
-    "note": "Confirmed deaths and injuries from the earthquake",
-    "unit": "people",
     "max": null,
     "asOf": "2026-12-14T14:30:00.000Z",
-    "updatedAt": "2026-12-14T07:32:48.484Z",
-    "source": {
-      "outlet": "Reuters",
-      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-      "publishedAt": "2026-12-14T05:34:19.000Z",
-      "trusted": true
-    },
-    "sourceCount": 1,
+    "note": "Confirmed deaths and injuries from the earthquake",
     "rows": [
       {
         "key": "deaths",
@@ -32,20 +21,20 @@
         "value": 61,
         "change": null,
         "locales": {
-          "es": {
-            "label": "Muertos"
-          },
-          "it": {
-            "label": "Morti"
-          },
           "de": {
             "label": "Tote"
+          },
+          "es": {
+            "label": "Muertos"
           },
           "fr": {
             "label": "Morts"
           },
-          "zh": {
-            "label": "死亡人数"
+          "it": {
+            "label": "Morti"
+          },
+          "ja": {
+            "label": "死亡者数"
           },
           "ko": {
             "label": "사망자 수"
@@ -53,8 +42,8 @@
           "pt": {
             "label": "Mortes"
           },
-          "ja": {
-            "label": "死亡者数"
+          "zh": {
+            "label": "死亡人数"
           }
         }
       },
@@ -64,20 +53,20 @@
         "value": 121,
         "change": null,
         "locales": {
-          "es": {
-            "label": "Heridos"
-          },
-          "it": {
-            "label": "Feriti"
-          },
           "de": {
             "label": "Verletzte"
+          },
+          "es": {
+            "label": "Heridos"
           },
           "fr": {
             "label": "Blessés"
           },
-          "zh": {
-            "label": "伤者人数"
+          "it": {
+            "label": "Feriti"
+          },
+          "ja": {
+            "label": "負傷者数"
           },
           "ko": {
             "label": "부상자 수"
@@ -85,48 +74,83 @@
           "pt": {
             "label": "Feridos"
           },
-          "ja": {
-            "label": "負傷者数"
+          "zh": {
+            "label": "伤者人数"
           }
         }
       }
     ],
+    "unit": "people",
+    "label": "Casualty count",
+    "source": {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "outlet": "Reuters",
+      "trusted": true,
+      "publishedAt": "2026-12-14T05:34:19.000Z"
+    },
     "locales": {
       "de": {
-        "label": "Opferzahl",
-        "note": "Bestätigte Todes- und Verletztezahl durch das Erdbeben"
-      },
-      "fr": {
-        "label": "Bilan des victimes",
-        "note": "Morts et blessés confirmés suite au séisme"
+        "note": "Bestätigte Todes- und Verletztezahl durch das Erdbeben",
+        "label": "Opferzahl"
       },
       "es": {
-        "label": "Recuento de víctimas",
-        "note": "Muertos y heridos confirmados por el terremoto"
+        "note": "Muertos y heridos confirmados por el terremoto",
+        "label": "Recuento de víctimas"
+      },
+      "fr": {
+        "note": "Morts et blessés confirmés suite au séisme",
+        "label": "Bilan des victimes"
       },
       "it": {
-        "label": "Conteggio delle vittime",
-        "note": "Morti e feriti confermati dal terremoto"
-      },
-      "pt": {
-        "label": "Contagem de vítimas",
-        "note": "Vítimas mortais e feridas confirmadas do terramoto"
-      },
-      "zh": {
-        "label": "伤亡人数",
-        "note": "地震确认的死亡和伤亡人数"
+        "note": "Morti e feriti confermati dal terremoto",
+        "label": "Conteggio delle vittime"
       },
       "ja": {
-        "label": "死者数",
-        "note": "地震による確認された死亡者数と負傷者数"
+        "note": "地震による確認された死亡者数と負傷者数",
+        "label": "死者数"
       },
       "ko": {
-        "label": "인명 피해",
-        "note": "지진으로 인한 확인된 사망 및 부상자 수"
+        "note": "지진으로 인한 확인된 사망 및 부상자 수",
+        "label": "인명 피해"
+      },
+      "pt": {
+        "note": "Vítimas mortais e feridas confirmadas do terramoto",
+        "label": "Contagem de vítimas"
+      },
+      "zh": {
+        "note": "地震确认的死亡和伤亡人数",
+        "label": "伤亡人数"
       }
-    }
+    },
+    "updatedAt": "2026-12-14T07:32:48.484Z",
+    "sourceCount": 1
   },
   "sources": [
+    {
+      "outlet": "ABC7 Los Angeles",
+      "title": "Strong earthquake in northwest China kills at least 61 people",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yNXBCMC1NYVBUOHl0blM3b0NqSUhyUXA3TUtSdFNpWF96SmhOdlAySkNjY2llaUZSREZVVm04WTU3RUhGOUk0ZzhJNzA?oc=5",
+      "publishedAt": "2026-12-14T08:19:03.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "Xi urges ‘every effort’ to save earthquake victims as death toll rises to 61",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEl6cjBQU0lMNjhQNkxkZ2I3SmJMU25xdUpQVDRaVWh6QTZuX2tINm96OHc3bnluY2EwR0RKTmt1MWt0SnNILVNlYUoySGhtX3BiQ1JGcFowUThQVVlHcm4xQ3JZZ2lSN1EwbldDUUIxb2wtS3dGMFhrLTNTa29ISWxfd1R3SDlzZFBRaFgxSWhxNG9iZmVZdjdNU2FsQTVWVS1naGszSFl3SHFDYTBKSVdWa0UtV0x2eHYxNVJIWmo4amhkVVVxM9IByAFBVV95cUxPdWZMekxzRWtHVks0TXpuWjFsNnVuZUtKbTM2NmtLWC1vTEt1WTltdjJ5YzJtem9DX3d0eWREbmdkUVM2SnhjY3BUY1JqNGtjOFhyVUpSSDM0U2lqcXpzWS1sd09pa3hZc1VINi1pTlhVbTU1YkFRblFfaXlfWmNrdFZ1Q0QtN0dDQy11TE9DTERRb3EzcWVPUy1xcVA1RWRlczA1cUJHN3Fod192Njd2TEFfSUtwWmN5WFE1YmY5QXY0eTBwbmh4Zw?oc=5",
+      "publishedAt": "2026-12-14T07:37:58.000Z"
+    },
+    {
+      "outlet": "AP News",
+      "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+      "publishedAt": "2026-12-14T06:58:00.000Z"
+    },
+    {
+      "outlet": "WILX",
+      "title": "China: Rescuers respond after deadly earthquake",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRVppbE1aSkFyS2pGZjMxem1BNm1uN2tiWWZ2Rk1US0RfMlVtX01kcUxJck52dU9qX25ySjZrRnJ1R3NEelpzLVk1RlhNcFNZLWw5VDViNjJzZ3lNTmVEUllZaEVJSk13SEVfaHdjRmtjRXM3VGhNX080cHNYa3FqTHVqUnB3T3d2NFY5SU13?oc=5",
+      "publishedAt": "2026-12-14T06:16:00.000Z"
+    },
     {
       "outlet": "DW",
       "title": "Deadly earthquake jolts northwest China",
@@ -142,15 +166,13 @@
   ],
   "locales": {
     "en": {
-      "title": "Deadly earthquake strikes northwest China, death toll rises to 61",
-      "dek": "Rescuers race against sub-zero temperatures to find survivors after the tremor hit Gansu province on Monday morning.",
+      "title": "Deadly earthquake strikes northwest China, death toll at 61",
+      "dek": "Rescuers race against sub-zero temperatures to find survivors after tremor hit Gansu province on Monday morning.",
       "facts": [
-        "At least 61 people killed in the earthquake in Gansu province",
-        "USGS recorded magnitude 5.4 at 10km depth",
-        "Chinese authorities recorded magnitude 5.8",
-        "Rescue operations ongoing in sub-zero temperatures",
-        "Epicenter located in Gansu province, northwestern China",
-        "Tremor occurred early Monday morning local time"
+        "At least 61 killed in northwest China earthquake",
+        "Magnitude disputed between 5.4 and 5.8",
+        "Rescue operations ongoing in freezing temperatures",
+        "Epicenter located in Gansu province, northwestern China"
       ],
       "body": [
         "A deadly earthquake struck northwest China early Monday morning, killing at least 61 people and injuring many others, according to Chinese authorities and international reports.",
@@ -159,13 +181,44 @@
         "The discrepancy in magnitude readings between USGS and Chinese authorities highlights the challenges in assessing earthquake parameters in real-time, though both agree on the significant impact of the event.",
         "Early reports suggest the earthquake occurred during morning hours when many residents were likely at home, contributing to the casualty count, with rescue operations complicated by weather conditions and remote terrain.",
         "The earthquake has prompted a massive response from emergency services, with reports of sub-zero temperatures adding urgency to search and rescue efforts in the affected zones.",
+        "Chinese President Xi Jinping urged every effort to save victims as the death toll reached 61, according to South China Morning Post.",
         "Context: The earthquake struck Gansu province in northwestern China, a region prone to seismic activity due to its location near tectonic plate boundaries. Both USGS and Chinese geological agencies monitored the event, with the Chinese Earthquake Administration reporting the quake's impact on local communities."
       ],
       "context": "A deadly earthquake struck northwest China early Monday morning, killing at least 61 people and injuring many others, according to Chinese authorities and international reports.",
       "imageCaption": ""
     }
   },
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-14T07:34:55.673Z",
+      "reason": "1 new update(s)",
+      "locales": {
+        "en": {
+          "dek": "Rescuers race against sub-zero temperatures to find survivors after the tremor hit Gansu province on Monday morning.",
+          "body": [
+            "A deadly earthquake struck northwest China early Monday morning, killing at least 61 people and injuring many others, according to Chinese authorities and international reports.",
+            "The tremor hit Gansu province in the northwestern region, with the US Geological Survey recording the quake at a magnitude of 5.4 at a depth of 10km, while Chinese authorities measured it at 5.8.",
+            "Rescue teams are working against sub-zero temperatures to find survivors in the affected areas, with reports indicating significant damage to buildings and infrastructure in the epicenter region.",
+            "The discrepancy in magnitude readings between USGS and Chinese authorities highlights the challenges in assessing earthquake parameters in real-time, though both agree on the significant impact of the event.",
+            "Early reports suggest the earthquake occurred during morning hours when many residents were likely at home, contributing to the casualty count, with rescue operations complicated by weather conditions and remote terrain.",
+            "The earthquake has prompted a massive response from emergency services, with reports of sub-zero temperatures adding urgency to search and rescue efforts in the affected zones.",
+            "Context: The earthquake struck Gansu province in northwestern China, a region prone to seismic activity due to its location near tectonic plate boundaries. Both USGS and Chinese geological agencies monitored the event, with the Chinese Earthquake Administration reporting the quake's impact on local communities."
+          ],
+          "facts": [
+            "At least 61 people killed in the earthquake in Gansu province",
+            "USGS recorded magnitude 5.4 at 10km depth",
+            "Chinese authorities recorded magnitude 5.8",
+            "Rescue operations ongoing in sub-zero temperatures",
+            "Epicenter located in Gansu province, northwestern China",
+            "Tremor occurred early Monday morning local time"
+          ],
+          "title": "Deadly earthquake strikes northwest China, death toll rises to 61",
+          "context": "A deadly earthquake struck northwest China early Monday morning, killing at least 61 people and injuring many others, according to Chinese authorities and international reports.",
+          "imageCaption": ""
+        }
+      }
+    }
+  ],
   "meta": {
     "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
     "editor": null,
