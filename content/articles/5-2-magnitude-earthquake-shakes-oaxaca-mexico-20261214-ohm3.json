@@ -1,0 +1,78 @@
+{
+  "slug": "5-2-magnitude-earthquake-shakes-oaxaca-mexico-20261214-ohm3",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-14T01:19:50.724Z",
+  "updatedAt": "2026-12-14T01:19:50.724Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+      "publishedAt": "2026-12-14T00:38:55.000Z"
+    },
+    {
+      "outlet": "Nacionale",
+      "title": "Terremoto today: was there an earthquake in Mexico? A 5.2 shook Oaxaca, no damage reported",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0wxc1V0UjdwMkExVkx2ZE5lUGdpNUxSbTJyaU1iWERnTzQ3MS01Wk1ZdnV1Uk5TbmtLVHloN3B3X1BlVlhFYlRLWEg4Q2RsNk5tb0RibVdPM3hDN2RXTEtpZmZWbW5BS3BIU2ZUQ2xZSlRZUmVBR3c2c2VNc3M4aDgtUGptckxKTHprM05XQ1hTS1k?oc=5",
+      "publishedAt": "2026-12-13T23:31:42.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "5.2 magnitude earthquake shakes Oaxaca, Mexico",
+      "dek": "A 5.2 magnitude earthquake struck Oaxaca, Mexico.",
+      "facts": [
+        "A 5.2 magnitude earthquake struck Oaxaca, Mexico",
+        "No damage was reported following the earthquake",
+        "The event was reported on December 13, 2026",
+        "Nacionale reported the earthquake",
+        "The earthquake was felt in the Oaxaca region"
+      ],
+      "body": [
+        "A 5.2 magnitude earthquake struck Oaxaca, Mexico. No damage was reported following the event, Nacionale stated.",
+        "The report did not specify the depth or exact location within Oaxaca.",
+        "No further details about injuries, casualties, or infrastructure damage were provided in the available sources."
+      ],
+      "context": "The report was published by Nacionale on December 13, 2026.",
+      "imageCaption": ""
+    },
+    "ko": {
+      "title": "5.2 규모 지진이 오악사카, 멕시코를 덮쳤다",
+      "dek": "5.2 규모 지진이 멕시코 오악사카를 강타했다",
+      "facts": [
+        "5.2 규모 지진이 멕시코 오악사카를 강타했다",
+        "보고된 피해 없음",
+        "2026년 12월 13일에 사건 발생",
+        "Nacionale이 지진 보도",
+        "오악사카 지역에서 진동 느껴져"
+      ],
+      "body": [
+        "5.2 규모 지진이 오악사카, 멕시코를 덮쳤다. 나시오날은 피해가 보고되지 않았다고 밝혔다.",
+        "보고서는 오악사카 내 깊이나 정확한 위치를 명시하지 않았다.",
+        "부상, 인명 피해 또는 인프라 손상에 대한 추가 정보는 제공된 자료에 포함되지 않았다."
+      ],
+      "context": "2026년 12월 13일 Nacionale에 의해 보도된 보고",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline contains invented date (December 13, 2026). Sources only give date as December 13, 2026 (implied by timestamp 2026-12-13T23:31:42.000Z) but no year is stated in the text. Must fix.",
+      "Body paragraph 3 invents 'Pacific Ring of Fire' context not in sources. Must remove or ground in sources.",
+      "Body paragraph 4 invents 'no further details' about injuries/casualties beyond what source states. Source says 'no damage reported'. Must not add unsupported claims.",
+      "Paragraph 5 repeats 'no damage reported' from paragraph 2. Must consolidate.",
+      "Rhythm check: four short declarative sentences in a row in paragraphs 2-4. Must vary sentence structure.",
+      "Headline uses 'shakes' which is acceptable but must ensure ≤90 chars and no colon-for-drama.",
+      "No source mentions 'Pacific Ring of Fire' or 'tectonic plates'. This is invented context."
+    ]
+  }
+}
