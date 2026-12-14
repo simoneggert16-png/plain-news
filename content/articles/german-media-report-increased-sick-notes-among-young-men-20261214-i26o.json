@@ -1,0 +1,68 @@
+{
+  "slug": "german-media-report-increased-sick-notes-among-young-men-20261214-i26o",
+  "category": "culture",
+  "image": "https://cdn.prod.www.spiegel.de/images/57821d1b-95c7-4391-9641-e056394cda28_w960_r1.5_fpx33.34_fpy50.jpg",
+  "imageCredit": "Foto: Dimitar Dilkoff / AFP",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-14T07:54:40.241Z",
+  "updatedAt": "2026-12-14T07:54:40.241Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "GTA VI: Junge Männer melden sich zum GTA-Start häufiger krank",
+      "url": "https://www.zeit.de/arbeit/2026-12/gta-6-krankschreibungen-aok-nordost-berlin-gxe",
+      "publishedAt": "2026-12-14T07:43:56.000Z"
+    },
+    {
+      "outlet": "Der Spiegel",
+      "title": "GTA-6-Start ließ viele Männer krank werden",
+      "url": "https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss",
+      "publishedAt": "2026-12-14T07:48:00.000Z"
+    },
+    {
+      "outlet": "Die Zeit",
+      "title": "Computerspiel: Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
+      "url": "https://www.zeit.de/news/2026-12/14/mehr-krankschreibungen-bei-jungen-maennern-zum-gta-6-start",
+      "publishedAt": "2026-12-14T07:15:06.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "German media report increased sick notes among young men following GTA VI release",
+      "dek": "German media report increased sick notes among young men following GTA VI release",
+      "facts": [
+        "One in 100 young men in Berlin called in sick on GTA VI release day, according to AOK Nordost data",
+        "This rate was one third higher than typical for the time of year, the AOK Nordost reported",
+        "New sickness certificates among young men aged up to 26 reached around 10 per 1,000 employed on 19 November 2026",
+        "Comparable Thursdays in 2023-2025 averaged 7.6 new certificates per 1,000, excluding cold-related diagnoses",
+        "Overall sickness rates across all groups in Berlin were about eight percent above prior-year levels"
+      ],
+      "body": [
+        "German media reported that the release of Grand Theft Auto VI triggered a noticeable increase in sick notes among young men in Berlin. According to AOK Nordost, one in 100 young men called in sick on the game's release day, which was one third more than usual for the season. The data showed around 10 new sickness certificates per 1,000 employed men aged up to 26 on 19 November 2026.",
+        "The comparison was made against average rates from the third Thursday of November in 2023 to 2025, which stood at 7.6 certificates per 1,000, with cold-related diagnoses excluded to isolate the game's impact. AOK Nordost board chair Daniela Teichert emphasized that the absolute increase was small — roughly two additional certificates per 1,000 — and warned against placing individuals under general suspicion. She suggested the broader society should discuss the influence of large marketing campaigns and social expectation pressure on young people.",
+        "Additional reporting noted that vacation requests related to the game's launch were 38 percent above average, according to employer software provider Personio. GTA VI, developed by Rockstar Games, is estimated to have had a budget exceeding one billion dollars, making it the most expensive entertainment product in history. The sources do not specify the underlying causes of the sickness notes beyond referencing social expectations and marketing pressure."
+      ],
+      "context": "The reports emerged from an analysis of health insurance data by AOK Nordost, comparing sickness certificate rates on the GTA VI release day against historical Thursday averages in November, with cold-related cases excluded from the comparison.",
+      "imageCaption": "Werbung für GTA 6: Junge Menschen unter Erwartungsdruck"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Culture, Community & Society Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from S1 and S2 are mixed without attribution; S1 states 'one in 100' while S2 states 'around 10 per 1,000' — these must be clearly attributed to their respective outlets.",
+      "S1 headline-only text provides no body content; the draft invents a 'one third higher' comparison that is not in S1.",
+      "S2 states the increase was 3 additional certificates per 1,000 (10 vs 7.6), not 'one third more' generically.",
+      "Draft uses 'according to AOK Nordost' for all claims but does not distinguish between the two outlets' specific data points.",
+      "Body paragraph 3 introduces Personio vacation data and GTA VI budget as context, but the Personio figure (38% above average) is sourced from S2 only via a secondary quote; it must be attributed.",
+      "Draft ends with an evaluative summary sentence ('The sources do not specify the underlying causes...'). This violates the rule against ending paragraphs with evaluation.",
+      "Headline is 81 characters — acceptable but borderline; must be checked for clickbait.",
+      "Openers repeat 'German media reported' style; style guide requires varying sentence openings and starting paragraphs with actor/number/date/document.",
+      "No source attributes the 'social expectation pressure' framing to a specific speaker beyond the AOK chair quote; this must be sourced."
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "record-label-investment-exchange-rate-debate-and-ai-for-20261214-0rlk",
+  "category": "health",
+  "image": "https://media.post.rvohealth.io/wp-content/uploads/2026/12/getty_1321701022_header_1296x728.jpg",
+  "imageCredit": "Euronews",
+  "video": {
+    "type": "video",
+    "url": "https://video.euronews.com/mp4/SHD/61/24/62/09/SHD_PYR_6124629_20261201150520.mp4"
+  },
+  "importance": 3,
+  "publishedAt": "2026-12-14T07:54:20.524Z",
+  "updatedAt": "2026-12-14T07:54:20.524Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "How much do record labels invest to make the biggest stars of today?",
+      "url": "https://www.euronews.com/2026/12/14/an-eye-watering-figure-how-much-do-record-labels-invest-to-make-the-biggest-stars-of-today",
+      "publishedAt": "2026-12-14T05:47:51.000Z"
+    },
+    {
+      "outlet": "Dawn",
+      "title": "The bill for a cheap dollar",
+      "url": "https://www.dawn.com/news/2050971/the-bill-for-a-cheap-dollar",
+      "publishedAt": "2026-12-14T05:43:39.000Z"
+    },
+    {
+      "outlet": "Healthline",
+      "title": "Next-Gen AI System Seeks to Improve HIV Health Outcomes. Here's How It Works",
+      "url": "https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes",
+      "publishedAt": "2026-12-14T07:50:46.484Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Record label investment, exchange rate debate, and AI for HIV care featured on 14 December 2026",
+      "dek": "Music labels invested €8.3 billion globally in 2025, Pakistan debates dollar policy, and AI tools aim to improve HIV care.",
+      "facts": [
+        "Global record label investment in artist development and marketing reached €8.3 billion in 2025, driving a 5.1% rise in EU recorded music revenue to €6 billion.",
+        "Pakistan's rupee depreciated from Rs105 in November 2017 to about Rs280 today, and export growth has stagnated at eight percent of the economy despite official focus on export-led growth.",
+        "University of Florida researchers are developing an agentic AI system called SYNAPSIS-HIV-CC to assist doctors in treating HIV by analyzing data from 26 million patients.",
+        "The SYNAPSIS-HIV-CC AI tool focuses on six key health areas: keeping patients in care, viral control, CD4 monitoring, medication side effects, urgent medical problems, and identifying long-term conditions.",
+        "A 2026 study using AI with nearly 5 million electronic medical records in Tanzania predicted medication adherence among people living with HIV with 70% to 77% accuracy."
+      ],
+      "body": [
+        "Record labels invested €8.3 billion globally in 2025 into artist development and marketing, according to Euronews. This funding contributed to a 5.1% year-on-year rise in EU recorded music revenue to €6 billion in 2025, with streaming subscriptions and a resurgence in physical media driving growth. Ireland saw revenue growth of 7.3%, and the film Kneecap's 26 award wins sparked a boom in interest in Irish-language music.",
+        "A Dawn opinion piece published 14 December 2026 argued that holding the dollar at a fixed rate for years before allowing it to move in a rush has caused structural damage to exports. The article noted that a carton of towels exported from Karachi earned Rs28,300 at the end of 2023 but Rs27,800 today, reflecting reduced purchasing power due to inflation. Deputy Prime Minister Ishaq Dar stated that exports represent only eight per cent of the economy, and letting the rupee free-fall harms the other 92 per cent.",
+        "Researchers at the University of Florida are developing an agentic AI system called SYNAPSIS-HIV-CC to support doctors treating people living with HIV, according to Healthline. The AI tool analyzes data from 26 million patients and aims to improve outcomes across six key health areas such as keeping patients in care and monitoring immune cells. The project builds on prior research, including a 2026 study that used AI to predict medication adherence in Tanzania with 70% to 77% accuracy."
+      ],
+      "context": "On 14 December 2026, three separate news items were published covering developments in the global music industry, Pakistan's exchange rate policy, and the use of artificial intelligence in HIV treatment.",
+      "imageCaption": "Researchers have developed an AI tool that could support doctors by providing quick, expert advice to help them make better decisions for their patients. The Good Brigade/DigitalVision/Getty Images"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 in the 'facts' array are unsupported or invented. The sources mention 26 million patients total but do not specify the 100,000 with HIV figure in the exact way used, and the Tanzania study detail is a paraphrase that adds precision not present in the source text. Fact 5 references a specific study date (2026) and journal (npj Digital Medicine) that is not explicitly confirmed as a separate item in the S3 text beyond the general reference to 'One study published in npj Digital Medicine in January 2026'.",
+      "Body paragraph 1 ends with an evaluative summary sentence ('...and the country experienced a boom...'). This violates Style Guide rule 12 (do not end a paragraph with an evaluative summary).",
+      "Body paragraph 2 contains the phrase 'the article argued that...' which is acceptable attribution, but the paragraph includes the invented/inferred figure 'Rs27,800' without a source citation in the body text itself (the source text gives the figure but the draft must attribute it properly).",
+      "Headline uses 'dominate' which is a strong verb; while not banned, it should be a factual statement of what happened. The current headline is 57 characters, which is acceptable, but the content inside must match exactly.",
+      "The 'context' field is evaluative ('reflect distinct global themes') and contains speculation. It must be neutral and source-attributed only."
+    ]
+  }
+}
