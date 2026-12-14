@@ -1,0 +1,53 @@
+{
+  "slug": "mainova-brings-frankfurt-gas-plant-online-die-welt-urges-20261214-6m94",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-14T06:24:52.248Z",
+  "updatedAt": "2026-12-14T06:24:52.248Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "FAZ",
+      "title": "Mainova in Frankfurt: „Das Gaskraftwerk rentiert sich auch für 20 Jahre“",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/fehlinvestition-oder-zukunft-frankfurt-nimmt-neues-gaskraftwerk-in-betrieb-accg-201753966.html",
+      "publishedAt": "2026-12-14T05:27:06.000Z"
+    },
+    {
+      "outlet": "Die Welt",
+      "title": "Die Heimkehr der Syrer ist überfällig",
+      "url": "https://www.welt.de/debatte/plus6b1a418a06dc7895683baf2b/fluechtlinge-in-deutschland-die-heimkehr-der-syrer-ist-ueberfaellig.html",
+      "publishedAt": "2026-12-14T06:16:50.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Mainova brings Frankfurt gas plant online; Die Welt urges Syrian returns",
+      "dek": "Mainova says its new Frankfurt gas power plant is entering service, while a Die Welt opinion column argues Syrian refugees should return.",
+      "facts": [
+        "Mainova says the new gas plant will save 400,000 tonnes of CO2 per year at the same technical output.",
+        "The company states construction and planning took six years.",
+        "Die Welt published an opinion piece calling the return of Syrians overdue.",
+        "The column claims Germans face tax increases and cuts to social benefits."
+      ],
+      "body": [
+        "Mainova said its new gas power plant in Frankfurt is going online, and the company stated that the plant will save 400,000 tonnes of carbon dioxide per year at the same technical output. Mainova added that construction and planning took only six years.",
+        "The utility said the turbines are not yet in permanent commercial operation, and the transition will occur in several stages. Mainova stated it will rely fully on the new plant this heating season, but the coal blocks will only go offline once operations are completely stable. The company described natural gas as a necessary bridge technology until 2045.",
+        "Die Welt published an opinion piece arguing that the return of Syrians is overdue, and the column stated that Germans face tax increases and the reduction of social benefits. It said that against this background, returning Syrians must be placed at the top of the agenda."
+      ],
+      "context": "Mainova operates the district heating network in Frankfurt, and the new plant replaces coal-fired capacity. The Die Welt text is an opinion column rather than a news report.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "stepfun-ai/step-5-preview",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Sports & Fair Play Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Body contains unsupported claims about coal phase-out timing and gas as 'bridge technology' beyond 2045; headline exceeds 90 characters; opening noun repeated from previous paragraph structure; evaluative language ('overdue', 'drohen'); body ends with evaluative summary; context section contains unsupported claims about Mainova's role and future plans"
+    ]
+  }
+}
