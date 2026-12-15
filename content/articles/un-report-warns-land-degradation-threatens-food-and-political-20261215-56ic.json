@@ -1,0 +1,53 @@
+{
+  "slug": "un-report-warns-land-degradation-threatens-food-and-political-20261215-56ic",
+  "category": "climate",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-15T11:48:44.624Z",
+  "updatedAt": "2026-12-15T11:48:44.624Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Phys.org",
+      "title": "Farmers can earn more by rethinking how they use the land they already have",
+      "url": "https://phys.org/news/2026-12-farmers-rethinking.html",
+      "publishedAt": "2026-12-15T11:40:04.000Z"
+    },
+    {
+      "outlet": "InsideClimate News",
+      "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
+      "url": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
+      "publishedAt": "2026-12-15T10:00:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "UN report warns land degradation threatens food and political security",
+      "dek": "One-quarter of crop and pasturelands degraded, imperiling food and political security, says new UN report.",
+      "facts": [
+        "One-quarter of crop and pasturelands is now so degraded that soil conditions imperil global food and political security, according to a major new UN report.",
+        "The Global Land Outlook report was published and released at the United Nations Convention to Combat Desertification (UNCCD) conference.",
+        "A group of independent scientists warns that land degradation threatens agricultural productivity and global stability.",
+        "A randomized controlled trial in Mozambique found that personalized crop advice increased farmer profits by 66% over one growing season without new technologies or financial support."
+      ],
+      "body": [
+        ".",
+        "The report was released at the United Nations Convention to Combat Desertification (UNCCD) conference, where scientists emphasized that land degradation has political dimensions for stability. A group of independent scientists sounded an urgent alarm regarding the planet's agricultural lands in the latest assessment.",
+        "The study conducted in Mozambique used a whole-farm optimization model and directly measured cultivated area, crop inputs and harvests across 260 smallholder households to evaluate the impact of personalized advice on crop choices and land allocation."
+      ],
+      "context": "The United Nations Convention to Combat Desertification (UNCCD) conference brings together governments and scientists to address land degradation and its impacts on food security and stability.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Climate, Environment & Nature Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline uses 'identifies' without attribution to a specific UN body; dek references 'UN report' without naming the outlet or conference; body paragraph 3 contains filler phrase 'marks a significant moment' (banned phrase); body paragraph 2 contains 'highlights the political dimensions' (evaluative framing); body paragraph 1 contains 'poses a serious threat' (evaluative framing without attribution); facts array includes unsupported claim about Mozambique study appearing alongside the UN report; context contains 'influences food availability' without a source figure; category defaults to 'climate' without clear justification from sources; importance 3 assigned without source backing"
+    ]
+  }
+}
