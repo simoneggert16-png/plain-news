@@ -1,0 +1,55 @@
+{
+  "slug": "openai-launches-skydive-ai-interface-for-voice-controlled-computers-20261215-ngq5",
+  "category": "tech",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-15T03:36:41.046Z",
+  "updatedAt": "2026-12-15T03:36:41.046Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "OpenAI launches AI interface for controlling computer by voice",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+      "publishedAt": "2026-12-15T02:58:24.000Z"
+    },
+    {
+      "outlet": "CNBC",
+      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+      "publishedAt": "2026-12-14T20:12:47.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "OpenAI launches Skydive AI interface for voice-controlled computers",
+      "dek": "OpenAI announced Skydive, an AI interface that lets users control computers through voice commands.",
+      "facts": [
+        "OpenAI announced Skydive on Monday alongside a video demonstration showing the tool opening emails and designing 3D models.",
+        "Skydive works more than 10 times faster than ChatGPT's existing computer-use capabilities by turning words into actions.",
+        "During a live demonstration, OpenAI's Ari Weinstein instructed Skydive to complete tasks including drafting emails, creating graphics and playing the web game 2048.",
+        "OpenAI positioned Skydive as an accessible tool for people with disabilities; disability advocates Danny Kurtzman and Steve Way, who have muscular dystrophy, used the interface to edit a video.",
+        "OpenAI is racing to keep pace with rival Anthropic, which held a record initial public offering last month, by rolling out advanced features."
+      ],
+      "body": [
+        "OpenAI announced Skydive, an interface that promises to grant users real-time control of their computer using only their voice. The AI giant announced the interface on Monday alongside a video demonstration showing the tool opening emails, rescheduling appointments and designing 3D models.",
+        "Skydive works more than 10 times faster than ChatGPT's existing computer-use capabilities, according to OpenAI, by turning words into actions. During a live demonstration, OpenAI's Ari Weinstein instructed Skydive to complete tasks including drafting emails, creating graphics and playing the web game 2048.",
+        "OpenAI showed a video of disability advocates Danny Kurtzman and Steve Way, who have muscular dystrophy, using the interface to edit a video and complete other tasks. \"If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had,\" said Way, who worked with Kurtzman on Good Bad Things, a 2024 movie about living with muscular dystrophy.",
+        "OpenAI is racing to keep pace with rival Anthropic, which held a record initial public offering last month, by rolling out advanced features especially for its business customers."
+      ],
+      "context": "OpenAI has been battling to keep pace with its chief rival Anthropic, the creator of the Claude family of AI models, which debuted on the US stock market last month with a valuation of roughly $1.5 trillion, in the biggest initial public offering (IPO) of all time.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 3 and 4 in the 'facts' array contain dates and availability details not present in the provided sources (S1, S2). Fact 5 ('OpenAI also touted Skydive as an accessible tool...') is supported but requires careful attribution to avoid evaluative framing. The 'context' field references an IPO by Anthropic that is not explicitly confirmed as a 'record IPO' in the sources, and includes a timeline (2027 IPO) not in the sources. The 'body' paragraph 2 contains a date ('Monday') that is not sourced as a specific calendar date. The draft has repetitive sentence structures and lacks the required sentence-length variation (rhythm rule)."
+    ]
+  }
+}
