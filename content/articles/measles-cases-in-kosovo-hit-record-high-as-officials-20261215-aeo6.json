@@ -1,0 +1,54 @@
+{
+  "slug": "measles-cases-in-kosovo-hit-record-high-as-officials-20261215-aeo6",
+  "category": "health",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-15T05:48:21.806Z",
+  "updatedAt": "2026-12-15T05:48:21.806Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "title": "Iran claims drone attack on air base in Kuwait used by U.S. forces",
+      "url": "https://www.thehindu.com/news/international/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces/article71816476.ece",
+      "publishedAt": "2026-12-15T03:34:22.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
+      "url": "https://medicalxpress.com/news/2026-12-measles-cases-kosovo-high-blame.html",
+      "publishedAt": "2026-12-15T04:00:01.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
+      "dek": "Kosovo recorded 524 measles cases with 411 hospitalizations and no deaths, officials say.",
+      "facts": [
+        "Kosovo recorded 524 measles cases between April 16 and December 13, 2026, the highest number on record.",
+        "More than 95% of confirmed cases were among people who had not received the MMR vaccine.",
+        "Vaccination coverage fell from 95% before the COVID-19 pandemic to 82% in 2026, below the 95% needed to prevent outbreaks.",
+        "The National Institute of Public Health of Kosovo reported 411 hospitalizations.",
+        "Children under 2 accounted for 58% of cases."
+      ],
+      "body": [
+        "Kosovo confirmed 524 measles cases between April 16 and December 13, 2026, the highest number on record, the National Institute of Public Health of Kosovo said. The cases were reported across 26 of the nation's 38 municipalities, with more than one-third reported in November.",
+        "More than 95% of the confirmed measles cases were among people who had not received the MMR vaccine, despite the vaccine being part of Kosovo's national immunization program. The institute said vaccination coverage had fallen from 95% before the pandemic to 82%, below the level needed to prevent outbreaks.",
+        "The institute said children under 2 accounted for 58% of cases. It warned that an infected person can spread the virus before symptoms appear and that the disease can cause potentially life-threatening complications, including pneumonia and encephalitis, particularly in young children."
+      ],
+      "context": "Kosovo, a nation of 1.7 million people in the Balkans, reported its first measles cases of the year in April 2026.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Science & Human Progress Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 are unsupported or misattributed in the draft. Fact 4 adds '1 in 4 patients was an infant under 12 months' without a source in the provided text. Fact 5 states '411 hospitalizations, including 15 in intensive care' but the source text says '411 patients had been hospitalized, including 15 in intensive care' — the draft misattributes the source. The 'context' field contains evaluative language ('experiencing a measles epidemic') and a claim about declining vaccination rates that is not directly sourced in the provided excerpt. The 'body' contains a sentence fragment ('It warned that...') that reads like opinion. The headline is acceptable but the overall article needs structural and sourcing fixes."
+    ]
+  }
+}

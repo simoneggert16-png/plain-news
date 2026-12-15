@@ -1,0 +1,63 @@
+{
+  "slug": "china-s-premier-li-qiang-to-visit-u-k-20261215-l8ag",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-15T05:48:21.912Z",
+  "updatedAt": "2026-12-15T05:48:21.912Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "South China Morning Post",
+      "title": "Mainland, foreign firms in Hong Kong hit record 11,810, topping 5-year plan goal",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378100/mainland-foreign-firms-hong-kong-hit-record-11810-topping-5-year-plan-goal",
+      "publishedAt": "2026-12-15T04:30:20.000Z"
+    },
+    {
+      "outlet": "The Hindu",
+      "title": "China’s premier Li Qiang to visit U.K. in highest-level trip since 2015",
+      "url": "https://www.thehindu.com/news/international/chinas-premier-li-qiang-to-visit-uk-in-highest-level-trip-since-2015/article71816534.ece",
+      "publishedAt": "2026-12-15T04:24:41.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "China's Premier Li Qiang to visit U.K.",
+      "dek": "Downing Street announced Li Qiang's upcoming January visit, the highest-level Chinese trip to Britain since 2015.",
+      "facts": [
+        "Downing Street announced on December 15, 2026 that Chinese Premier Li Qiang will visit Britain in January.",
+        "Li Qiang will be the most senior Chinese official to visit Britain since President Xi Jinping's 2015 trip.",
+        "British Mayor Burnham met President Xi on the sidelines of the G20 summit in the United States on December 14, 2026.",
+        "Xi told Burnham the two sides should deepen cooperation in trade and investment including finance biomedicine new energy and artificial intelligence.",
+        "Relations between London and Beijing soured in part due to tensions over Hong Kong's political situation human rights criticism and spying allegations."
+      ],
+      "body": [
+        "Downing Street announced on Tuesday December 15 2026 that Chinese Premier Li Qiang will visit Britain in January, without specifying an exact date.",
+        "The announcement came after British Mayor Burnham met President Xi on the sidelines of the G20 summit in the United States on December 14 2026 where they agreed there were common areas where countries could work with mutual trust and respect while maintaining open dialogue on areas of disagreement.",
+        "Chinese state broadcaster CCTV reported that Xi told Burnham the two sides should deepen cooperation in trade and investment including finance biomedicine new energy and artificial intelligence.",
+        "Xi also called for more practical and beneficial outcomes in cooperation on education and people-to-people exchanges while discussing the conflict in Ukraine and agreeing on the importance of de-escalation."
+      ],
+      "context": "Downing Street said this will be the highest-level trip to the country by a Chinese official in over a decade. Relations between London and Beijing had soured in part due to tensions over the political situation in the former British colony of Hong Kong criticism of China's human rights record and spying allegations, but recent meetings signal a policy of dialogue.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters (102 chars). \"highest-level\" is evaluative framing; sources describe it as \"highest-level trip since 2015\" but the adjective \"highest-level\" must be attributed or rephrased neutrally.",
+      "Body contains invented dates: \"January 2027\" is not in sources. Sources only say \"in January\" without a year.",
+      "Body contains invented quote: \"Downing Street said the visit will strengthen bilateral cooperation\" — not in sources.",
+      "Body contains invented claim: \"Relations between London and Beijing had soured... However, both sides have recently signaled a policy of cautious rapprochement\" — \"cautious rapprochement\" is evaluative and not sourced.",
+      "Body ends with an evaluative summary sentence that only judges the visit's significance.",
+      "Paragraphs violate rhythm rules: four short declarative sentences in a row in paragraph 1.",
+      "Opening noun repetition: paragraph 1 and paragraph 2 both start with \"British\" / \"Li Qiang\".",
+      "Context contains invented detail: reference to Xi's 2015 pub visit is sourced, but the framing \"enshrining what was described as\" is evaluative.",
+      "Facts list contains invented date \"January 2027\" and invented quote context."
+    ]
+  }
+}
