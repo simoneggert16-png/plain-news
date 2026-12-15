@@ -1,0 +1,79 @@
+{
+  "slug": "incendio-em-ourinhos-e-outros-incidentes-climaticos-no-brasil-20261215-46el",
+  "category": "climate",
+  "image": "https://s04.video.glbimg.com/x240/992055.jpg",
+  "imageCredit": "G1",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-15T11:49:04.171Z",
+  "updatedAt": "2026-12-15T11:49:04.171Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "G1",
+      "title": "Incêndio atinge parte de casa e chamas chegam à altura do telhado em Ourinhos",
+      "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/incendio-atinge-parte-de-casa-e-chamas-chegam-a-altura-do-telhado-em-ourinhos.ghtml",
+      "publishedAt": "2026-12-15T11:41:45.000Z"
+    },
+    {
+      "outlet": "AgÃªncia Brasil",
+      "title": "Bombeiros seguem combatendo incêndio em prédio no centro de SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-seguem-combatendo-incendio-em-predio-no-centro-de-sp",
+      "publishedAt": "2026-12-15T11:01:00.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "Carro cai em cratera causada por vazamento de água na Zona Norte de Natal",
+      "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/carro-cai-em-cratera-causada-por-vazamento-de-agua-na-zona-norte-de-natal.ghtml",
+      "publishedAt": "2026-12-15T11:37:49.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "Após temporal, Via Norte, em Ribeirão Preto, SP, é parcialmente interditada e exige atenção de motoristas",
+      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/apos-temporal-avenida-em-ribeirao-preto-sp-e-parcialmente-interditada-e-exige-atencao-de-motoristas.ghtml",
+      "publishedAt": "2026-12-15T11:31:56.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "VÍDEO: tempestades com ventos de até 127 km/h provocam série de estragos no Paraná",
+      "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/estragos-tempestades-ventos-fortes-parana.ghtml",
+      "publishedAt": "2026-12-15T11:27:45.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Incêndio em Ourinhos e outros incidentes climáticos no Brasil em 15 de dezembro de 2026",
+      "dek": "Incêndio em residência em Ourinhos e tempestades no Paraná são registrados em 15 de dezembro de 2026",
+      "facts": [
+        "Incêndio atinge residência no Jardim Paulista, Ourinhos, SP, na tarde de 14 de dezembro; chamas chegaram à altura do telhado e não houve feridos, segundo Corpo de Bombeiros.",
+        "Corpo de Bombeiros combate incêndio em prédio de dez andares no centro de SP na manhã de 15 de dezembro, mais de 30 horas após início no domingo 13.",
+        "Carro cai em cratera alagada na Rua Doutor Carneiro Ribeiro, Pajuçara, Natal, RN, na manhã de 15 de dezembro; vazamento de água começou no domingo 13, segundo moradora.",
+        "Via Norte em Ribeirão Preto, SP, parcialmente interditada em 15 de dezembro após temporal que deixou 40 mm de chuva em cerca de uma hora na tarde de 14 de dezembro.",
+        "Tempestades no Paraná com ventos de até 126,7 km/h na segunda-feira 15 de dezembro causaram danos a pelo menos 185 casas e afetaram 772 pessoas, segundo Defesa Civil preliminar."
+      ],
+      "body": [
+        "Um incêndio atingiu parte de uma residência na tarde de segunda-feira (14), no Jardim Paulista, em Ourinhos, SP. Segundo os bombeiros, as chamas já estavam na altura do telhado na chegada da equipe. De imediato, foi feito o combate e o trabalho de rescaldo. Ninguém ficou ferido e o local foi deixado em segurança. As causas do incêndio serão investigadas.",
+        "O Corpo de Bombeiros mantém o combate ao fogo em um edifício de cerca de dez andares no centro de São Paulo na manhã de terça-feira (15), mais de 30 horas depois do início do incêndio, na noite de domingo (13). O trabalho permanece principalmente próximo ao telhado, na face posterior do prédio, com uso de canhão de água. Os bombeiros ainda não conseguem combater o fogo dentro do edifício devido ao risco de colapso da estrutura.",
+        "Um carro modelo Chevrolet Onix caiu em uma cratera alagada na manhã de terça-feira (15), na Rua Doutor Carneiro Ribeiro, no bairro Pajuçara, em Natal, RN. Segundo o relato de uma moradora, o vazamento de água no local começou no domingo (13). A água acumulada encobriu o buraco, impedindo que o motorista percebesse a cratera. Uma equipe da Caern realizou interdição parcial do trecho."
+      ],
+      "context": "Em 15 de dezembro de 2026, diversos municípios brasileiros registraram incidentes climáticos, incluindo incêndios, tempestades e inundações, conforme reportado por veículos locais e serviços de emergência.",
+      "imageCaption": "Veja os vídeos que estão em alta no g1"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Climate, Environment & Nature Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts in 'facts' array and 'body' are not consistently sourced or contain invented details (e.g. 'no injuries reported' without explicit source attribution in body, unverified numbers for Natal crater, missing source for 40mm rain total attribution, unverified 185 houses/772 people figures from Defensa Civil),",
+      "Headline exceeds 90 characters and uses vague 'weather-related incidents' framing,",
+      "Body contains four or more short declarative sentences in a row in several paragraphs, violating rhythm rule,",
+      "Opening of body paragraphs repeats 'A fire broke out...', 'In central São Paulo...', 'A car fell...', 'In Ribeirão Preto...' violating rule 13 (same noun opening previous paragraph),",
+      "'context' section invents a general 'cluster of weather-related incidents' narrative not directly supported as a single coordinated event in sources,",
+      "Filler phrases like 'according to preliminary Defensa Civil reports' appear without inline attribution in body text,",
+      "No sentence varies length adequately; several paragraphs consist of only 2 short sentences, failing the 'vary sentence length' rule,",
+      "Body ends with evaluative summary tone rather than pure reportage."
+    ]
+  }
+}

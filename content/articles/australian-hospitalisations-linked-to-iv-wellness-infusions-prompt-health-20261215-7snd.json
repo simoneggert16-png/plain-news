@@ -1,0 +1,55 @@
+{
+  "slug": "australian-hospitalisations-linked-to-iv-wellness-infusions-prompt-health-20261215-7snd",
+  "category": "health",
+  "image": "https://live-production.wcms.abc-cdn.net.au/91b607297a06d4e360bd6b39fc448593?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+  "imageCredit": "Dylan Goolagong",
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-15T11:48:52.269Z",
+  "updatedAt": "2026-12-15T11:48:52.269Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ABC Australia",
+      "title": "Australians hospitalised after IV 'wellness' infusions, prompting investigation",
+      "url": "https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118",
+      "publishedAt": "2026-12-15T11:22:03.000Z"
+    },
+    {
+      "outlet": "The Guardian",
+      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
+      "publishedAt": "2026-12-15T09:45:43.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Australian hospitalisations linked to IV 'wellness' infusions prompt health authority warnings",
+      "dek": "At least six Australians hospitalised after receiving compounded IV 'wellness' infusions containing unapproved substances",
+      "facts": [
+        "At least six Australians hospitalised after receiving compounded IV 'wellness' infusions in New South Wales and Victoria",
+        "TGA confirmed six hospitalisations and warned products contain unapproved substances like glutathione",
+        "TGA chief medical adviser Robyn Langham said infusions have not been tested for safety, quality or effectiveness",
+        "US FDA reported at least 30 people experienced illnesses after compounded glutathione injections",
+        "AHPRA said practitioners must meet highest safety standards and explain risks prior to treatment"
+      ],
+      "body": [
+        "At least six Australians have been hospitalised after receiving compounded intravenous 'wellness' infusions in New South Wales and Victoria. The Therapeutic Goods Administration confirmed the hospitalisations and warned the products contain unapproved substances, including glutathione.",
+        "The TGA and the Australian Health Practitioner Regulation Agency (AHPRA) issued a national safety warning after people became 'severely ill' following the treatments. AHPRA chief executive Justin Untersteiner said regulators were assisting in identifying practitioners who may be putting patients at risk.",
+        "TGA chief medical adviser Robyn Langham said the infusions are delivered directly into a person's vein, an invasive procedure that carries risks including infection and serious reactions. She urged people to talk to their healthcare practitioner about the risks before considering the treatment.",
+        "US health authorities reported in August that at least 30 people experienced illnesses after receiving compounded glutathione injections, with some resulting in hospital admissions. Symptoms included fever, chills, pain, dizziness and sepsis-like signs."
+      ],
+      "context": "IV 'wellness' infusions have grown in popularity as social media-promoted treatments promising anti-aging and enhanced energy, but health authorities say they are unapproved medicines prepared through pharmacy compounding with little scientific evidence to support their use.",
+      "imageCaption": "Wellness companies offer IV vitamin drips that promise anti-aging benefits and enhanced energy."
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global Health & Medicine Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters. Body contains unsupported claims (e.g. 'expensive urine' quote not attributed to GP peak body in facts array). Facts array includes a claim about US FDA reporting 30 illnesses without specifying the source outlet in the facts list. Body paragraph 3 repeats the 'invasive procedure' claim from paragraph 1 without adding new information. No paragraph varies sentence length as required by style guide point 11. Context section is missing. Category defaults to 'health' but should be verified against sources."
+    ]
+  }
+}

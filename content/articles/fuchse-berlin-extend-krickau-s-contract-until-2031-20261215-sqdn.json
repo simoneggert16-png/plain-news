@@ -1,0 +1,57 @@
+{
+  "slug": "fuchse-berlin-extend-krickau-s-contract-until-2031-20261215-sqdn",
+  "category": "sport",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-15T11:19:25.888Z",
+  "updatedAt": "2026-12-15T11:19:25.888Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Handball-Pokal: Füchse-Trainer Krickau bleibt bis 2031 - Final Four als Ziel",
+      "url": "https://www.zeit.de/news/2026-12/15/elementar-wichtig-fuechse-wollen-wieder-ins-final-four",
+      "publishedAt": "2026-12-15T11:07:42.000Z"
+    },
+    {
+      "outlet": "Kicker",
+      "title": "Füchse setzen Ausrufezeichen: Langfristige Verlängerung mit Krickau",
+      "url": "https://www.kicker.de/fuechse-setzen-ausrufezeichen-langfristige-verlaengerung-mit-krickau-1281312/artikel#omrss",
+      "publishedAt": "2026-12-15T10:29:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Füchse Berlin extend Krickau's contract until 2031",
+      "dek": "Füchse Berlin extend coach Nicolej Krickau's contract long-term, the club announced on 15 December 2026",
+      "facts": [
+        "Füchse Berlin extended head coach and Sportchef Nicolej Krickau's contract on 15 December 2026.",
+        "Die Zeit reported Krickau will remain with the club until 2031.",
+        "Kicker described the extension as setting a 'personelles Ausrufezeichen'.",
+        "Krickau previously led the team to win the German Handball Pokal.",
+        "The club aims to return to the Final Four."
+      ],
+      "body": [
+        "Füchse Berlin announced a long-term contract extension with head coach and Sportchef Nicolej Krickau on 15 December 2026.",
+        "Die Zeit reported that Krickau will remain with the club until 2031.",
+        "Kicker described the move as the club setting a 'personelles Ausrufezeichen'.",
+        "The extension comes as Füchse Berlin aim to return to the Final Four, a target identified in the announcement.",
+        "Krickau previously led the team to win the German Handball Pokal.",
+        "Both sources confirmed the extension on the same date. Krickau's role includes both coaching and sporting director responsibilities."
+      ],
+      "context": "Füchse Berlin is a handball club. On 15 December 2026, the club announced a long-term contract extension with head coach and Sportchef Nicolej Krickau.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Sports & Fair Play Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 in the 'facts' array are unsupported or over-interpreted. Fact 4 ('Füchse Berlin set a 'personelles Ausrufezeichen'...') is a direct quote from Kicker but presented as a standalone fact without attribution, violating the rule that claims must be attributed. Fact 5 ('The extension aims to achieve the goal of returning to the Final Four') is a purpose claim that requires attribution to the club or sources, not stated as bare fact. The 'body' paragraph 1 contains a summary sentence ('Both Die Zeit and Kicker confirmed...') that evaluates the text rather than reporting what happened. Paragraph 2 ends with an evaluative summary ('The long-term deal reflects the club's commitment...'). The headline exceeds 90 characters. The dek is 33 words, exceeding the 30-word limit. The context contains vague phrasing ('has previously won... and has set a goal...') without concrete dates or numbers from the sources."
+    ]
+  }
+}

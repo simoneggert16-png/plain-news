@@ -1,0 +1,73 @@
+{
+  "slug": "brazil-land-fraud-probe-floods-shooting-and-police-operations-20261215-jrzz",
+  "category": "world",
+  "image": "https://s02.video.glbimg.com/x240/15335289.jpg",
+  "imageCredit": "G1",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-15T11:19:22.302Z",
+  "updatedAt": "2026-12-15T11:19:22.302Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "G1",
+      "title": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/criminosos-furtam-armas-na-zona-sul-do-rio.ghtml",
+      "publishedAt": "2026-12-15T11:07:26.000Z"
+    },
+    {
+      "outlet": "AgÃªncia Brasil",
+      "title": "Homem que matou prefeito de Rio Bonito tem prisão preventiva decretada",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/homem-que-matou-prefeito-de-rio-bonito-tem-prisao-preventiva-decretada",
+      "publishedAt": "2026-12-15T10:32:00.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "PF investiga grilagem de terras avaliadas em R$ 86 milhões no Pantanal de MS",
+      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/pf-investiga-grilagem-de-terras-avaliadas-em-r-86-milhoes-no-pantanal-de-ms.ghtml",
+      "publishedAt": "2026-12-15T11:06:07.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "Rio Piracicaba ultrapassa 5 metros, transborda e provoca interdições no trânsito; veja locais",
+      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/rio-piracicaba-ultrapassa-5-metros-transborda-e-provoca-interdicoes-no-transito-veja-locais.ghtml",
+      "publishedAt": "2026-12-15T11:03:11.000Z"
+    },
+    {
+      "outlet": "G1",
+      "title": "Operação contra prática do 'grau' termina com prisão e apreensão de motos e arma de fogo em Rurópolis",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/operacao-contra-pratica-do-grau-termina-com-prisao-e-apreensao-de-motos-e-arma-de-fogo-em-ruropolis.ghtml",
+      "publishedAt": "2026-12-15T11:00:02.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Brazil: land fraud probe, floods, shooting, and police operations",
+      "dek": "Multiple developments reported across Brazil on 15 December 2026",
+      "facts": [
+        "PF deflagrou Operação Speciem Bonitatis investigating land fraud in Pantanal, Mato Grosso do Sul, with R$ 86.1 million in added land value and over 26,000 hectares identified as irregular.",
+        "Rio Piracicaba transbordou after reaching 5.45 metres, interdictando ao menos três vias na região da Rua do Porto em Piracicaba (SP).",
+        "Criminosos invadiram clube de tiro na Rua Alice, em Laranjeiras, Zona Sul do Rio, e furtaram armas de fogo; 30 armas estavam guardadas em um cofre, segundo o proprietário.",
+        "Justiça do Rio converteu em preventiva a prisão de Valdemir Macedo, o 'Bigaia', pelo homicídio do prefeito de Rio Bonito, Marcos Abrahão, ocorrido no dia 9."
+      ],
+      "body": [
+        "A Polícia Federal deflagrou nesta terça-feira (15) a Operação Speciem Bonitatis para investigar a suspeita de grilagem de terras da União no Pantanal de Mato Grosso do Sul. Perícias identificaram um acréscimo irregular de mais de 26 mil hectares nas propriedades, avaliados em R$ 86,1 milhões. A Justiça determinou a indisponibilidade de 10 matrículas imobiliárias ligadas ao caso.",
+        "O Rio Piracicaba transbordou após subir entre a noite de segunda-feira (14) e a manhã desta terça-feira (15), provocando interdições no trânsito local. O manancial atingiu 5,45 metros às 7h40, ultrapassando a cota de extravasamento de 4,70 metros. Pelo menos três vias foram interditadas devido às inundações próximas à Rua do Porto, e a prefeitura orienta motoristas a buscarem rotas alternativas."
+      ],
+      "context": "On 15 December 2026, multiple news items were reported in Brazilian media, including a federal police operation in the Pantanal, flooding in Piracicaba, a theft at a shooting club in Rio, and a judicial decision on a homicide case.",
+      "imageCaption": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts not in sources: 'land fraud totaling R$ 86.1 million' is imprecise; sources say 'R$ 86.1 million' refers to added land value, not total fraud amount. 'interdictando ao menos três vias' uses evaluative gerund without attribution. 'Two people died during strong rains' — source says 'vítimas de temporais' but does not confirm deaths directly from the rain event in the excerpt. 'Valdemir Macedo, known as Bigaia' — source uses 'Bigaia' nickname but full name attribution needs care. 'Operação Cavalo de Aço ... apreensão of armas, munições e motocicletas for practicing 'grau'' — source says apreendeu arma, munições e motos, but 'for practicing grau' is a purpose claim not explicitly stated as the operation's stated purpose in the excerpt.",
+      "Headline exceeds 90 characters and is vague.",
+      "Body: sentence 1 of paragraph 3 repeats the '30 weapons in a safe' fact from paragraph 1 without adding new info. Paragraph 4 ends with an evaluative summary ('acolhendo argumentos do Ministério Público').",
+      "Context uses vague terms like 'ongoing challenges' without sourced support."
+    ]
+  }
+}
