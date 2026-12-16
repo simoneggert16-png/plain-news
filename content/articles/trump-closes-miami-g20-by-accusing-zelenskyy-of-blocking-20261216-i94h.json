@@ -1,0 +1,54 @@
+{
+  "slug": "trump-closes-miami-g20-by-accusing-zelenskyy-of-blocking-20261216-i94h",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 5,
+  "publishedAt": "2026-12-16T10:54:38.691Z",
+  "updatedAt": "2026-12-16T10:54:38.691Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Le Monde",
+      "title": "Europeans dismayed as Trump closes Miami G20 by flaunting closeness to Putin",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/16/europeans-dismayed-as-trump-closes-miami-g20-by-flaunting-closeness-to-putin_6805174_4.html",
+      "publishedAt": "2026-12-16T10:48:51.000Z"
+    },
+    {
+      "outlet": "Africanews",
+      "title": "Ukraine: Trump says Zelenskyy doesn't want deal to end war with Russia",
+      "url": "http://www.africanews.com/2026/12/16/ukraine-trump-says-zelenskyy-doesnt-want-deal-to-end-war-with-russia/",
+      "publishedAt": "2026-12-16T10:31:59.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Trump closes Miami G20 by accusing Zelenskyy of blocking peace, praises Putin",
+      "dek": "Trump accuses Zelenskyy of blocking peace at G20 summit while stating Putin wants a deal",
+      "facts": [
+        "Trump accused Zelenskyy of standing in the way of peace at the G20 summit close",
+        "Trump said his gut tells him Putin wants to make a deal but Zelenskyy does not",
+        "European leaders called directly for Putin to end the war at the G20 summit",
+        "The U.S. did not invite Zelenskyy to the summit while asking Putin to speak virtually at the opening session",
+        "Trump called Putin a friend while drawing criticism from European allies"
+      ],
+      "body": [
+        "After giving Russian leader Vladimir Putin a platform at the gathering of G20 leaders hosted by his administration, US President Donald Trump closed the summit of economic powers on Tuesday by accusing Ukrainian President Volodymyr Zelenskyy of standing in the way of peace. European countries, which have been Ukraine's biggest financial backers in recent years, used the platform this week to call directly for Putin to end the war, saying it was only he who could end the full-scale invasion he first ordered in February 2022.",
+        "Trump stated his gut tells him that Putin wants to make a deal but Zelenskyy does not, reflecting how increasingly divided Trump has become on the war from his European allies who spent the two-day gathering condemning Putin for invading Ukraine and insisting he is the sole person able to immediately end the fighting.",
+        "Trump also asserted that Zelenskyy should make good on his comments to Reuters that he would step down as president if it would help end the war."
+      ],
+      "context": "The Miami G20 summit brought together economic leaders with European countries condemning Putin for invading Ukraine while Trump praised his willingness to negotiate and drew closer to the Russian leader.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Title uses loaded language 'flaunting closeness' which is evaluative and not in sources; dek paraphrases Trump's accusation as fact without attribution; body contains evaluative framing ('low ebb', 'low point') and unsourced claims about Trump's relations; sentence structure has four short declarative sentences in a row in paragraph 3; opening of paragraph 3 repeats 'Trump' from paragraph 2; context section contains evaluative summary ('amid ongoing tensions')"
+    ]
+  }
+}

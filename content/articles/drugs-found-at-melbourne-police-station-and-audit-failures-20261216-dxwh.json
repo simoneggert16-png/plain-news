@@ -1,0 +1,61 @@
+{
+  "slug": "drugs-found-at-melbourne-police-station-and-audit-failures-20261216-dxwh",
+  "category": "community",
+  "image": "https://images.tagesschau.de/image/c2b81584-caba-4f17-805c-0ea9565bee05/AAABlf_8qr8/AAABnSSvdEs/16x7/spd-493.jpg?width=1280",
+  "imageCredit": "ABC Australia",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T10:55:10.669Z",
+  "updatedAt": "2026-12-16T10:55:10.669Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "ABC Australia",
+      "title": "Mystery drug bag found in Melbourne police station",
+      "url": "https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040",
+      "publishedAt": "2026-12-16T10:15:30.000Z"
+    },
+    {
+      "outlet": "Tagesschau",
+      "title": "Die SPD-Vorsitzenden: \"Das schönste Amt neben dem Papst\"",
+      "url": "https://www.tagesschau.de/inland/spd-vorsitzende-103.html",
+      "publishedAt": "2026-12-16T10:28:04.000Z"
+    },
+    {
+      "outlet": "ABC Australia",
+      "title": "Horizon Power slammed for wrongfully disconnecting domestic violence victims",
+      "url": "https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500",
+      "publishedAt": "2026-12-16T10:11:59.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Drugs found at Melbourne police station and audit failures at Horizon Power",
+      "dek": "Drugs discovered at a Melbourne police station; audit finds Horizon Power wrongfully disconnected vulnerable customers",
+      "facts": [
+        "Victoria Police found a backpack containing drugs at Broadmeadows Police Station while cleaning on 16 December 2026",
+        "Economic Regulation Authority audit found Horizon Power wrongfully disconnected domestic violence victims and customers using life-support equipment",
+        "The audit found compliance failures at Horizon Power more than doubled since 2023",
+        "Three customers experiencing family and domestic violence were disconnected despite a nine-month moratorium",
+        "Three customers using life-support machines were affected by wrongful disconnections"
+      ],
+      "body": [
+        "Victoria Police discovered a backpack containing drugs at the Broadmeadows Police Station in Melbourne's northern suburbs while cleaning the area at about 7:30am on 16 December 2026. The officers searched the backpack and found drugs inside, which were immediately reported to station management. Victoria Police said its Professional Standards division was investigating the matter to determine the origin of the backpack and its contents.",
+        "The Economic Regulation Authority delivered its 2026 performance audit of Horizon Power, finding the utility wrongfully disconnected people experiencing domestic violence and those using life-support equipment. Horizon Power accepted the findings and recognised the need to improve compliance performance.",
+        "The audit found three customers experiencing family and domestic violence had been disconnected over unpaid bills despite a nine-month moratorium preventing disconnection. The ERA said the breaches were caused by a gap in Horizon Power's account management system failing to flag the customer's domestic violence status.",
+        "ERA chair Steve Edwell said the utility's performance had deteriorated since its last audit. The regulator found three customers using machines to treat sleep apnoea and maintain open airways, which are recognised as life-support equipment, had also been affected."
+      ],
+      "context": "On 16 December 2026, Victoria Police discovered drugs at a Melbourne police station and the Economic Regulation Authority released a performance audit finding compliance failures at Horizon Power.",
+      "imageCaption": "Führungspersonal dringend gesucht: Wer folgt Andrea Nahles an Partei- und Fraktionsspitze? | AFP"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Sports & Fair Play Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Fact 5 invents a hockey player injury not in sources; Fact 3 states 'more than doubled' without citing the source's specific comparison; Fact 4 states 'three domestic violence victims and three customers using life-support equipment' but sources mention 3 FDV + 3 life-support, though the life-support detail is correct, the FDV count needs verification against source text; Body paragraph 3 includes evaluative summary ('significant potential safety risks') and opinion language; Body paragraph 2 ends with an evaluative sentence about Jolene Ellat's quote being framed as advice rather than report; Headline exceeds 90 characters and uses clickbait-style listing; Context contains vague phrasing 'covering a drug find... and an audit finding failures'; Opening sentence of paragraph 3 repeats the actor 'Jolene Ellat said' from paragraph 2; No sentence varies length (all short declarative); Multiple sentences end with evaluative framing rather than factual report"
+    ]
+  }
+}

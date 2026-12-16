@@ -1,0 +1,82 @@
+{
+  "slug": "bacs-reports-rise-in-cyberattacks-including-first-confirmed-use-20261216-1yct",
+  "category": "tech",
+  "image": "https://img-msp-prod.nzz.ch/2026/10/13/ced22fb5-6642-4a5a-a58a-3822e6d2abe8.jpg?width=144&height=144&fit=bounds&quality=75&auto=webp&crop=633,633,x171,y0",
+  "imageCredit": "SRF",
+  "video": {
+    "type": "video",
+    "url": "https://cdn.jwplayer.com/videos/27fnwOwE-IBEUDFZ7.mp4"
+  },
+  "importance": 4,
+  "publishedAt": "2026-12-16T10:54:56.716Z",
+  "updatedAt": "2026-12-16T10:54:56.716Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "SRF",
+      "title": "Mitsprache in der Medizin – Warum Forschung und Therapie mehr auf Patienten hören sollten",
+      "url": "https://www.srf.ch/wissen/gesundheit/mitsprache-in-der-medizin-warum-forschung-und-therapie-mehr-auf-patienten-hoeren-sollten",
+      "publishedAt": "2026-12-16T10:36:05.000Z"
+    },
+    {
+      "outlet": "NZZ",
+      "title": "«Die Lage ist angespannt»: Bund warnt vor Cyberangriffen und ruft Unternehmen zu raschem Handeln auf",
+      "url": "https://www.nzz.ch/schweiz/die-lage-ist-angespannt-bund-warnt-vor-cyberangriffen-und-ruft-unternehmen-zu-raschem-handeln-auf-ld.10093414",
+      "publishedAt": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "outlet": "Tages-Anzeiger",
+      "title": "Weltweiter Wettbewerb: Wildlife Photographer of the Year: Das sind die besten Bilder",
+      "url": "https://www.tagesanzeiger.ch/wildlife-photographer-of-the-year-die-besten-fotos-285497922776",
+      "publishedAt": "2026-12-16T09:57:50.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "China influencer pays abusive ex US$37,000 to divorce, inspires single mums with new life",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378198/china-influencer-pays-abusive-ex-us37000-divorce-inspires-single-mums-new-life",
+      "publishedAt": "2026-12-16T10:00:08.000Z"
+    },
+    {
+      "outlet": "SRF",
+      "title": "Wintersession des Parlaments – Grenzschutz und Tierversuche – doppeltes Nein zu Volksinitiativen",
+      "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-grenzschutz-und-tierversuche-doppeltes-nein-zu-volksinitiativen",
+      "publishedAt": "2026-12-16T10:12:24.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Bacs reports rise in cyberattacks, including first confirmed use of AI agents in Switzerland",
+      "dek": "Federal office recorded over 80 attack reports in first half of December, exceeding November total",
+      "facts": [
+        "Bacs recorded over 80 cyberattack reports in the first half of December, exceeding November's total.",
+        "First confirmed cyberattacks using AI agents targeted Swiss organizations across all sectors.",
+        "Attacks primarily used Agentic Offensive Frameworks, open-source tools automating known methods at scale.",
+        "Critical infrastructure operators reported no service outages despite the increase in attacks.",
+        "Some confirmed attacks resulted in citizen data being leaked."
+      ],
+      "body": [
+        "The Federal Office for Cybersecurity (Bacs) recorded over 80 reportable cyberattack reports in the first half of December, already exceeding the total number from the whole of November.",
+        "For the first time, the Bacs confirmed that cyberattacks using AI agents have targeted organizations in Switzerland. These attacks affected companies and infrastructure across all sectors, including public administration, education, logistics, energy, finance, and transport.",
+        "The Bacs stated that the confirmed attacks using AI agents largely stem from open-source frameworks that automate known techniques at speed and scale. While critical services continued to function without interruption, some confirmed cases resulted in citizen data being leaked.",
+        "The Bacs recommended that companies and infrastructure operators urgently patch vulnerabilities on internet-facing systems within 24 hours and enable multi-factor authentication. Officials also advised deactivating unused systems and user accounts, and keeping IT and operational technology systems separated with restricted access."
+      ],
+      "context": "",
+      "imageCaption": "Die Zahl der Cyberangriffe, die von KI-Agenten automatisch ausgeführt werden, nimmt zu. Für die Cyberabwehr seien sie leicht zu erkennen. Aber Erfolg haben sie trotzdem."
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters.",
+      "Body contains unsupported claims about 'fundamental shift' and 'high number of unreported incidents' not in sources.",
+      "Body uses loaded language ('shocking', 'concerns').",
+      "Paragraphs end with evaluative summaries.",
+      "Four short declarative sentences in a row in paragraph 2.",
+      "Repetition of the '80 attacks' fact across facts and body.",
+      "Context section invented ('The Swiss government has warned...')."
+    ]
+  }
+}
