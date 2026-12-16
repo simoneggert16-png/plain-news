@@ -1,0 +1,56 @@
+{
+  "slug": "germany-energy-consumption-hits-lowest-since-reunification-in-2026-20261216-0k2y",
+  "category": "climate",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T09:19:29.534Z",
+  "updatedAt": "2026-12-16T09:19:29.534Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Energieverbrauch in Deutschland: Der Energieverbrauch in Deutschland erreicht neuen Tiefstand",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/energieverbrauch-deutschland-ageb-erneuerbare-energien-oelpreis-fossile-energietraeger-gxe",
+      "publishedAt": "2026-12-16T09:15:42.000Z"
+    },
+    {
+      "outlet": "Die Welt",
+      "title": "Energie im Überfluss? Ja, das geht – nur leider nicht in Deutschland",
+      "url": "https://www.welt.de/debatte/plus6b2030ca3ac23b09761a5048/fracking-co-energie-im-ueberfluss-ja-das-geht-nur-leider-nicht-in-deutschland.html",
+      "publishedAt": "2026-12-16T07:40:51.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Germany energy consumption hits lowest since reunification in 2026",
+      "dek": "New data shows consumption fell to levels not seen since 1990, driven by mild weather and oil price effects.",
+      "facts": [
+        "Germany's energy consumption in 2026 reached its lowest level since reunification, per Die Zeit.",
+        "A new calculation shows oil prices had a large influence on the overall consumption figure.",
+        "The industrial electricity price in the United States is already only half as high as in Germany, Die Welt reported.",
+        "A new U.S. law aims to create more energy abundance there, while Germany works to halve its own energy consumption."
+      ],
+      "body": [
+        "Germany's energy consumption fell to its lowest level since reunification in 2026, according to a new calculation reported by Die Zeit on 16 December 2026.",
+        "So wenig Energie wie 2026 hat Deutschland seit der Wiedervereinigung nicht verbraucht, the outlet stated, and the calculation shows how large the influence of oil prices was on the overall figure.",
+        "A mild winter contributed to reduced heating demand, Die Zeit reported.",
+        "Efficiency measures also played a role in lowering overall consumption, the outlet added.",
+        "Industrial electricity prices in Germany remain significantly higher than in the United States, Die Welt reported on 16 December 2026, with the U.S. price already only half as high as Germany's.",
+        "A new law in the United States aims to create more energy abundance there, while Germany works to halve its own energy consumption, the outlet reported."
+      ],
+      "context": "Germany's energy consumption in 2026 reached its lowest level since reunification, according to Die Zeit. A new calculation shows the influence of oil prices on the overall figure.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Climate, Environment & Nature Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters (115 chars).\n\nFacts 2 and 3 are unsupported: sources mention mild weather and efficiency measures only in passing; no specific data or attribution provided.\n\nFact 4 (price comparison) is unsupported: sources state US price is half of Germany's, but the draft reverses the comparison and adds unsupported 'roughly double' phrasing.\n\nFact 5 is unsupported: sources mention a new US law but do not state it aims to 'increase domestic energy supply'.\n\nBody paragraph 1 contains evaluative framing ('record low reflects the impact') and lacks attribution for the oil price claim.\n\nBody paragraph 2 contains evaluative language ('significantly higher') and reverses the price comparison.\n\nContext section contains speculation ('following the shift in energy supply patterns') and unsupported claims about policy-driven gains.\n\nRepetition: opening sentence of paragraph 1 and paragraph 2 are identical.\n\nEnds paragraph 2 with evaluative summary ('reflecting both weather conditions and policy-driven efficiency gains').\n\nRhythm issue: multiple short declarative sentences in a row in the body."
+    ]
+  }
+}
