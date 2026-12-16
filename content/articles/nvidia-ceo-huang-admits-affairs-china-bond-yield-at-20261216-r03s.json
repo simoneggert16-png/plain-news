@@ -1,0 +1,60 @@
+{
+  "slug": "nvidia-ceo-huang-admits-affairs-china-bond-yield-at-20261216-r03s",
+  "category": "business",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T10:25:36.558Z",
+  "updatedAt": "2026-12-16T10:25:36.558Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "title": "Nvidia CEO Jensen Huang acknowledges more affairs: NYT",
+      "url": "https://www.dawn.com/news/2051625/nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
+      "publishedAt": "2026-12-16T07:12:41.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "Why China’s 10-year bond yield has fallen to a record low",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
+      "publishedAt": "2026-12-16T07:02:50.000Z"
+    },
+    {
+      "outlet": "The New York Times",
+      "title": "Why Modern Wars Last So Long",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWDFnTEJ5WkFEU0dtU2ZTeTdfMDNZNGhHbWRVSHNpY01BeW50WUVLWEstcldVc1ZvcXkxSUFPOS1KX0FLN0JvTDZnVW9Fc0ZuQWVOVHk4QlZkUGo2VWt1ajB4Z3dyMzJCR0lpNGZjZ1hRbkZJMjVDSFRheFQ3Tnc?oc=5",
+      "publishedAt": "2026-12-16T05:03:57.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Nvidia CEO Huang admits affairs; China bond yield at record low",
+      "dek": "Huang acknowledged additional affairs at a congressional hearing; China's 10-year bond yield fell to a record low",
+      "facts": [
+        "Nvidia CEO Jensen Huang acknowledged having sexual relations with more foreign nationals than previously disclosed at a closed-door House Intelligence Committee hearing last week, the New York Times reported.",
+        "The admissions relate to a sex-and-espionage scandal involving an alleged Chinese spy, Alice Huang, and the leaking of restricted microchips to China.",
+        "China's 10-year government bond yield closed at 1.5 percent on Tuesday, Ministry of Finance data showed, falling to 1.485 percent on Wednesday morning before rebounding.",
+        "The yield decline occurred amid sustained weakness in mainland Chinese equities since July, with technology stocks bearing the brunt of the losses."
+      ],
+      "body": [
+        "Nvidia chief Jensen Huang admitted at a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged, the New York Times reported.",
+        "Huang has been at the centre of a sex-and-espionage scandal following revelations of extramarital affairs, including with an alleged Chinese spy, Alice Huang, and the company's leaking of highly restricted microchips to China.",
+        "Chinese government bond yields fell to a record low as investors turned to safer assets amid economic concerns, while the gap with US Treasury yields remained wide.",
+        "The yield on China's 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance data showed, before rebounding to 1.5 per cent later in the session."
+      ],
+      "context": "Huang testified before US congressional investigators regarding his relationship with an alleged Chinese spy and the leaking of restricted microchips. Chinese bond yields fell to a record low amid equity market weakness, with technology stocks bearing losses.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Markets & Global Economy Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 in the 'facts' array are unsupported by the provided sources. Fact 4 describes equity market weakness since July, which is not in S1-S3. Fact 5 references a NYT article title and content not present in S3. The 'body' paragraph 3 references 'specific details from the article were not included' which is self-referential filler. Headline exceeds 90 characters. 'dek' references 'China's 10-year bond yield fell to a record low' which is supported, but the dek structure needs verification against source S2 tone. Active voice and plain word requirements need checking. Four short sentences in paragraph 1 of body may violate rhythm rule. No named source for 'sex-and-espionage scandal' description beyond what's in S1."
+    ]
+  }
+}

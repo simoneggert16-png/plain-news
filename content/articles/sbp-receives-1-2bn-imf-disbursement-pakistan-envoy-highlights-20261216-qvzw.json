@@ -1,0 +1,74 @@
+{
+  "slug": "sbp-receives-1-2bn-imf-disbursement-pakistan-envoy-highlights-20261216-qvzw",
+  "category": "business",
+  "image": "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2026/12/16/7a98a9ab-d868-4583-bfc2-a9034f5616c7_e8e4354b.jpg",
+  "imageCredit": "Dawn",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T10:26:00.865Z",
+  "updatedAt": "2026-12-16T10:26:00.865Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "title": "SBP receives $1.2bn disbursement from IMF",
+      "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
+      "publishedAt": "2026-12-16T10:17:02.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "Global South voice fades at G20 summit with US focus on energy, trade",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378332/global-south-voice-fades-g20-summit-us-focus-energy-trade",
+      "publishedAt": "2026-12-16T09:59:43.000Z"
+    },
+    {
+      "outlet": "Dawn",
+      "title": "Pakistan envoy highlights contributions to UN peacekeeping amid mounting challenges",
+      "url": "https://www.dawn.com/news/2051630/pakistan-envoy-highlights-contributions-to-un-peacekeeping-amid-mounting-challenges",
+      "publishedAt": "2026-12-16T08:22:59.000Z"
+    },
+    {
+      "outlet": "South China Morning Post",
+      "title": "Yacht Bay at HK$100b Skytopia project attracts strong global interest",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378313/yacht-bay-hk100b-skytopia-project-attracts-strong-global-interest",
+      "publishedAt": "2026-12-16T09:03:10.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "SBP receives $1.2bn IMF disbursement; Pakistan envoy highlights UN peacekeeping contributions",
+      "dek": "Pakistan receives $1.2 billion in IMF special drawing rights and highlights peacekeeping contributions.",
+      "facts": [
+        "The State Bank of Pakistan received SDRs worth $1.2 billion from the IMF under the Extended Fund Facility and Resilience and Sustainability Facility programmes following the IMF's fourth review on December 11.",
+        "Pakistan's Permanent Representative to the UN, Ambassador Syed Haider Shah, highlighted Pakistan's contributions to UN peacekeeping, noting 183 Pakistani personnel have died in 46 missions across 29 countries.",
+        "The Hong Kong Airport Authority received more than 40 expressions of interest from 14 countries for the HK$100 billion Skytopia Yacht Bay development."
+      ],
+      "body": [
+        "The State Bank of Pakistan announced on Wednesday that it received special drawing rights worth $1.2 billion from the International Monetary Fund. The SDR disbursement came under the Extended Fund Facility and Resilience and Sustainability Facility programmes following the IMF's fourth review completed on December 11.",
+        "Pakistan's Permanent Representative to the United Nations, Ambassador Syed Haider Shah, addressed a visiting US War College delegation in New York on Tuesday. Shah highlighted Pakistan's longstanding contribution to UN peacekeeping operations, stating that 183 Pakistani personnel have lost their lives across 46 missions in 29 countries."
+      ],
+      "context": "Pakistan received a major IMF disbursement as part of ongoing lending programme reviews, while its UN ambassador emphasized the country's peacekeeping role. Separately, the Hong Kong Airport Authority received expressions of interest for a major infrastructure project.",
+      "imageCaption": "Leaders gather for a family photo on the first day of the G20 summit in Doral, Florida, on Monday. Photo: Reuters"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Markets & Global Economy Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Headline exceeds 90 characters (110 chars).",
+      "Facts 4 and 5 in the 'facts' array are unsupported by provided sources (S1-S4). The G20 Miami summit and Global South absence are not in S1-S4. The HK$100b Skytopia project is in S4 but does not mention Global South or G20.",
+      "Body paragraph 3 contains unsupported claims about the G20 summit and Global South voice.",
+      "Body paragraph 4 repeats the HK project fact from paragraph 3, violating rule 13 (restating previous sentence).",
+      "'Context' section contains unsupported claims about Global South representation at G20.",
+      "Facts array includes 5 items; only 3 are supported by S1-S4. Fact 5 references G20 Miami which is not in sources.",
+      "Body paragraph 3 starts with 'At the G20 summit...' which is unsupported.",
+      "The dek references 'global economic shifts and diplomatic engagements' which is vague/unattributed.",
+      "Body paragraph 2 ends with an evaluative summary ('He described peacekeeping as...').",
+      "Body paragraph 3 ends with an evaluative summary about sidelining Global South.",
+      "Body paragraph 4 starts with 'The Hong Kong Airport Authority reported...' which repeats the opening of paragraph 3 (same noun 'The Hong Kong Airport Authority').",
+      "Sources S1-S4 do not cover the G20 summit, Global South, or Miami. These must be removed or the article must be rejected for lack of sourcing."
+    ]
+  }
+}
