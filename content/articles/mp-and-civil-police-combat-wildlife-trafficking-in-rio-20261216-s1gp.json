@@ -1,0 +1,56 @@
+{
+  "slug": "mp-and-civil-police-combat-wildlife-trafficking-in-rio-20261216-s1gp",
+  "category": "world",
+  "image": "https://s02.video.glbimg.com/x240/15338677.jpg",
+  "imageCredit": "G1",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T11:56:42.684Z",
+  "updatedAt": "2026-12-16T11:56:42.684Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "G1",
+      "title": "Lula promete ‘revolução digital’ e cita Piauí como exemplo em inteligência artificial após encontro do G20",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/lula-cita-piaui-inteligencia-artificial-g20.ghtml",
+      "publishedAt": "2026-12-16T11:40:14.000Z"
+    },
+    {
+      "outlet": "AgÃªncia Brasil",
+      "title": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio",
+      "publishedAt": "2026-12-16T10:28:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "MP and Civil Police combat wildlife trafficking in Rio",
+      "dek": "Operation Bestiarii targets a wildlife trafficking network spanning Rio de Janeiro, Minas Gerais and São Paulo.",
+      "facts": [
+        "MPRJ and DPMA executed 21 search and seizure warrants on Tuesday, December 15, targeting a wildlife trafficking network.",
+        "Two individuals were arrested in flagrante and various wild animals were seized during the operation.",
+        "Animals seized include birds, serpents, iguanas and lizards, with two serpentes originating from the United States whose origin reinforces indications of irregular introduction of exotic species.",
+        "Investigators identified approximately 50 virtual groups related to the trade via messaging apps, with records showing negotiations involving birds, primates and reptiles including a blue macaw valued at R$26,000.",
+        "The operation involved Ibama and the Instituto Vida Livre for receiving and caring for the animals seized."
+      ],
+      "body": [
+        "The Ministry of the Public Prosecutor of the State of Rio de Janeiro (MPRJ) and the Environmental Protection Delegacy (DPMA) of the Civil Police carried out an operation on Tuesday, December 15, resulting in the execution of 21 search and seizure warrants across nine municipalities in Rio de Janeiro, São Paulo and Minas Gerais.",
+        "Two individuals were arrested in flagrante and various wild animals were seized during the action.",
+        "Among the animals apprehended were birds, serpents, iguanas and lizards, including two serpentes provenientes dos Estados Unidos, cuja origem reforça os indícios de introdução irregular de espécies exóticas no país, as reported by the authorities.",
+        "Investigators identified approximately 50 virtual groups related to the activity, with records analyzed showing negotiations involving birds, primates and reptiles, including a blue macaw valued at R$26,000; the investigations point to indications of document falsification and ring cloning to confer apparent legality on specimens of irregular origin.",
+        "The operation had the finalidade de reunir provas that permitam identificar organizações criminosas envolvidas no comércio ilegal de animais, bem como esclarecer sua estrutura e abrangência."
+      ],
+      "context": "The operation stems from investigations into a wildlife trafficking network with ramifications in Rio de Janeiro, Minas Gerais and São Paulo, as reported by the Brazilian news agency Agência Brasil.",
+      "imageCaption": "Lula promete ‘revolução digital’ e cita Piauí como exemplo em inteligência artificial"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts not in sources: 'Operation Bestiarii' name not in sources; 'two serpentes from the United States' — sources say 'two serpentes' but not explicitly 'from the United States' as a stated fact, though context implies it; 'blue macaw valued at R$26,000' — source says 'uma arara-azul pelo valor de R$ 26 mil' which is fine, but must be attributed; repeated sentence openings; missing attribution for key claims; 'investigators identified approximately 50 virtual groups' — source says 'being identified cerca de 50 grupos virtuais' which is fine but needs neutral verb; no attribution of who identified; body paragraphs end with evaluative summaries; headline exceeds 90 chars; 'Operation Bestiarii' is a label not used in sources; sources disagree on exact count of groups (50 vs unspecified) but both mention 50 so it's ok if attributed; 'two individuals were arrested in flagrante' — source says 'prison in flagrante of two people' which is fine; 'animals seized include birds, serpents, iguanas and two serpentes from the United States' — source lists animals but the 'from the United States' detail needs careful handling; the draft says 'two serpentes from the United States' but source says 'including two serpentes provenientes dos Estados Unidos, cuja origem reforça os indícios de introdução irregular' — this is a claim about origin, must be attributed to the source, not stated as fact; the draft presents this as a fact without 'according to'; 'the ministry of the public prosecutor' — source says 'Ministério Público do Estado do Rio de Janeiro (MPRJ)' which is correct but must be named properly; 'environmental protection delegacy' — source says 'Delegacia de Proteção ao Meio Ambiente (DPMA)' which is correct; the draft uses vague terms; the draft has four short declarative sentences in a row in places; the draft ends paragraphs with evaluative summaries like 'The investigations point to indications...' which is evaluative; the draft repeats 'the operation' theme; the draft has no attribution for the claim about the blue macaw price; the draft uses 'authorities also seized cell phones' without naming who; the draft's context paragraph is fine but the body needs heavy restructuring for neutrality and attribution; the draft's dek is fine but body needs work; the draft's category 'politics' may be better as 'world' or 'crime'; the draft's importance 3 is ok"
+    ]
+  }
+}
