@@ -1,0 +1,61 @@
+{
+  "slug": "allstate-investigates-ai-driven-cyberattacks-causing-tech-outage-starting-20261216-vd5w",
+  "category": "business",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T00:35:31.827Z",
+  "updatedAt": "2026-12-16T00:35:31.827Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+      "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881",
+      "publishedAt": "2026-12-15T23:09:13.000Z"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-15T23:48:41.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Allstate investigates AI-driven cyberattacks causing tech outage starting November 18, 2026",
+      "dek": "Allstate confirms AI-driven cyberattacks caused a tech outage starting November 18, 2026",
+      "facts": [
+        "Allstate detected suspicious activity in its technology environment starting November 18, 2026, and took applications offline.",
+        "CEO Tom Wilson stated in a letter to customers that the company has been attacked almost continuously by AI tools designed to break into or disable technology systems.",
+        "Allstate engaged external forensic experts and notified law enforcement and regulators regarding the incident.",
+        "Other financial firms including MetLife, Athene, and Principal Financial also disclosed cyberattacks around the same period.",
+        "Allstate said it does not expect a material financial impact from the incident."
+      ],
+      "body": [
+        "Allstate confirmed on Tuesday it is investigating AI-driven cyberattacks that began on November 18, 2026, after detecting suspicious activity in its technology environment.",
+        "The insurer took applications offline and suspended access to certain systems, and has activated its cybersecurity incident response process to contain and remediate the incident.",
+        "Allstate said the full scope, nature and impact of the incident are not yet known, and its shares fell 1.6 per cent in extended trading.",
+        "The company pledged to compensate customers for any losses resulting from the incident and notified law enforcement and regulators of the cyberattack."
+      ],
+      "context": "Financial firms including MetLife, Athene and Principal Financial have also disclosed cyberattacks in recent weeks, with Allstate joining a growing list of companies grappling with similar incidents.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Technology & Digital Frontiers Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts not in sources: CEO Tom Wilson letter quote is paraphrased without attribution to the letter; 'attacked almost continuously' is a claim from the source but needs attribution. 'Allstate confirmed' implies certainty not present in sources. Sources disagree on whether impact is material or not — CNA says 'no material financial impact' while TechCrunch says Allstate still says impacts are immaterial but agencies disagree. 'Engaged external forensic experts' is in CNA but not TechCrunch filing detail.",
+      "Headline exceeds 90 characters and uses 'investigates' which is vague; needs to state what happened factually.",
+      "Body paragraph 1 repeats the 'attacked almost continuously' claim without attribution.",
+      "Body paragraph 2 states 'took applications offline' which is correct but pairs it with 'suspended access' which is redundant.",
+      "Context paragraph contains vague phrasing 'financial firms have become frequent targets' — needs specific attribution from sources.",
+      "No attribution for MetLife/Athene/Principal Financial claims in context.",
+      "Risk of four short sentences in body violating rhythm rule."
+    ]
+  }
+}

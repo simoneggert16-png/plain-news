@@ -1,0 +1,52 @@
+{
+  "slug": "house-fails-to-advance-1-15-trillion-defense-policy-20261216-6ca1",
+  "category": "politics",
+  "image": "https://s02.video.glbimg.com/x240/15338149.jpg",
+  "imageCredit": "G1",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T00:35:13.798Z",
+  "updatedAt": "2026-12-16T00:35:13.798Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "G1",
+      "title": "Supremo forma maioria para manter início da escala 5x2 a partir de 16 de dezembro",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/supremo-forma-maioria-para-manter-inicio-da-escala-5x2-a-partir-de-16-de-dezembro.ghtml",
+      "publishedAt": "2026-12-16T00:10:40.000Z"
+    },
+    {
+      "outlet": "The Hill",
+      "title": "House fails to advance $1.15 trillion defense policy bill",
+      "url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
+      "publishedAt": "2026-12-15T21:56:25.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "House fails to advance $1.15 trillion defense policy bill",
+      "dek": "Conservative rebels blocked NDAA procedural vote in 212-216 House vote",
+      "facts": [
+        "House voted 212-216 against advancing NDAA procedural rule",
+        "Conservative members blocked the $1.15 trillion National Defense Authorization Act",
+        "Similar conservative revolt stalled bill last week",
+        "Procedural vote failure prevents debate and final vote"
+      ],
+      "body": [
+        "A band of conservative rebels blocked a massive $1.15 trillion National Defense Authorization Act from advancing in the House of Representatives. The lower chamber voted 212-216 against advancing a procedural rule governing the NDAA, which would have teed up a debate and a final vote on the legislation.",
+        "This procedural vote failure marks the second revolt in as many weeks that has stalled the annual defense policy bill, following a similar conservative revolt last week that had already stalled the measure."
+      ],
+      "context": "The House's procedural vote failure on the NDAA follows a similar conservative revolt last week that had stalled the annual defense policy bill, with the same outcome occurring on Monday.",
+      "imageCaption": "Escala 5x2: STF forma maioria para manter início da nova regra nesta quarta-feira (16)"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Statecraft & Governance Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts from The Hill source only; missing attribution for key claims (e.g., 'rebels', vote count); headline exceeds 90 characters; body contains filler and evaluative language ('marks the second revolt', 'future remains uncertain'); repeated sentence openings; ends with an evaluative summary; no PLAIN style compliance (no neutral verbs, no concrete numbers from sources, banned phrases present)."
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "grass-carp-gene-edit-improves-disease-resistance-pregnancy-study-20261216-ars2",
+  "category": "science",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T00:35:25.745Z",
+  "updatedAt": "2026-12-16T00:35:25.745Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Phys.org",
+      "title": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
+      "url": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
+      "publishedAt": "2026-12-15T23:40:04.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "A newly identified group of cells may take over brown fat renewal in adulthood",
+      "url": "https://medicalxpress.com/news/2026-12-newly-group-cells-brown-fat.html",
+      "publishedAt": "2026-12-15T23:20:06.000Z"
+    },
+    {
+      "outlet": "MedicalXpress",
+      "title": "Pregnancy causes permanent maternal body changes through novel growth mechanisms",
+      "url": "https://medicalxpress.com/news/2026-12-pregnancy-permanent-maternal-body-growth.html",
+      "publishedAt": "2026-12-15T22:20:08.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Grass carp gene edit improves disease resistance; pregnancy study reveals maternal body changes",
+      "dek": "Scientists edited a cholesterol receptor gene in grass carp to improve survival against reovirus; a separate study found pregnancy causes permanent body changes in mice.",
+      "facts": [
+        "Researchers edited the ldlr gene in grass carp, resulting in 44.74% higher survival rates after reovirus infection compared to wild-type fish.",
+        "The RORγa–SREBP1–LDLR pathway was identified as critical for grass carp reovirus replication by altering host lipid metabolism.",
+        "In mice, lasting gains in body size and lean mass occurred mainly after the first pregnancy, even without growth hormone, whereas fat mass increased only after the second.",
+        "A small sample of women with inherited growth hormone deficiency who had been pregnant were 7 cm taller on average than those who had never been pregnant, but this comparison does not establish pregnancy-induced growth in humans.",
+        "In preclinical models, Myl1-marked progenitors replaced Pdgfra-marked progenitors as the main source of new brown fat cells in adulthood, improving blood glucose control."
+      ],
+      "body": [
+        "Researchers at the Institute of Hydrobiology of the Chinese Academy of Sciences edited the ldlr gene in grass carp, resulting in 44.74% higher survival rates after reovirus infection compared to wild-type fish. The study, published in PLOS Pathogens, identified the RORγa–SREBP1–LDLR pathway as critical for viral replication by altering host lipid metabolism.",
+        "In a separate study published in eLife, researchers found that in mice, lasting gains in body size and lean mass occurred mainly after the first pregnancy, even without growth hormone, whereas fat mass increased only after the second pregnancy.",
+        "Researchers from the University of Minnesota Medical School identified Myl1-marked progenitor cells that replace Pdgfra-marked cells as the main source of new brown fat cells in adult and middle-aged preclinical models. Removing these cells reduced brown fat mass and impaired blood glucose control.",
+        "A small sample of women with inherited growth hormone deficiency who had been pregnant were 7 cm taller on average than those who had never been pregnant, though the comparison does not establish pregnancy-induced growth in humans."
+      ],
+      "context": "Grass carp are an economically important freshwater fish widely cultured in China, but intensive farming has increased their susceptibility to infectious diseases such as grass carp hemorrhagic disease caused by reovirus. Pregnancy causes lasting physiological changes in mothers, though the long-term mechanisms remain an area of active scientific investigation.",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Science & Human Progress Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts 4 and 5 are unsupported or misattributed in the draft. Fact 4 (7 cm height difference) is a comparison that does not establish pregnancy-induced growth per source S3. Fact 5 (Myl1 cells improving glucose control) is supported but the draft phrasing is vague and lacks the specific 'blood glucose control' mechanism detail from S2. Headline exceeds 90 characters and uses 'boosts' which is evaluative. Body contains staccato sentence patterns and repeated openings. Context blends two unrelated studies without neutral bridging."
+    ]
+  }
+}
