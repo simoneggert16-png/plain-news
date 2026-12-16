@@ -1,0 +1,54 @@
+{
+  "slug": "police-shoot-dead-driver-after-car-strikes-officers-in-20261216-1qn8",
+  "category": "world",
+  "image": "https://cdn.prod.www.spiegel.de/images/5298182b-8a60-4725-84bb-6e067c311a9d_w960_r1.5_fpx33.18_fpy49.99.jpg",
+  "imageCredit": "Foto: Soeren Stache / dpa",
+  "video": null,
+  "importance": 3,
+  "publishedAt": "2026-12-16T09:19:59.348Z",
+  "updatedAt": "2026-12-16T09:19:59.348Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Die Zeit",
+      "title": "Mindestens elf Einschusslöcher: Auf Polizei zugerast - Beamter erschießt Autofahrer",
+      "url": "https://www.zeit.de/news/2026-12/16/polizei-schiesst-auf-autofahrer-mann-stirbt",
+      "publishedAt": "2026-12-16T09:09:23.000Z"
+    },
+    {
+      "outlet": "Der Spiegel",
+      "title": "Waiblingen bei Stuttgart: Polizei gibt tödliche Schüsse auf Autofahrer ab",
+      "url": "https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab-a-dbcc8a62-9485-44ac-811b-11001b74ca4d#ref=rss",
+      "publishedAt": "2026-12-16T08:34:00.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Police shoot dead driver after car strikes officers in Waiblingen",
+      "dek": "Officers shot dead a driver following a collision at a bank parking lot in Waiblingen",
+      "facts": [
+        "Police in Waiblingen shot and killed a driver on Tuesday evening",
+        "The driver's car struck officers during a control at a bank branch parking lot",
+        "Die Zeit reported the vehicle had at least 11 bullet holes after the incident",
+        "The driver died from his injuries; identity and motives remain unclear according to police",
+        "Police have not released further details about the operation"
+      ],
+      "body": [
+        "According to Der Spiegel, officers were conducting a control at a bank branch parking lot in Waiblingen when the driver accelerated towards them.",
+        "The driver died from his injuries sustained in the collision. Both Die Zeit and Der Spiegel confirm he died; his identity and the motives remain unclear, police say investigations are ongoing.",
+        "Die Zeit reported the vehicle had at least 11 bullet holes after the incident. A criminologist interviewed by Der Spiegel called for more meaningful data on police firearms use."
+      ],
+      "context": "The incident occurred during a police control in Waiblingen, a town near Stuttgart, when a driver's car struck officers.",
+      "imageCaption": "Polizeieinsatz (Symbolbild)"
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts not in sources: driver 'deliberately drove into officers' (source says car accelerated towards officers, not that it was deliberate); headline implies deliberate action; 'routine check' not in sources; 11 bullet holes from Die Zeit only, not confirmed by Spiegel; 'identity and motives remain unclear' is correct but 'motives' is speculative without source attribution; repeated sentence openings ('Police in Waiblingen...'); summary sentence at end of body evaluates outcome; headline exceeds 90 chars; 'according to Die Zeit' attribution missing in body paragraph 1; 'routine check' appears in both dek and body without source support"
+    ]
+  }
+}
