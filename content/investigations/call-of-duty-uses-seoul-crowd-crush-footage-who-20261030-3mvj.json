@@ -9,7 +9,7 @@
   "requestId": null,
   "brief": null,
   "createdAt": "2026-10-30T19:14:08.445Z",
-  "updatedAt": "2026-12-17T00:44:30.121Z",
+  "updatedAt": "2026-12-17T13:39:23.499Z",
   "queries": [
     "Activision Blizzard contract with Korean media company for crowd crush footage",
     "Call of Duty 2024 footage lawsuit South Korea",
@@ -3643,6 +3643,16 @@
       "status": "verified",
       "weight": 2,
       "checkedAt": "2026-12-16T17:27:32.912Z"
+    },
+    {
+      "id": "C98",
+      "text": "The publisher added it had no plans to evoke tragic events, including the Itaewon crowd crush, when using news footage in its games, nor had it intended to ignore the pain caused by the accident.",
+      "sources": [
+        "S1"
+      ],
+      "status": "verified",
+      "weight": 2,
+      "checkedAt": "2026-12-17T13:19:32.101Z"
     }
   ],
   "gaps": [
@@ -3657,7 +3667,8 @@
     "Did the original news agency that provided the footage issue any statements or take any action?",
     "What is the current status of the update that will remove the footage?",
     "Are there any ongoing or planned lawsuits or settlements involving the footage?",
-    "What is the perspective of the victims’ families or advocacy groups on the removal and apology?"
+    "What is the perspective of the victims’ families or advocacy groups on the removal and apology?",
+    "Official court judgments or regulatory decisions from South Korea (site:scourt.go.kr) regarding Activision Publishing's use of Itaewon crowd crush footage."
   ],
   "contacts": [
     {
@@ -4517,6 +4528,42 @@
       "role": "the institution whose document is on file",
       "email": "news@sec.gov",
       "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
     }
   ],
   "outreach": [
@@ -4580,143 +4627,51 @@
   "beat": "Activision Blizzard",
   "agent": [
     {
-      "at": "2026-12-17T00:06:11.068Z",
+      "at": "2026-12-17T12:59:41.572Z",
       "steps": [
         {
           "step": 1,
-          "thought": "I need to investigate whether Activision Publishing derived financial benefit from including real Itaewon crowd crush footage in Call of Duty: Modern Warfare 4. I have sources on file showing the controversy, the apology, and the removal of footage, but no direct evidence on profit. I should search for financial data, sales figures, and any statements about revenue impact from the footage inclusio",
+          "thought": "I need to investigate whether Activision Publishing exploited the Itaewon crowd crush tragedy for profit in Call of Duty: Modern Warfare 4. I have 182 sources on file and 97 claims. The key gaps are: (1) financial benefit from including the footage, (2) internal decision-making process, (3) policy on real-world tragedy footage, (4) legal/regulatory actions, (5) cost of acquiring footage, (6) impac",
           "action": "search",
           "args": {
-            "query": "Activision Blizzard Call of Duty Modern Warfare 4 sales revenue financial benefit Itaewon footage"
+            "query": "Activision Blizzard contract Korean media company crowd crush footage Call of Duty lawsuit South Korea"
           },
           "ok": true,
-          "ms": 9836
+          "ms": 10964
         },
         {
           "step": 2,
-          "thought": "The search returned mostly unrelated UN and general news. I need to search more specifically for Activision financial data, Call of Duty sales, and any connection to the Itaewon footage controversy. Let me try a different search focusing on revenue and the controversy.",
+          "thought": "The search returned mostly unrelated UN and tech news. I need to search more specifically for the Korean media contract and any court cases. Let me try a different search focusing on the specific footage acquisition.",
           "action": "search",
           "args": {
-            "query": "Call of Duty Modern Warfare 4 revenue Activision profit 2026"
+            "query": "Yonhap Call of Duty Itaewon footage news agency contract licensing"
           },
           "ok": true,
-          "ms": 1203
+          "ms": 9258
         },
         {
           "step": 3,
-          "thought": "The search is returning the same unrelated results. I need to look at the sources I already have on file that might contain financial information. Let me check the sources that are relevant - particularly S53 and S54 which mention the $40 billion lifetime revenue figure, and any sources about the controversy.",
+          "thought": "I see a Yonhap News Summary and a Wikipedia page on the Seoul Halloween crowd crush. Let me open the Yonhap News Summary first to see if it contains relevant information about the footage acquisition.",
           "action": "open",
           "args": {
-            "url": "https://www.tweaktown.com/news/114308/call-of-duty-breaks-dollars40-billion-lifetime-revenue-with-mw4-launch/index.html"
+            "url": "https://en.yna.co.kr/view/AEN20261217005651320"
           },
           "ok": true,
-          "ms": 2172
+          "ms": 2026
         },
         {
           "step": 4,
-          "thought": "The Tweaktown page is blocked. Let me try the Gamespot article about the $40 billion revenue figure.",
-          "action": "open",
-          "args": {
-            "url": "https://www.gamespot.com/articles/call-of-duty-lifetime-revenue-surges-past-40-billion-microsoft-confirms/"
-          },
-          "ok": true,
-          "ms": 2546
-        },
-        {
-          "step": 5,
-          "thought": "Both links claiming $40 billion revenue are inaccessible. I have established that the footage was used, apologized for, and removed (S1, S23, S56, S103, S167, S118, etc.). I still lack any document proving financial benefit derived *from* the inclusion, or any document detailing the internal decision-making process or licensing costs. I need to check the primary sources again for any financial or ",
-          "action": "search",
-          "args": {
-            "query": "Activision Blizzard contract Korean media company Itaewon crowd crush footage"
-          },
-          "ok": true,
-          "ms": 12181
-        },
-        {
-          "step": 6,
-          "thought": "The specific contract document was not found in the desk wire search. I have established the facts of the incident (use, apology, removal) and the public reaction (victim distress, official criticism). I have no document proving financial benefit from the inclusion. I need to address the gaps, specifically the financial benefit and internal decision-making. Since I cannot find the contract, I must",
+          "thought": "The Yonhap News Summary is about current events, not the specific footage controversy. I need to look at the original Yonhap article about the Call of Duty apology. Let me open S1 from the sources list.",
           "action": "open",
           "args": {
             "url": "https://en.yna.co.kr/view/AEN20261030011500320"
           },
           "ok": true,
-          "ms": 3959
-        },
-        {
-          "step": 7,
-          "thought": "Observation 6 confirms the facts: Activision apologized (S1), agreed to remove footage by Nov 12 (S1), the footage showed a paramedic performing CPR on a victim (S1), it was used to depict civilian casualties in a fictional war with North Korea (S1), 159 people died on Oct 29, 2022 (S1), and bereaved families criticized the use (S1). Crucially, there is no mention of the cost of acquisition or any",
-          "action": "add_gap",
-          "args": {
-            "text": "What financial benefit, if any, did Activision Publishing derive from including the real footage in the game? What internal decision-making process led to the inclusion of the footage?"
-          },
-          "ok": true,
-          "ms": 2863
-        },
-        {
-          "step": 8,
-          "thought": "I have documented the facts of the incident and the response (apology and removal). I have identified the critical gaps: financial benefit and internal decision-making process, which require primary documents (contracts, internal memos, financial audits). Since the initial search for the contract failed, and no financial documents were returned, I cannot answer the core question. I have enough sup",
-          "action": "final",
-          "ms": 4233
-        }
-      ],
-      "final": "The documents prove that Activision Publishing used real footage of the 2022 Seoul Itaewon crowd crush in the opening moments of Call of Duty: Modern Warfare 4, depicting civilian casualties during a fictional war with North Korea (S1). Activision Publishing Inc. issued an apology to the victims and their bereaved families and agreed to remove the footage in an update scheduled for November 12 (S1). The Itaewon crowd crush resulted in 159 deaths on October 29, 2022 (S1). Bereaved families criticized the inclusion, calling it 'senseless' and demanding removal (S1). The sources do not contain direct evidence or statements confirming whether Activision Publishing derived financial benefit from including the real footage in the game (S1). The specific contract with a Korean media company, internal decision-making processes, or financial impact on sales were not found in the primary documents reviewed."
-    },
-    {
-      "at": "2026-12-17T00:24:25.400Z",
-      "steps": [
-        {
-          "step": 1,
-          "thought": "I need to investigate whether Activision Publishing exploited the Itaewon crowd crush footage for profit. I have sources documenting the controversy, Activision's apology, and the removal of footage, but I need to find direct evidence about financial benefit. Let me start by examining the primary sources about the footage inclusion and any financial data.",
-          "action": "search",
-          "args": {
-            "query": "Activision Blizzard contract with Korean media company for crowd crush footage"
-          },
-          "ok": true,
-          "ms": 10528
-        },
-        {
-          "step": 2,
-          "thought": "The search returned general results but no specific contract information. Let me search for more specific terms about the footage acquisition and any Korean media company contracts.",
-          "action": "search",
-          "args": {
-            "query": "Call of Duty Modern Warfare 4 Itaewon footage Korean media company contract"
-          },
-          "ok": true,
-          "ms": 9249
-        },
-        {
-          "step": 3,
-          "thought": "The search results include UN News but not the specific contract information I need. Let me search for the Yonhap article about Activision's apology, which is a primary source about the controversy.",
-          "action": "search",
-          "args": {
-            "query": "Yonhap Call of Duty publisher apologizes for using real footage of Itaewon crowd crush"
-          },
-          "ok": true,
-          "ms": 9815
-        },
-        {
-          "step": 4,
-          "thought": "The search is returning unrelated results. Let me try a more specific search for the Yonhap article directly.",
-          "action": "search",
-          "args": {
-            "query": "en.yna.co.kr Call of Duty publisher apologizes Itaewon crowd crush"
-          },
-          "ok": true,
-          "ms": 886
+          "ms": 4081
         },
         {
           "step": 5,
-          "thought": "I need to open the primary sources that are already in my source list. Let me open the Yonhap article [S1] which is the main source about Activision's apology.",
-          "action": "open",
-          "args": {
-            "url": "https://en.yna.co.kr/view/AEN20261030011500320"
-          },
-          "ok": true,
-          "ms": 1824
-        },
-        {
-          "step": 6,
-          "thought": "I have opened [S1] and extracted several verifiable facts. I will now save these claims. The core question about profit remains unanswered by this source. I need to save the claims and then look for information regarding financial benefit, which is a gap.",
+          "thought": "Observation 4 provides several verifiable facts: Activision apologized, agreed to remove the footage by Nov 12, the footage showed a paramedic performing CPR on a victim, it was used to depict civilian casualties in a fictional war with North Korea, 159 people died on Oct 29, 2022, and bereaved families criticized the use. This supports multiple claims. I will save the key facts. I still lack evid",
           "action": "save_claim",
           "args": {
             "text": "The makers behind the Call of Duty video game apologized for using real footage of the deadly 2022 Seoul crowd crush in its latest installment of the game and agreed to remove the footage.",
@@ -4726,25 +4681,25 @@
             "contested": false
           },
           "ok": true,
-          "ms": 2441
+          "ms": 4226
         },
         {
-          "step": 7,
-          "thought": "The claim was already recorded as C20. I will now save another verifiable fact from [S1].",
+          "step": 6,
+          "thought": "The previous save_claim resulted in a duplicate warning (C20). I will save the next distinct, verifiable fact from Observation 4, focusing on the content of the footage and the context of its use.",
           "action": "save_claim",
           "args": {
-            "text": "A short clip showing a paramedic performing CPR on a crowd crush victim appeared in the opening moments of Call of Duty: Modern Warfare 4.",
+            "text": "A short clip showing a paramedic performing CPR on a crowd crush victim lying on the street appeared in the opening moments of Call of Duty: Modern Warfare 4.",
             "sources": [
               "S1"
             ],
             "contested": false
           },
           "ok": true,
-          "ms": 1493
+          "ms": 2591
         },
         {
-          "step": 8,
-          "thought": "The claim was already recorded as C16. I will save the fact about the total number of fatalities.",
+          "step": 7,
+          "thought": "The second save_claim resulted in a duplicate warning (C16). I will save the fact regarding the number of fatalities and the date of the event, as this is a core factual element.",
           "action": "save_claim",
           "args": {
             "text": "A total of 159 people were killed in a narrow alleyway in Seoul's night life district of Itaewon during Halloween festivities on Oct. 29, 2022.",
@@ -4754,123 +4709,323 @@
             "contested": false
           },
           "ok": true,
-          "ms": 1658
+          "ms": 3135
+        },
+        {
+          "step": 8,
+          "thought": "The third save_claim resulted in a duplicate warning (C21). I have established the core facts of the event and the game's content. I need to search for the contract or financial information, as this addresses the 'who profits' gap. I will search for the contract mentioned in the initial brief.",
+          "action": "search",
+          "args": {
+            "query": "Activision Blizzard contract Korean media company crowd crush footage"
+          },
+          "ok": true,
+          "ms": 1847
         },
         {
           "step": 9,
-          "thought": "The claim was already recorded as C21. I have established the facts of the incident, the use of footage, and the subsequent apology and removal. The critical gap remains: financial profit. I will add this to the gaps list.",
-          "action": "add_gap",
-          "args": {
-            "text": "What financial benefit, if any, did Activision Publishing derive from including the real footage in the game? Specifically, I need a document (e.g., internal financial report, sales data linked to the feature) that quantifies revenue attributable to the inclusion of the footage, or a statement from Activision regarding revenue impact."
-          },
-          "ok": true,
-          "ms": 2079
-        },
-        {
-          "step": 10,
-          "thought": "I need to find the financial benefit. Let me search for Activision Blizzard profits from Call of Duty 2024 sales, which is one of the searches that worked for this story.",
-          "action": "search",
-          "args": {
-            "query": "Activision Blizzard profits from Call of Duty 2024 sales"
-          },
-          "ok": true,
-          "ms": 42616
-        },
-        {
-          "step": 11,
-          "thought": "The search results are not giving me the specific financial data I need. Let me open the Wikipedia page for Call of Duty: Modern Warfare 4, which might have sales figures and financial information.",
-          "action": "open",
-          "args": {
-            "url": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Modern_Warfare_4"
-          },
-          "ok": true,
-          "ms": 15056
-        },
-        {
-          "step": 12,
-          "thought": "The Wikipedia article doesn't contain specific financial data about profit from the footage. Let me check the sources that mention the $40 billion lifetime revenue figure, which is relevant to understanding the scale of Activision's revenue.",
-          "action": "search",
-          "args": {
-            "query": "Call of Duty franchise $40 billion lifetime revenue Activision"
-          },
-          "ok": true,
-          "ms": 8883
-        }
-      ],
-      "final": null
-    },
-    {
-      "at": "2026-12-17T00:42:22.744Z",
-      "steps": [
-        {
-          "step": 1,
-          "thought": "I need to investigate whether Activision Publishing profited from including real Itaewon crowd crush footage in Call of Duty: Modern Warfare 4. I have 182 sources on file and 97 claims. The key gaps are: (1) financial benefit from the footage, (2) internal decision-making process, (3) policy on real-world tragedy footage, (4) legal/regulatory actions, (5) cost of acquiring footage, (6) impact on s",
+          "thought": "The search confirmed the previous result and did not yield any specific documents regarding a contract between Activision Blizzard and a Korean media company for the footage, nor any specific court rulings on this matter. Since the search is not yielding primary documents on the contract or lawsuit, I must rely on the existing sources (S1, S4, S7, etc.) which confirm the apology and removal, but n",
           "action": "open",
           "args": {
             "url": "https://en.yna.co.kr/view/AEN20261030011500320"
           },
           "ok": true,
-          "ms": 3095
+          "ms": 2857
+        },
+        {
+          "step": 10,
+          "thought": "I have re-read the Yonhap article (S1). It confirms the apology, the removal commitment, the nature of the footage, and the death toll, but it does not contain any information about a contract with a Korean media company, financial benefit, or a lawsuit. The desk brief and searches that worked for this story mention a contract and a lawsuit, but the current sources do not support those claims. I n",
+          "action": "search",
+          "args": {
+            "query": "Call of Duty 2024 footage lawsuit South Korea"
+          },
+          "ok": true,
+          "ms": 43915
+        },
+        {
+          "step": 11,
+          "thought": "The search tool keeps returning the same generic results and warns against repeating. I need to pivot to a different query. The source list mentions a Korean game regulator investigating how the footage passed age-rating (S116) and financial data about Call of Duty revenue (S53, S54). Let me search for the Korean regulator investigation specifically, as that could yield primary documents.",
+          "action": "search",
+          "args": {
+            "query": "Korea game regulator GRAC age rating Call of Duty Modern Warfare 4 Itaewon footage investigation"
+          },
+          "ok": true,
+          "ms": 37575
+        },
+        {
+          "step": 12,
+          "thought": "The search results are not yielding the specific document I need. I have 182 sources on file, and the key gaps are about financial benefit, contracts, and legal actions. I need to look at the sources that are specifically about the controversy. Let me open S36 from the source list, which is the Herald Business article about the footage use.",
+          "action": "open",
+          "args": {
+            "url": "https://biz.heraldcorp.com/article/10919053"
+          },
+          "ok": true,
+          "ms": 3176
+        }
+      ],
+      "final": null
+    },
+    {
+      "at": "2026-12-17T13:19:41.648Z",
+      "steps": [
+        {
+          "step": 1,
+          "thought": "I need to investigate whether Activision Publishing exploited the Itaewon crowd crush tragedy for profit in Call of Duty: Modern Warfare 4. I have 182 sources on file and 97 claims. The key gaps are: (1) financial benefit from including the footage, (2) internal decision-making process, (3) policies on using real-world tragedy footage, (4) legal/regulatory actions, (5) cost of acquiring/licensing ",
+          "action": "search",
+          "args": {
+            "query": "Activision Blizzard contract Korean media company crowd crush footage Call of Duty"
+          },
+          "ok": true,
+          "ms": 10507
         },
         {
           "step": 2,
-          "thought": "The Yonhap article confirms the core facts: Activision apologized, agreed to remove footage in Nov 12 update, stated no intention to evoke tragedy. 159 deaths. Families criticized. But no mention of profit. I need to check other sources for financial information. Let me check S23 (Korea Times) and S32 (Korea Times society article) which may have more details. Also need to check the BBC article S28",
-          "action": "open",
+          "thought": "The search returned mostly unrelated results. I need to search more specifically for the contract between Activision and a Korean media company for the crowd crush footage. Let me try a different search focusing on the specific transaction.",
+          "action": "search",
           "args": {
-            "url": "https://www.koreatimes.co.kr/southkorea/society/20261028/call-of-duty-game-under-fire-for-using-real-itaewon-crowd-crush-footage"
+            "query": "Activision Korea media company footage licensing Itaewon Call of Duty contract"
           },
           "ok": true,
-          "ms": 2025
+          "ms": 9453
         },
         {
           "step": 3,
-          "thought": "The Korea Times article confirms Activision told Yonhap that some actual news footage was included to convey the fictional story, and they had no intention of referencing/ trivializing the disaster. Still no profit information. Let me check the BBC article S28 which covered the outrage, and also the Eurogamer articles which may have more details.",
+          "thought": "The search results are not giving me the specific contract information I need. Let me try searching for the Yonhap article about the apology, which might contain details about where the footage came from.",
+          "action": "search",
+          "args": {
+            "query": "Yonhap Activision apology Itaewon crowd crush footage source"
+          },
+          "ok": true,
+          "ms": 12725
+        },
+        {
+          "step": 4,
+          "thought": "I have found a primary source: [S1] Yonhap - Call of Duty publisher apologizes for using real footage of Itaewon crowd crush. I must open this to extract verifiable claims.",
+          "action": "open",
+          "args": {
+            "url": "https://en.yna.co.kr/view/AEN20261030011500320"
+          },
+          "ok": true,
+          "ms": 2694
+        },
+        {
+          "step": 5,
+          "thought": "",
+          "action": "save_claim",
+          "args": {
+            "text": "The makers behind the Call of Duty video game apologized for using real footage of the deadly 2022 Seoul crowd crush in its latest installment of the game and agreed to remove the footage.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 2226
+        },
+        {
+          "step": 6,
+          "thought": "I have saved one claim based on S1. I need to continue extracting verifiable facts from S1 and save them as distinct claims, ensuring I do not repeat claims already covered by C20 or C36/C67/C68/C84/C86/C92. I will extract the specific details about the footage, the game, the date, the number of deaths, and the apology statement.",
+          "action": "open",
+          "args": {
+            "url": "https://en.yna.co.kr/view/AEN20261030011500320"
+          },
+          "ok": true,
+          "ms": 2318
+        },
+        {
+          "step": 7,
+          "thought": "I need to save distinct claims from S1 that are not already on file. Looking at the claims list, C1-C97 cover many facts. I should save claims that are not duplicates. Let me save the specific detail about the footage showing a paramedic performing CPR and being used to depict civilian casualties during a fictional war with North Korea.",
+          "action": "save_claim",
+          "args": {
+            "text": "A short clip showing a paramedic performing CPR on a crowd crush victim lying on the street appeared in the opening moments of Call of Duty: Modern Warfare 4 and was used to depict civilian casualties during a fictional war with North Korea.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 58636
+        },
+        {
+          "step": 8,
+          "thought": "I need to save distinct claims that are not already covered. Let me save the claim about the total number of deaths in the Itaewon crowd crush.",
+          "action": "save_claim",
+          "args": {
+            "text": "A total of 159 people were killed in a narrow alleyway in Seoul's night life district of Itaewon during Halloween festivities on Oct. 29, 2022.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 28409
+        },
+        {
+          "step": 9,
+          "thought": "I need to save distinct claims. Let me save the claim about Activision Publishing Inc.'s apology statement.",
+          "action": "save_claim",
+          "args": {
+            "text": "\"We deeply apologize to the victims and their bereaved families who must have suffered, as well as to everyone who we have caused concern,\" Activision Publishing Inc. said in a notice to local reporters.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 1702
+        },
+        {
+          "step": 10,
+          "thought": "I need to save distinct claims. Let me save the claim about the footage being removed in an update scheduled for November 12.",
+          "action": "save_claim",
+          "args": {
+            "text": "The footage will be removed in our update set to be rolled out on Nov. 12.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 1180
+        },
+        {
+          "step": 11,
+          "thought": "I need to save distinct claims. Let me save the claim about the publisher stating it had no plans to evoke tragic events when using news footage in its games.",
+          "action": "save_claim",
+          "args": {
+            "text": "The publisher added it had no plans to evoke tragic events, including the Itaewon crowd crush, when using news footage in its games, nor had it intended to ignore the pain caused by the accident.",
+            "sources": [
+              "S1"
+            ],
+            "contested": false
+          },
+          "ok": true,
+          "ms": 1305
+        },
+        {
+          "step": 12,
+          "thought": "I have saved 5 distinct claims from S1. Now I need to continue the investigation. The key question is whether Activision Publishing exploited the tragedy for profit. I need to search for information about the financial arrangements, contracts, and whether the company profited from including the footage. Let me search for the business/financial aspects.",
+          "action": "search",
+          "args": {
+            "query": "Activision Blizzard profit Call of Duty Modern Warfare 4 Itaewon footage financial benefit"
+          },
+          "ok": true,
+          "ms": 9547
+        }
+      ],
+      "final": null
+    },
+    {
+      "at": "2026-12-17T13:37:22.023Z",
+      "steps": [
+        {
+          "step": 1,
+          "thought": "I need to investigate whether Activision Publishing exploited the Itaewon crowd crush tragedy for profit in Call of Duty: Modern Warfare 4. I have 182 sources on file and 98 claims. The key gaps are: (1) financial benefit from including the footage, (2) internal decision-making process, (3) policy on real-world tragedy footage, (4) legal/regulatory actions, (5) cost of acquiring footage, (6) impac",
+          "action": "search",
+          "args": {
+            "query": "Activision Blizzard contract Korean media company crowd crush footage Call of Duty licensing payment"
+          },
+          "ok": true,
+          "ms": 10990
+        },
+        {
+          "step": 2,
+          "thought": "The search returned mostly unrelated results. I need to search more specifically for the Korean media company contract and any financial transactions. Let me try a different search focusing on the Korean media company that provided the footage.",
+          "action": "search",
+          "args": {
+            "query": "Yonhap Activision Blizzard crowd crush footage licensing agreement Korea media company"
+          },
+          "ok": true,
+          "ms": 9198
+        },
+        {
+          "step": 3,
+          "thought": "The search is not returning relevant results for the Korean media company contract. Let me search specifically for the Korean Ministry of Culture or Korea Creative Content Agency involvement, and also look at the Yonhap article which is the primary source about the apology.",
+          "action": "search",
+          "args": {
+            "query": "Korea Creative Content Agency Call of Duty Itaewon footage Activision"
+          },
+          "ok": true,
+          "ms": 9561
+        },
+        {
+          "step": 4,
+          "thought": "I need to open the Yonhap News Summary which might contain relevant information about the Activision footage issue. Let me also check the primary Yonhap article about the apology.",
+          "action": "open",
+          "args": {
+            "url": "https://en.yna.co.kr/view/AEN20261217005651320"
+          },
+          "ok": true,
+          "ms": 1709
+        },
+        {
+          "step": 5,
+          "thought": "The Yonhap News Summary doesn't contain the specific information I need about the Activision footage contract. Let me open the primary Yonhap article about the apology, which is source S1.",
+          "action": "open",
+          "args": {
+            "url": "https://en.yna.co.kr/view/AEN20261030011500320"
+          },
+          "ok": true,
+          "ms": 2354
+        },
+        {
+          "step": 6,
+          "thought": "Good, I have the Yonhap article confirming the apology and the footage removal. Now I need to find information about the financial benefit Activision derived from including the footage, and any contract/licensing details. Let me search for the specific Korean media company that provided the footage, and also look at the BBC article which might have more details.",
+          "action": "search",
+          "args": {
+            "query": "BBC Activision Itaewon crowd crush footage Call of Duty profit financial benefit"
+          },
+          "ok": true,
+          "ms": 9372
+        },
+        {
+          "step": 7,
+          "thought": "The search results are not giving me what I need. Let me try searching for the specific BBC article about the controversy, which was source S28 in the original list.",
           "action": "open",
           "args": {
             "url": "https://www.bbc.co.uk/news/articles/cx5ynj718zymo"
           },
           "ok": true,
-          "ms": 1479
+          "ms": 3680
         },
         {
-          "step": 4,
-          "thought": "BBC confirms Activision used recordings from that night, stated no intention to reference/trivialize, did not comment on request to edit/remove. Still no profit info. Let me check the Eurogamer articles which seem to have more details about the footage and removal.",
-          "action": "open",
-          "args": {
-            "url": "https://www.eurogamer.net/modern-warfare-4-south-korean-crowd-crush-footage"
-          },
-          "ok": true,
-          "ms": 1295
-        },
-        {
-          "step": 5,
-          "thought": "S46 confirms 160 deaths (contradicting 159 in S1/S23/S33/C33, but I must record what the source says), details the footage (stretcher, CPR, bodies), and quotes the bereaved families and Korean Game Consumers Association. Activision's statement is consistent across sources. I still have no evidence of profit. I need to search for financial reports or contract details related to Activision and Korea",
+          "step": 8,
+          "thought": "The BBC article (S28) confirms the use of 2022 Itaewon disaster footage in Call of Duty: Modern Warfare 4's opening scene, the death toll (almost 160), the families' condemnation, and Activision's statement that they did not intend to trivialize the event. It also mentions the game's release date (last week, relative to Oct 29, 2026, which aligns with the context of the other sources). However, it",
           "action": "search",
           "args": {
-            "query": "Activision Blizzard contract with Korean media company for crowd crush footage"
+            "query": "Activision Blizzard contract Korean media company Itaewon footage licensing fee"
           },
           "ok": true,
-          "ms": 11030
+          "ms": 5160
         },
         {
-          "step": 6,
-          "thought": "The search for a specific contract between Activision Blizzard and a Korean media company regarding the crowd crush footage yielded no direct results in the desk wire, only general news and Wikipedia entries. I must now focus on the gaps, particularly the financial aspect. Since I cannot find a contract, I need to look for any financial statements related to Activision or Microsoft (owner) that mi",
-          "action": "open",
+          "step": 9,
+          "thought": "The search continues to yield no primary documents or specific financial/contractual details regarding the footage acquisition. I have established the facts of the incident, the apology, and the removal. The gap regarding financial exploitation (profit) remains unaddressed by primary documents. I must add this gap to the file and then check the official South Korean court database (scourt.go.kr) f",
+          "action": "add_gap",
           "args": {
-            "url": "https://www.gamespot.com/articles/call-of-duty-lifetime-revenue-surges-past-40-billion-microsoft-confirms"
+            "text": "Official court judgments or regulatory decisions from South Korea (site:scourt.go.kr) regarding Activision Publishing's use of Itaewon crowd crush footage."
           },
           "ok": true,
-          "ms": 4724
+          "ms": 2627
         },
         {
-          "step": 7,
-          "thought": "The Gamespot link returned a 403 error, so I cannot extract revenue details from it. I have confirmed the $40B+ revenue via S53 and S54 (though S184 is an archive copy). The core gap remains: no document proves financial benefit from *this specific footage*. I need to check the official South Korean government response or documentation regarding the investigation, as this is a primary source avenu",
+          "step": 10,
+          "thought": "I have added the gap regarding South Korean court judgments. Now I will attempt to access the South Korean court database as per protocol, searching in Korean.",
           "action": "search",
           "args": {
-            "query": "이태원 참사 콜 오브 듀티 소송 scourt.go.kr"
+            "query": "대한민국 법원 이태원 참사 콜 오브 듀티 소송 판결"
           },
           "ok": true,
-          "ms": 10634
+          "ms": 9563
+        },
+        {
+          "step": 11,
+          "thought": "The search in Korean did not yield a specific court judgment. I have established the facts of the incident and the company's response, but the financial exploitation gap remains unaddressed by primary documents. I will now check the official South Korean Ministry of Culture press release mentioned in the initial search notes, as this might contain official government statements or documentation re",
+          "action": "search",
+          "args": {
+            "query": "Korean Ministry of Culture press release Call of Duty Itaewon footage"
+          },
+          "ok": true,
+          "ms": 10125
         }
       ],
       "final": null
@@ -4980,7 +5135,7 @@
       "why": "nicht belegt"
     }
   ],
-  "shifts": 235,
+  "shifts": 238,
   "blankShifts": 0,
-  "lastShiftAt": "2026-12-17T00:39:48.512Z"
+  "lastShiftAt": "2026-12-17T13:34:13.548Z"
 }
