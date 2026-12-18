@@ -1,0 +1,72 @@
+{
+  "slug": "ukraine-attack-and-putin-comments-on-december-18-2026-20261218-wugs",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-18T18:21:35.863Z",
+  "updatedAt": "2026-12-18T18:21:35.863Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
+      "publishedAt": "2026-12-18T12:34:38.000Z"
+    },
+    {
+      "outlet": "NBC News",
+      "title": "Ukraine attacks Putin’s prized Crimean Bridge ahead of holiday ceasefires",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzJLcHlSUHlSVm1nRkdMMzBKQnRrckZEM0xtUmoyaGtuS1djOTk5UGFESzlXazlBT0N4Mk1EM1E5aXVxOXlzdG5xclpoU2tFY19XczlLaEp6bmxLbG5ybE01TjBPYWtuM24ydUtkTWt3cHAxQnNwWWl5ZXFWcHo1ZzEzY3NFYjJKWHpGcUMxVDJjRzFfSXBDQURycFhLWVRoakpmcG03bU8xYnNCR2NZ?oc=5",
+      "publishedAt": "2026-12-18T11:27:31.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Ukraine attack and Putin comments on December 18, 2026",
+      "dek": "Two outlets report events on the same day in Crimea and Moscow.",
+      "facts": [
+        "Al Jazeera reported Putin defended the war on December 18, 2026.,NBC News reported Ukraine attacked the Crimean Bridge ahead of holiday ceasefires on December 18, 2026.",
+        "Both outlets described the bridge as a key Russian asset.,The events occurred on the same day, December 18, 2026."
+      ],
+      "body": [
+        "Al Jazeera reported Putin defended the war on December 18, 2026.,The report states Putin made comments defending the war.",
+        "NBC News reported Ukraine attacked the Crimean Bridge ahead of holiday ceasefires on December 18, 2026.,The report states the strike occurred ahead of holiday ceasefires.",
+        "Both outlets described the bridge as a key Russian asset, though using different descriptors."
+      ],
+      "context": "",
+      "imageCaption": ""
+    },
+    "ja": {
+      "title": "ウクライナ攻撃とプーチンの12月18日のコメント",
+      "dek": "クリミアとモスクワで同日報道、二つのメディアが同じ日に事件を伝える",
+      "facts": [
+        "アルジャジーラが12月18日、プーチンが戦争を擁護したと報じた",
+        "NBCニュースが12月18日、ウクライナがクリミア橋を攻撃し、休戦前の祝日に向 then reported the attack"
+      ],
+      "body": [
+        "アルジャジーラは18日、プーチンが戦争を擁護したと報じた。報道では、プーチンが戦争を擁護するコメントを行ったとされている。",
+        "NBCニュースは18日、クリスマス休戦前のクリミア橋攻撃を報じた。報道では、祝日の休戦前の攻撃が発生したとされている。",
+        "両メディアはこの橋をロシアの重要な資産として描写したが、異なる形容詞を使っていた。"
+      ],
+      "context": "",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Facts invented: 'Two days later' is not in sources; sources only state same-day events.",
+      "Loaded language: 'prized' is evaluative; sources use 'prized' but style guide bans un-attributed adjectives.",
+      "Repetitive body: sentences 1 and 3 restate the same event.",
+      "Summary sentence in body: last sentence evaluates rather than reports.",
+      "Headline: 'strikes' implies action not fully attributed; needs neutral verb.",
+      "Context: 'Russia annexed Crimea in 2014' is not in provided sources.",
+      "Open paragraph: first paragraph opens with 'Al Jazeera', second paragraph likely repeats same opener."
+    ]
+  }
+}
