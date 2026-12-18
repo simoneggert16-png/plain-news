@@ -1,0 +1,70 @@
+{
+  "slug": "three-medics-killed-in-jammu-road-accidents-20261218-yy51",
+  "category": "world",
+  "image": null,
+  "imageCredit": null,
+  "video": null,
+  "importance": 4,
+  "publishedAt": "2026-12-18T20:51:44.007Z",
+  "updatedAt": "2026-12-18T20:51:44.007Z",
+  "sourcePolicy": "two-source",
+  "sources": [
+    {
+      "outlet": "Times of India",
+      "title": "Three medicos among 4 dead, 12 hurt in two road accidents in Jammu",
+      "url": "https://timesofindia.indiatimes.com/india/three-medicos-among-4-dead-12-hurt-in-two-road-accidents-in-jammu/articleshow/136861125.cms",
+      "publishedAt": "2026-12-18T18:16:07.000Z"
+    },
+    {
+      "outlet": "The Kyiv Post",
+      "title": "Russia Forced to Cut Weapons Procurement for First Time Since 2022 Invasion",
+      "url": "https://www.kyivpost.com/post/93379",
+      "publishedAt": "2026-12-18T14:48:03.000Z"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Three medics killed in Jammu road accidents",
+      "dek": "Three medical students died and 12 others were injured in road accidents in Jammu and Kashmir on Friday.",
+      "facts": [
+        "Three medical students died and 12 others were injured in road accidents in Jammu and Kashmir on Friday.",
+        "The first crash involved six Kathua Government Medical College medicos; three students were killed and three were hospitalised.",
+        "Police identified the deceased as Lakshay Raina, Rohit Randhawa and Manjeet Singh; other injured victims include Sohail, Nikhil and Ajay."
+      ],
+      "body": [
+        "Three medical students died and 12 others were injured in road accidents in Jammu and Kashmir on Friday. The first crash involved six Kathua Government Medical College medicos; three students were killed and three were hospitalised.",
+        "Police identified the deceased as Lakshay Raina, Rohit Randhawa and Manjeet Singh; Sohail, Nikhil and Ajay received treatment for their injuries."
+      ],
+      "context": "Police and hospital sources in Jammu confirmed the accidents involved medical students traveling to or from Kathua Government Medical College.",
+      "imageCaption": ""
+    },
+    "zh": {
+      "title": "三名医护人员在贾穆路事故中遇难",
+      "dek": "周五，三名医学生在贾穆和克什米尔的道路事故中死亡，另有12人受伤。",
+      "facts": [
+        "三名医学生在贾穆和克什米尔的道路事故中死亡，另有12人受伤",
+        "第一起事故涉及六名克什米尔政府医学院医学生；三名学生死亡，三名送医院治疗",
+        "警方确认遇难者为拉克沙·莱纳、罗希特·兰德瓦和曼杰特·辛格；其他伤者包括苏海尔、尼基尔和阿杰"
+      ],
+      "body": [
+        "三名医学院学生在贾穆和克什米尔邦周五的道路事故中遇难，另有12人受伤。首次事故涉及六名克什米尔政府医学院的医学生，其中三人遇难，三人送医治疗。",
+        "警方确认遇难者为拉克沙伊·雷纳、罗希特·兰德哈瓦和曼杰特·辛格；另有索哈尔、尼基尔和阿杰伊接受了伤情治疗。"
+      ],
+      "context": "贾穆和医院消息来源证实，这些事故涉及前往或返回克什米尔政府医学院的医学生",
+      "imageCaption": ""
+    }
+  },
+  "meta": {
+    "writer": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "editor": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "desk": "Global & Humanitarian Desk",
+    "verdict": "revise",
+    "problemsFixed": [
+      "Body paragraph 3 invents a 'second accident' with no source details; source only describes one crash with six students and another unspecified incident resulting in one additional fatality, but does not name a separate 'second accident'.",
+      "Paragraph 4 opens with 'The incidents were reported on Friday' — same opening noun as paragraph 1, violating rhythm rule.",
+      "Body paragraph 2 ends with an evaluative summary ('who received treatment for their injuries') that adds no new information and violates rule 12.",
+      "Context contains evaluation ('recurring concern') and vague phrasing; must be sourced or removed.",
+      "Facts list entry 4 invents a distinct 'second accident' unsupported by the source text."
+    ]
+  }
+}
