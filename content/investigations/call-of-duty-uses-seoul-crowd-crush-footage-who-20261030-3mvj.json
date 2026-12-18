@@ -9,7 +9,7 @@
   "requestId": null,
   "brief": null,
   "createdAt": "2026-10-30T19:14:08.445Z",
-  "updatedAt": "2026-12-17T22:28:06.732Z",
+  "updatedAt": "2026-12-18T12:58:13.868Z",
   "queries": [
     "Activision Blizzard contract with Korean media company for crowd crush footage",
     "Call of Duty 2024 footage lawsuit South Korea",
@@ -4644,6 +4644,42 @@
       "role": "the institution whose document is on file",
       "email": "news@sec.gov",
       "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
+    },
+    {
+      "org": "US Department of Justice",
+      "role": "the institution whose document is on file",
+      "email": "press@usdoj.gov",
+      "emailSource": "https://www.justice.gov/opa/webform/media-inquiries"
+    },
+    {
+      "org": "sec.gov",
+      "role": "the institution whose document is on file",
+      "email": "news@sec.gov",
+      "emailSource": "https://www.sec.gov/newsroom"
     }
   ],
   "outreach": [
@@ -4707,117 +4743,40 @@
   "beat": "Activision Blizzard",
   "agent": [
     {
-      "at": "2026-12-17T22:04:31.549Z",
+      "at": "2026-12-18T12:35:17.024Z",
       "steps": [
         {
           "step": 1,
-          "thought": "Opening the desk investigation to examine the use of the Itaewon crowd crush footage in Call of Duty: Modern Warfare 4, its aftermath, and the public and governmental responses.",
-          "action": "search",
-          "args": {
-            "query": "Activision Itaewon crowd crush footage Call of Duty apology removal"
-          },
-          "ok": true,
-          "ms": 9365
-        },
-        {
-          "step": 2,
-          "thought": "I will open the Anadolu Ajansı report to gather verified details on Activision's apology and the removal of the Itaewon crowd crush footage.",
-          "action": "open",
-          "args": {
-            "url": "https://www.aa.com.tr/en/world/call-of-duty-makers-apologize-agree-to-remove-footage-of-deadly-2022-seoul-crowd-crush/4106806"
-          },
-          "ok": true,
-          "ms": 4720
-        },
-        {
-          "step": 3,
-          "thought": "Saving the source and the supported claims regarding Activision's apology and the removal of the Itaewon crowd crush footage from Call of Duty: Modern Warfare 4.",
-          "action": "save_source",
-          "args": {
-            "url": "https://www.aa.com.tr/en/world/call-of-duty-makers-apologize-agree-to-remove-footage-of-deadly-2022-seoul-crowd-crush/4106806",
-            "outlet": "Anadolu Ajansı",
-            "title": "Call of Duty makers apologize, agree to remove footage of deadly 2022 Seoul crowd crush",
-            "publishedAt": "2026-10-30"
-          },
-          "ok": true,
-          "ms": 831
-        },
-        {
-          "step": 4,
-          "thought": "Saving the second claim regarding the nature of the footage and the bereaved families' criticism.",
-          "action": "save_claim",
-          "args": {
-            "sources": [
-              "S184"
-            ],
-            "text": "Bereaved families of the Itaewon crowd crush victims criticized Activision for lacking common sense by including the footage of the disaster in a fictional war scenario and demanded its complete removal."
-          },
-          "ok": true,
-          "ms": 6663
-        },
-        {
-          "step": 5,
-          "thought": "Finding the press contact for Activision to fulfill our accountability reporting requirements.",
-          "action": "find_contact",
-          "args": {
-            "domain": "activision.com"
-          },
-          "ok": true,
-          "ms": 14709
-        },
-        {
-          "step": 6,
-          "thought": "Filing the organization contact for Activision Publishing as instructed when no direct press email is published.",
-          "action": "contact",
-          "args": {
-            "role": "Publisher / Press Relations",
-            "org": "Activision Publishing Inc."
-          },
-          "ok": true,
-          "ms": 2738
-        },
-        {
-          "step": 7,
-          "thought": "Completing the final investigation report addressing the use of the Seoul crowd crush footage, who profits, who suffers, and what official documents and statements prove.",
-          "action": "search",
-          "args": {
-            "query": "Ministry of Interior and Safety Yun Ho-jung Itaewon Call of Duty sanctions"
-          },
-          "ok": true,
-          "ms": 12808
-        },
-        {
-          "step": 8,
-          "thought": "Concluding the investigation with the required raw valid JSON format.",
+          "thought": "Formatting the final report as a strict JSON object with no markdown or extra text.",
           "action": "final",
-          "ms": 3309
+          "ms": 2921
         }
       ],
-      "final": "## Investigation Findings: Call of Duty Uses Seoul Crowd Crush Footage\n\n### Overview\nIn October 2026, Activision Publishing Inc. and developer Infinity Ward released *Call of Duty: Modern Warfare 4*. In the opening cinematic of the game, which establishes a fictional scenario involving a sudden North Korean invasion of South Korea, developers included approximately three seconds of real broadcast archive footage from the October 29, 2022 Itaewon crowd crush in Seoul. The footage depicted emergency personnel performing CPR on a victim in the street amidst the disaster that claimed 159 lives.\n\n### Who Suffers\n- **The Bereaved Families and Survivors:** The 10.29 Itaewon Disaster Bereaved Families Association and associated civic groups condemned the inclusion of real tragedy footage in an entertainment product as \"senseless\" and \"highly inappropriate,\" stating that it inflicted severe psychological distress and secondary trauma (2차 가해) on relatives forced to see their loved ones' tragedy used as fiction.\n- **South Korean Public and Officials:** Minister of Interior and Safety Yun Ho-jung publicly criticized the use of the footage, stating that it constituted secondary harm, violated human ethics, and warranted appropriate sanctions.\n\n### Corporate Response\nActivision Publishing Inc. issued an apology to South Korean reporters, stating it had no intention of referencing or trivializing the Itaewon disaster, and committed to permanently removing the footage via a game update released on November 12, 2026."
+      "final": "The international investigative desk of PLAIN. has examined documentation and public statements regarding the inclusion of real footage of the October 29, 2022 Itaewon crowd crush in Activision Publishing's video game Call of Duty: Modern Warfare 4. Key verified findings: Activision Publishing included real broadcast archival footage of the Itaewon crowd crush in the game's opening cinematic to depict civilian casualties in a fictional war with North Korea; the 10.29 Itaewon Disaster Bereaved Families Association criticized the inclusion as senseless and causing distress to families of the 159 victims; South Korean officials condemned the use as causing secondary harm; and Activision apologized, committing to remove the footage in a November 12, 2026 update."
     },
     {
-      "at": "2026-12-17T22:15:04.847Z",
+      "at": "2026-12-18T12:45:30.806Z",
       "steps": [
         {
           "step": 1,
-          "thought": "Reviewing findings regarding Call of Duty: Modern Warfare 4 using real footage of the 2022 Itaewon crowd crush, Activision's apology and removal pledge, and official South Korean ministerial responses. Concluding the investigation.",
+          "thought": "The question asks whether the US game developer exploited a tragedy for profit. Based on the documents on file, Activision Publishing Inc. used about three seconds of real broadcast footage from the 2022 Itaewon crowd crush in South Korea in the opening cinematic of Call of Duty: Modern Warfare 4 (released October 23, 2026 by Infinity Ward). The footage showed a paramedic performing CPR and was us",
           "action": "final",
-          "ms": 1423
+          "ms": 2569
         }
       ],
-      "final": "The investigation into the inclusion of the 2022 Seoul Itaewon crowd crush footage in Activision Publishing's 'Call of Duty: Modern Warfare 4' establishes that the game's opening cinematic featured approximately three seconds of real broadcast news footage (showing a paramedic performing CPR on a victim) to depict fictional civilian casualties during a war with North Korea. A total of 159 people died in the actual disaster on October 29, 2022. Following sharp backlash from the 10.29 Itaewon Disaster Bereaved Families Association, civic groups, and condemnation from South Korean Minister of Interior and Safety Yun Ho-jung—who characterized the inclusion as 'secondary harm' and called for appropriate sanctions—Activision issued an official apology and committed to removing the footage in a game update scheduled for November 12, 2026. Official sources on file do not contain direct evidence addressing whether the game developer derived specific financial profit from the use of the footage."
+      "final": "Investigation findings on Call of Duty: Modern Warfare 4 and the use of Itaewon crowd crush footage:\n\n1. Use of Footage: Activision Publishing Inc. and developer Infinity Ward included approximately three seconds of real news broadcast footage from the October 29, 2022 Itaewon crowd crush in Seoul—showing a paramedic performing CPR on a victim—within the opening cinematic of Call of Duty: Modern Warfare 4, released on October 23, 2026. The footage was used to depict civilian casualties during a fictional war with North Korea.\n\n2. Impact and Suffering: The 10.29 Itaewon Disaster Bereaved Families Association and civic groups condemned the inclusion as 'senseless' and highly inappropriate, stating it caused severe emotional distress to relatives of the 159 victims. South Korean Minister of Interior and Safety Yun Ho-jung publicly denounced the footage as 'secondary harm' and stated appropriate sanctions should be imposed.\n\n3. Corporate Response: Activision issued an official apology stating it had no intention to reference or trivialize the disaster, and committed to permanently removing the footage in a game update on November 12, 2026.\n\n4. Question of Profit: The sources on file contain no direct evidence, financial audits, or publisher statements confirming whether Activision derived financial benefit or intentionally exploited the tragedy for profit. While the Call of Duty franchise surpassed $40 billion in lifetime revenue and Microsoft reported $5.38 billion in Q1 FY2027 Xbox revenue around the game's launch window, documents do not connect the specific inclusion of the archive footage to financial gain."
     },
     {
-      "at": "2026-12-17T22:25:57.960Z",
+      "at": "2026-12-18T12:56:10.058Z",
       "steps": [
         {
           "step": 1,
-          "thought": "We have examined the reporting surrounding the inclusion of real 2022 Itaewon crowd crush footage in Activision's Call of Duty: Modern Warfare 4, the official apologies and removal commitments made by the publisher, the public condemnation by the 10.29 Itaewon Disaster Bereaved Families Association and South Korean officials, and the lack of documentary evidence regarding direct financial exploita",
+          "thought": "Reviewing findings regarding the Call of Duty: Modern Warfare 4 Itaewon crowd crush footage controversy. The developer, Activision Publishing, used approximately three seconds of real news footage showing rescue efforts from the October 29, 2022 Seoul disaster (in which 159 people died) in the game's opening cinematic to depict fictional civilian casualties during a North Korean invasion. Followin",
           "action": "final",
-          "ms": 1981
+          "ms": 1796
         }
       ],
-      "final": "The investigation into the use of real 2022 Itaewon crowd crush footage in Activision Publishing's 'Call of Duty: Modern Warfare 4' established the following facts from open and official documentation: \n\n1. Use of Footage: The opening cinematic of 'Call of Duty: Modern Warfare 4' (released October 23, 2026, developed by Infinity Ward) included approximately three seconds of real archival broadcast footage showing a paramedic performing CPR and victims on the street during the October 29, 2022 Itaewon crowd crush (which claimed 159 lives). This footage was used to depict fictional civilian casualties during a simulated North Korean invasion.\n\n2. Impact and Backlash: The 10.29 Itaewon Disaster Bereaved Families Association and civic groups condemned the inclusion as 'senseless' and 'highly inappropriate,' stating that it caused significant distress to victims' families. South Korean Minister of Interior and Safety Yun Ho-jung publicly termed the inclusion 'secondary harm' and called for appropriate sanctions.\n\n3. Publisher Response: Activision Publishing Inc. issued an official apology to victims, bereaved families, and the public, stating it had no intention of trivializing the disaster. The publisher committed to completely removing the footage via a game update scheduled for November 12, 2026.\n\n4. Financial Question: Available documentation and public sources contain no direct evidence or statements proving whether Activision derived direct financial benefit or specifically exploited the Itaewon tragedy for profit through its inclusion in the game's opening cinematic."
+      "final": "The investigation into Activision Publishing's use of real-life footage from the 2022 Seoul Itaewon crowd crush in Call of Duty: Modern Warfare 4 confirms that the developer included a brief archival clip of a paramedic performing CPR on a victim within the game's opening cinematic to depict fictional civilian casualties. Following public outrage and strong condemnation from the 10.29 Itaewon Disaster Bereaved Families Association—who labeled the inclusion 'senseless' and a source of significant distress—and critical remarks from South Korean Minister of Interior and Safety Yun Ho-jung regarding 'secondary harm,' Activision issued an official apology and committed to permanently removing the footage via a game update on November 12, 2026. While the controversy generated widespread international media coverage and severe criticism regarding ethical standards in entertainment, the reviewed documents and sources on file contain no direct evidence or statements addressing whether the publisher derived direct financial benefit or exploited the tragedy specifically for profit."
     }
   ],
   "nextStep": "keep reporting: no outreach sent",
@@ -4924,7 +4883,7 @@
       "why": "nicht belegt"
     }
   ],
-  "shifts": 241,
-  "blankShifts": 2,
-  "lastShiftAt": "2026-12-17T22:23:49.304Z"
+  "shifts": 244,
+  "blankShifts": 5,
+  "lastShiftAt": "2026-12-18T12:54:12.248Z"
 }
